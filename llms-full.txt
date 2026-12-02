@@ -2,7 +2,8 @@
 
 > Independent primary-source reference for eVTOL infrastructure in the United Arab Emirates: operators, aircraft, vertiports, routes, regulators across Dubai and Abu Dhabi. Every claim traces to a named primary source. No aggregation, no invented launch dates.
 
-Generated: 2026-10-19T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+Generated: 2026-12-02T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+
 
 
 
@@ -333,16 +334,17 @@ Primary sources:
 Page: https://evtolemirates.com/vertiports/al-maktoum-international-vertiport.html
 
 ## American University of Dubai Vertiport
-Type: vertiport | Status: under_construction | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-12-02
 Coordinates: 25.0985, 55.1625
-Summary: American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026).
-Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Wasl Asset Management Group · Aircraft: Joby S4 · Status: Under construction · 2026 network · Exclusivity: Joby — 6 years from commercial launch
+Summary: American University of Dubai Vertiport — the Dubai Marina node (VMR) — certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026. Same site as the Dubai Marina Vertiport entry.
+Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Wasl Asset Management Group · Aircraft: Joby S4 · Status: GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/
 - Skyports Infrastructure — World's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
+- Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-02: https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
 Page: https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html
 
 ## Atlantis The Royal Vertiport
@@ -388,16 +390,17 @@ Primary sources:
 Page: https://evtolemirates.com/vertiports/dubai-mall-vertiport.html
 
 ## Dubai Marina Vertiport
-Type: vertiport | Status: under_construction | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-12-02
 Coordinates: 25.081, 55.1403
-Summary: Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement. Per the RTA the site is within the American University in Dubai parking area — the same facility as the AUD Vertiport entry.
-Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Aircraft: Joby S4 · Status: Under construction (per Skyports, 16 Apr 2026) · Exclusivity: Joby — 6 years from commercial launch
+Summary: Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.
+Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Aircraft: Joby S4 · Status: GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
 - GCAA UAE — Air-taxi certification target Q3 2026 (Saif Mohammed Al Suwaidi, 3 Nov 2025) (regulatory), accessed 2026-05-20: https://www.thenationalnews.com/business/aviation/2025/11/03/uae-air-taxi-certification-to-be-completed-by-third-quarter-of-next-year-regulator-says/
 - Joby Aviation — Q3 2026 Letter to Shareholders (4 Nov 2026) (operator-ir), accessed 2026-11-06: https://d1io3yog0oux5.cloudfront.net/_980d8bfcc1656117460efb6ab040a346/jobyaviation/db/1110/9894/shareholder_letter/Joby_Aviation_2026-Q3-Ltr_to_Shareholders_FINAL110426.pdf
+- Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-02: https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
 Page: https://evtolemirates.com/vertiports/dubai-marina-vertiport.html
 
 ## Margham Flight Test Facility
@@ -635,7 +638,7 @@ Page: https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html
 Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-10-01
 Coordinates: 25.2532, 55.3657
 Summary: Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).
-Facts: Launch vertiports: VDX (DXB) · Dubai Marina · Dubai Mall · Palm Jumeirah · VDX status: GCAA-certified 7 Jul 2026 — world’s first · VDX capacity: Up to 170,000 passengers/year · Dubai Marina site: AUD parking area (Wasl) — under construction · Measured flight time: Margham → DWC: 17 minutes (9 Nov 2025) · Aircraft speed: Joby S4 — up to 200 mph, 100 miles range · Commercial routes flying: None yet (as of 1 Oct 2026)
+Facts: Launch vertiports: VDX (DXB) · Dubai Marina · Dubai Mall · Palm Jumeirah · VDX status: GCAA-certified 7 Jul 2026 — world’s first · VDX capacity: Up to 170,000 passengers/year · Dubai Marina site: AUD parking area (Wasl) — GCAA-certified (announced 18 Nov 2026) · Measured flight time: Margham → DWC: 17 minutes (9 Nov 2025) · Aircraft speed: Joby S4 — up to 200 mph, 100 miles range · Commercial routes flying: None yet (as of 1 Oct 2026)
 Primary sources:
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (Nov 2025) (regulatory), accessed 2026-10-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes

@@ -1,7 +1,7 @@
 {
  "title": "evtolemirates.com entity API",
  "license": "CC BY 4.0",
- "generated": "2026-11-06",
+ "generated": "2026-12-02",
  "count": 50,
  "entities": [
   {
@@ -80,8 +80,8 @@
    "slug": "american-university-of-dubai-vertiport",
    "name": "American University of Dubai Vertiport",
    "entity_type": "vertiport",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
+   "status": "certified",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/vertiport/american-university-of-dubai-vertiport.json",
    "page": "https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"
   },
@@ -188,8 +188,8 @@
    "slug": "dubai-marina-vertiport",
    "name": "Dubai Marina Vertiport",
    "entity_type": "vertiport",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
+   "status": "certified",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/vertiport/dubai-marina-vertiport.json",
    "page": "https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"
   },

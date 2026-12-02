@@ -10,10 +10,10 @@
   "entity_type": "vertiport",
   "country": "UAE",
   "city": "Dubai",
-  "status": "under_construction",
-  "last_verified": "2026-10-01",
+  "status": "certified",
+  "last_verified": "2026-12-02",
   "name": "American University of Dubai Vertiport",
-  "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026).",
+  "meta_description": "American University of Dubai Vertiport — the Dubai Marina node (VMR) — certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026. Same site as the Dubai Marina Vertiport entry.",
   "latitude": 25.0985,
   "longitude": 55.1625,
   "sources": [
@@ -51,28 +51,36 @@
     "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight",
     "type": "regulatory",
     "accessed": "2026-05-01"
+   },
+   {
+    "id": "skyports-2026-11-18",
+    "name": "Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026)",
+    "url": "https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route",
+    "type": "primary",
+    "accessed": "2026-12-02",
+    "primary": true
    }
   ],
   "i18n": {
    "en": {
     "name": "American University of Dubai Vertiport",
-    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
+    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node (VMR) — certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026. Same site as the Dubai Marina Vertiport entry."
    },
    "ar": {
     "name": "American University of Dubai Vertiport",
-    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
+    "meta_description": "محطة الطائرات العمودية في الجامعة الأمريكية في دبي — وهي محطة دبي مارينا (VMR) — حصلت على اعتماد الهيئة العامة للطيران المدني (GCAA) للعمليات التجارية لطائرات eVTOL، وأُعلن ذلك في 18 نوفمبر 2026. الموقع نفسه الوارد في مدخل محطة دبي مارينا."
    },
    "fr": {
     "name": "American University of Dubai Vertiport",
-    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
+    "meta_description": "Le vertiport de l'Université américaine de Dubaï — le site de Dubai Marina (VMR) — a été certifié par la GCAA des Émirats arabes unis pour l'exploitation commerciale d'eVTOL, annonce du 18 novembre 2026. Même site que la fiche « Vertiport de Dubai Marina »."
    },
    "de": {
     "name": "American University of Dubai Vertiport",
-    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
+    "meta_description": "Der Vertiport der American University of Dubai – der Knotenpunkt Dubai Marina (VMR) – wurde von der GCAA der VAE für den kommerziellen eVTOL-Betrieb zertifiziert, bekannt gegeben am 18. November 2026. Gleicher Standort wie der Eintrag „Dubai Marina Vertiport“."
    },
    "zh": {
     "name": "American University of Dubai Vertiport",
-    "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
+    "meta_description": "迪拜美国大学垂直起降港——即迪拜滨海节点（VMR）——已获阿联酋民航总局（GCAA）商业eVTOL运营认证，于2026年11月18日公布。与“迪拜滨海垂直起降港”条目为同一地点。"
    }
   },
   "facts": [
@@ -171,16 +179,22 @@
    {
     "id": "status",
     "k": "Status",
-    "v": "Under construction · 2026 network",
+    "v": "GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals",
     "i18n": {
      "ar": {
-      "k": "الحالة"
+      "k": "الحالة",
+      "v": "معتمد من GCAA (أُعلن في 18 نوفمبر 2026)؛ الخدمة التجارية رهن بالموافقات التشغيلية"
      },
      "fr": {
-      "k": "Statut"
+      "k": "Statut",
+      "v": "Certifié par la GCAA (annonce du 18 novembre 2026) ; mise en service commerciale sous réserve des autorisations opérationnelles"
+     },
+     "de": {
+      "v": "GCAA-zertifiziert (bekannt gegeben am 18. Nov. 2026); kommerzieller Betrieb vorbehaltlich der Betriebsgenehmigungen"
      },
      "zh": {
-      "k": "状态"
+      "k": "状态",
+      "v": "已获GCAA认证（2026年11月18日公布）；商业运营尚待运营许可"
      }
     }
    },
