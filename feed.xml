@@ -8,6 +8,42 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <rights>CC BY 4.0</rights>
 <entry>
+<title>Archer Aviation — Abu Dhabi</title>
+<link href="https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html"/>
+<id>https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="operator"/>
+<category term="announced"/>
+<summary>Archer Aviation&#x27;s Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.</summary>
+</entry>
+<entry>
+<title>Dubai air taxi launch tracker</title>
+<link href="https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"/>
+<id>https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="answer"/>
+<category term="trial_only"/>
+<summary>Not flying yet. As of 1 October 2026 Dubai&#x27;s air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.</summary>
+</entry>
+<entry>
+<title>Dubai air taxi price — what is confirmed</title>
+<link href="https://evtolemirates.com/explainers/dubai-air-taxi-price.html"/>
+<id>https://evtolemirates.com/explainers/dubai-air-taxi-price.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="answer"/>
+<category term="trial_only"/>
+<summary>No fare has been announced for Dubai&#x27;s air taxi as of October 2026. The RTA says pricing is undecided — &#x27;cheaper than helicopters&#x27;, aiming at Uber/Careem parity over time. The AED 350 figure circulating online is unsourced.</summary>
+</entry>
+<entry>
+<title>Dubai air taxi routes &amp; flight times</title>
+<link href="https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html"/>
+<id>https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="answer"/>
+<category term="trial_only"/>
+<summary>Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world&#x27;s first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).</summary>
+</entry>
+<entry>
 <title>Dubai Marina Vertiport</title>
 <link href="https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"/>
 <id>https://evtolemirates.com/vertiports/dubai-marina-vertiport.html</id>
@@ -15,6 +51,24 @@
 <category term="vertiport"/>
 <category term="certified"/>
 <summary>Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai&#x27;s second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.</summary>
+</entry>
+<entry>
+<title>How to book Dubai’s air taxi</title>
+<link href="https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html"/>
+<id>https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="answer"/>
+<category term="trial_only"/>
+<summary>Booking will run through the Uber app: &#x27;Uber Air powered by Joby&#x27; appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026.</summary>
+</entry>
+<entry>
+<title>Roads and Transport Authority — Dubai</title>
+<link href="https://evtolemirates.com/operators/rta-dubai.html"/>
+<id>https://evtolemirates.com/operators/rta-dubai.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="operator"/>
+<category term="operational"/>
+<summary>RTA Dubai oversees the Emirate&#x27;s eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.</summary>
 </entry>
 <entry>
 <title>LODD Autonomous</title>
@@ -98,15 +152,6 @@
 <summary>Al Maktoum International Airport (DWC) was the landing site of the UAE&#x27;s first piloted eVTOL flight on 9 November 2025. A formal vertiport is not confirmed by primary sources.</summary>
 </entry>
 <entry>
-<title>Archer Aviation — Abu Dhabi</title>
-<link href="https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html"/>
-<id>https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="operator"/>
-<category term="announced"/>
-<summary>Archer Aviation&#x27;s Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.</summary>
-</entry>
-<entry>
 <title>Archer Midnight (Abu Dhabi)</title>
 <link href="https://evtolemirates.com/aircraft/archer-midnight-abu-dhabi.html"/>
 <id>https://evtolemirates.com/aircraft/archer-midnight-abu-dhabi.html</id>
@@ -152,33 +197,6 @@
 <summary>We cut 13 candidate eVTOL entities from the Arab-world database because they failed our contracted/built/flight-tested/regulated bar. Honest disclosure of what was considered and rejected, with primary sources.</summary>
 </entry>
 <entry>
-<title>Dubai air taxi launch tracker</title>
-<link href="https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"/>
-<id>https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="answer"/>
-<category term="trial_only"/>
-<summary>Not flying yet. As of 1 October 2026 Dubai&#x27;s air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.</summary>
-</entry>
-<entry>
-<title>Dubai air taxi price — what is confirmed</title>
-<link href="https://evtolemirates.com/explainers/dubai-air-taxi-price.html"/>
-<id>https://evtolemirates.com/explainers/dubai-air-taxi-price.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="answer"/>
-<category term="trial_only"/>
-<summary>No fare has been announced for Dubai&#x27;s air taxi as of October 2026. The RTA says pricing is undecided — &#x27;cheaper than helicopters&#x27;, aiming at Uber/Careem parity over time. The AED 350 figure circulating online is unsourced.</summary>
-</entry>
-<entry>
-<title>Dubai air taxi routes &amp; flight times</title>
-<link href="https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html"/>
-<id>https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="answer"/>
-<category term="trial_only"/>
-<summary>Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world&#x27;s first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).</summary>
-</entry>
-<entry>
 <title>Dubai Future Foundation</title>
 <link href="https://evtolemirates.com/regulators/dubai-future-foundation.html"/>
 <id>https://evtolemirates.com/regulators/dubai-future-foundation.html</id>
@@ -213,23 +231,5 @@
 <category term="route"/>
 <category term="planned"/>
 <summary>Joby Aviation route between DXB and Dubai Mall vertiports, planned for 2026 commercial launch under exclusive RTA agreement. Primary sources verified.</summary>
-</entry>
-<entry>
-<title>DXB Vertiport</title>
-<link href="https://evtolemirates.com/vertiports/dxb-vertiport.html"/>
-<id>https://evtolemirates.com/vertiports/dxb-vertiport.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="vertiport"/>
-<category term="certified"/>
-<summary>DXB Vertiport (registered VDX) received UAE GCAA certification on 7 July 2026 — the world&#x27;s first purpose-built commercial vertiport, developed by Skyports Infrastructure at Dubai International Airport. Certified for eVTOL operations; Joby Aviation passenger service pending launch.</summary>
-</entry>
-<entry>
-<title>EHang EH216-S Mecca Hajj Flight</title>
-<link href="https://evtolemirates.com/aircraft/ehang-eh216-s-mecca.html"/>
-<id>https://evtolemirates.com/aircraft/ehang-eh216-s-mecca.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="aircraft"/>
-<category term="trial_only"/>
-<summary>The EHang EH216-S pilotless eVTOL completed its debut flight in Saudi Arabia on 12 June 2024 during the Hajj season in Mecca. First autonomous eVTOL passenger trial in the Kingdom.</summary>
 </entry>
 </feed>

@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-02",
   "name": "How to book Dubai’s air taxi",
   "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026.",
   "latitude": 25.2048,
@@ -51,6 +51,13 @@
     "url": "https://gulfnews.com/uae/dubai-air-taxi-fares-could-eventually-match-uber-careem-says-rta-ceo-1.500353007",
     "type": "press",
     "accessed": "2026-10-01"
+   },
+   {
+    "id": "national-2026-11-20",
+    "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+    "type": "press",
+    "accessed": "2026-12-02"
    }
   ],
   "i18n": {

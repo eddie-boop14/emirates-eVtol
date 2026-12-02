@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-02",
   "name": "Dubai air taxi launch tracker",
   "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
   "latitude": 25.2532,
@@ -87,6 +87,13 @@
     "type": "operator-ir",
     "accessed": "2026-11-06",
     "primary": true
+   },
+   {
+    "id": "national-2026-11-20",
+    "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+    "type": "press",
+    "accessed": "2026-12-02"
    }
   ],
   "i18n": {
@@ -119,42 +126,42 @@
     "i18n": {
      "ar": {
       "k": "الخدمة التجارية",
-      "v": "لم تُطلق (حتى 1 أكتوبر 2026)"
+      "v": "لم تُطلق (حتى 2 ديسمبر 2026)"
      },
      "fr": {
       "k": "Service commercial",
-      "v": "NON LANCÉ (au 1er octobre 2026)"
+      "v": "NON LANCÉ (au 2 décembre 2026)"
      },
      "de": {
       "k": "Kommerzieller Dienst",
-      "v": "NICHT GESTARTET (Stand 1. Okt. 2026)"
+      "v": "NICHT GESTARTET (Stand 2. Dez. 2026)"
      },
      "zh": {
       "k": "商业服务",
-      "v": "未开通（截至 2026-10-01）"
+      "v": "未开通（截至 2026-12-02）"
      }
     }
    },
    {
     "id": "stated_target",
     "k": "Stated target",
-    "v": "First passengers before end of 2026 (Joby, Feb 2026)",
+    "v": "Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026)",
     "i18n": {
      "ar": {
       "k": "الهدف المعلن",
-      "v": "أول الركاب قبل نهاية 2026 (جوبي، فبراير 2026)"
+      "v": "الإطلاق التجاري على الأرجح في الربع الثاني من 2027 (هيئة الطرق والمواصلات، 20 نوفمبر 2026)"
      },
      "fr": {
       "k": "Objectif affiché",
-      "v": "Premiers passagers avant fin 2026 (Joby, fév. 2026)"
+      "v": "Lancement commercial très probablement au 2e trimestre 2027 (RTA, 20 nov. 2026)"
      },
      "de": {
       "k": "Erklärtes Ziel",
-      "v": "Erste Passagiere vor Ende 2026 (Joby, Feb. 2026)"
+      "v": "Kommerzieller Start höchstwahrscheinlich im 2. Quartal 2027 (RTA, 20. Nov. 2026)"
      },
      "zh": {
       "k": "官方目标",
-      "v": "2026 年底前搭载首批乘客（Joby，2026 年 2 月）"
+      "v": "商业运营很可能于 2027 年第二季度启动（RTA，2026 年 11 月 20 日）"
      }
     }
    },
