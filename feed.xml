@@ -5,8 +5,26 @@
 <link href="https://evtolemirates.com/feed.xml" rel="self"/>
 <link href="https://evtolemirates.com/"/>
 <id>https://evtolemirates.com/</id>
-<updated>2026-10-19T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>American University of Dubai Vertiport</title>
+<link href="https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"/>
+<id>https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="vertiport"/>
+<category term="certified"/>
+<summary>American University of Dubai Vertiport — the Dubai Marina node (VMR) — certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026. Same site as the Dubai Marina Vertiport entry.</summary>
+</entry>
+<entry>
+<title>Dubai Marina Vertiport</title>
+<link href="https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"/>
+<id>https://evtolemirates.com/vertiports/dubai-marina-vertiport.html</id>
+<updated>2026-12-02T00:00:00Z</updated>
+<category term="vertiport"/>
+<category term="certified"/>
+<summary>Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai&#x27;s second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.</summary>
+</entry>
 <entry>
 <title>LODD Autonomous</title>
 <link href="https://evtolemirates.com/operators/lodd-autonomous.html"/>
@@ -87,15 +105,6 @@
 <category term="vertiport"/>
 <category term="announced"/>
 <summary>Al Maktoum International Airport (DWC) was the landing site of the UAE&#x27;s first piloted eVTOL flight on 9 November 2025. A formal vertiport is not confirmed by primary sources.</summary>
-</entry>
-<entry>
-<title>American University of Dubai Vertiport</title>
-<link href="https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"/>
-<id>https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="vertiport"/>
-<category term="under_construction"/>
-<summary>American University of Dubai Vertiport — the Dubai Marina node of Dubai&#x27;s eVTOL network, sited per the RTA &#x27;at Dubai Marina, within the American University in Dubai parking area&#x27;, Wasl as property partner. Under construction (Skyports, 16 April 2026).</summary>
 </entry>
 <entry>
 <title>Archer Aviation — Abu Dhabi</title>
@@ -195,15 +204,6 @@
 <category term="vertiport"/>
 <category term="planned"/>
 <summary>Dubai Mall Vertiport, announced 17 November 2025 by Joby and the RTA, with Emaar Properties as the property partner. Construction set to begin in 2026.</summary>
-</entry>
-<entry>
-<title>Dubai Marina Vertiport</title>
-<link href="https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"/>
-<id>https://evtolemirates.com/vertiports/dubai-marina-vertiport.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="vertiport"/>
-<category term="under_construction"/>
-<summary>Dubai Marina Vertiport is the second node of Dubai&#x27;s eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation&#x27;s exclusive RTA agreement. Per the RTA the site is within the American University in Dubai parking area — the same facility as the AUD Vertiport entry.</summary>
 </entry>
 <entry>
 <title>DXB ↔ Atlantis The Royal</title>
