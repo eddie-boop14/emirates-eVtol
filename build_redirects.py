@@ -37,6 +37,11 @@ out += [f"{a.ljust(w)}  {b}  301!" for a, b in rows]
 EXTRA = [("/aircrafts/*", "/aircraft/:splat"), ("/answers/*", "/explainers/:splat")]
 for pre in ("", "/ar", "/fr", "/de", "/zh"):
     EXTRA.append((f"{pre}/explainers/internal", f"{pre}/explainers/did-not-make-the-cut.html"))
+# Merged entities (Dec 2026): the American University of Dubai vertiport is the
+# Dubai Marina vertiport (VMR) -- one site, two entries until 2026-12-02.
+for pre in ("", "/ar", "/fr", "/de", "/zh"):
+    for ext in ("", ".html"):
+        EXTRA.append((f"{pre}/vertiports/american-university-of-dubai-vertiport{ext}", f"{pre}/vertiports/dubai-marina-vertiport.html"))
 out += ["", "# Retired URLs"] + [f"{a.ljust(w)}  {b}  301!" for a, b in EXTRA]
 (repo / "_redirects").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(f"  {len(rows)} redirect rules -> {repo/'_redirects'}")

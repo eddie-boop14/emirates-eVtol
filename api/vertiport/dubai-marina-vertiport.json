@@ -14,8 +14,8 @@
   "last_verified": "2026-12-02",
   "name": "Dubai Marina Vertiport",
   "meta_description": "Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.",
-  "latitude": 25.081,
-  "longitude": 55.1403,
+  "latitude": 25.0985,
+  "longitude": 55.1625,
   "sources": [
    {
     "id": "skyports-2026-04-16",
@@ -60,6 +60,27 @@
     "type": "primary",
     "accessed": "2026-12-02",
     "primary": true
+   },
+   {
+    "id": "joby-ir-2025-11-17",
+    "name": "Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes",
+    "type": "operator-ir",
+    "accessed": "2026-05-01"
+   },
+   {
+    "id": "skyports-2025-11-19",
+    "name": "Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025)",
+    "url": "https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/",
+    "type": "primary",
+    "accessed": "2026-05-01"
+   },
+   {
+    "id": "rta-2025-11",
+    "name": "RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight",
+    "type": "regulatory",
+    "accessed": "2026-05-01"
    }
   ],
   "i18n": {
@@ -136,6 +157,25 @@
      },
      "zh": {
       "k": "建造方"
+     }
+    }
+   },
+   {
+    "id": "property_partner",
+    "k": "Property partner",
+    "v": "Wasl Asset Management Group",
+    "i18n": {
+     "ar": {
+      "k": "الشريك العقاري"
+     },
+     "fr": {
+      "k": "Partenaire foncier"
+     },
+     "de": {
+      "k": "Grundstückspartner"
+     },
+     "zh": {
+      "k": "地产合作方"
      }
     }
    },

@@ -79,14 +79,21 @@ def label(s):
     return (s or '').replace('_', ' ')
 
 
+# Entities folded into another entry: their history links to the surviving page.
+MERGED = {"american-university-of-dubai-vertiport": ("dubai-marina-vertiport", "Dubai Marina Vertiport")}
+
+
 def event_line(ev):
     date, kind, slug, name, etype, old, new = ev
     if kind == 'published':
         return name
-    page = f'/{ {"answer": "explainers", "aircraft": "aircraft"}.get(etype, etype + "s") }/{slug}.html'
+    target = MERGED.get(slug, (slug,))[0]
+    page = f'/{ {"answer": "explainers", "aircraft": "aircraft"}.get(etype, etype + "s") }/{target}.html'
     link = f'<a href="{page}">{H.escape(name, quote=False)}</a>'
     if kind == 'added':
         return f'{link} added to the corpus ({etype}, status: {label(new)})'
+    if kind == 'removed' and slug in MERGED:
+        return f'{H.escape(name, quote=False)} merged into <a href="{page}">{MERGED[slug][1]}</a> (same site)'
     if kind == 'removed':
         return f'{H.escape(name, quote=False)} removed from the corpus ({etype})'
     return f'{link}: status {label(old)} → <strong>{label(new)}</strong>'

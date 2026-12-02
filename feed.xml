@@ -8,15 +8,6 @@
 <updated>2026-12-02T00:00:00Z</updated>
 <rights>CC BY 4.0</rights>
 <entry>
-<title>American University of Dubai Vertiport</title>
-<link href="https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"/>
-<id>https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<category term="vertiport"/>
-<category term="certified"/>
-<summary>American University of Dubai Vertiport — the Dubai Marina node (VMR) — certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026. Same site as the Dubai Marina Vertiport entry.</summary>
-</entry>
-<entry>
 <title>Dubai Marina Vertiport</title>
 <link href="https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"/>
 <id>https://evtolemirates.com/vertiports/dubai-marina-vertiport.html</id>
@@ -231,5 +222,14 @@
 <category term="vertiport"/>
 <category term="certified"/>
 <summary>DXB Vertiport (registered VDX) received UAE GCAA certification on 7 July 2026 — the world&#x27;s first purpose-built commercial vertiport, developed by Skyports Infrastructure at Dubai International Airport. Certified for eVTOL operations; Joby Aviation passenger service pending launch.</summary>
+</entry>
+<entry>
+<title>EHang EH216-S Mecca Hajj Flight</title>
+<link href="https://evtolemirates.com/aircraft/ehang-eh216-s-mecca.html"/>
+<id>https://evtolemirates.com/aircraft/ehang-eh216-s-mecca.html</id>
+<updated>2026-10-01T00:00:00Z</updated>
+<category term="aircraft"/>
+<category term="trial_only"/>
+<summary>The EHang EH216-S pilotless eVTOL completed its debut flight in Saudi Arabia on 12 June 2024 during the Hajj season in Mecca. First autonomous eVTOL passenger trial in the Kingdom.</summary>
 </entry>
 </feed>
