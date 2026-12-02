@@ -2,6 +2,24 @@
  "site": "evtolemirates.com",
  "events": [
   {
+   "date": "2026-12-02",
+   "kind": "status",
+   "slug": "american-university-of-dubai-vertiport",
+   "name": "American University of Dubai Vertiport",
+   "entity_type": "vertiport",
+   "old_status": "under_construction",
+   "new_status": "certified"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "status",
+   "slug": "dubai-marina-vertiport",
+   "name": "Dubai Marina Vertiport",
+   "entity_type": "vertiport",
+   "old_status": "under_construction",
+   "new_status": "certified"
+  },
+  {
    "date": "2026-10-19",
    "kind": "added",
    "slug": "lodd-autonomous",

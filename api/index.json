@@ -2,7 +2,7 @@
  "title": "evtolemirates.com entity API",
  "license": "CC BY 4.0",
  "generated": "2026-12-02",
- "count": 50,
+ "count": 49,
  "entities": [
   {
    "slug": "abu-dhabi-aviation",
@@ -75,15 +75,6 @@
    "last_verified": "2026-10-01",
    "endpoint": "https://evtolemirates.com/api/vertiport/al-maktoum-international-vertiport.json",
    "page": "https://evtolemirates.com/vertiports/al-maktoum-international-vertiport.html"
-  },
-  {
-   "slug": "american-university-of-dubai-vertiport",
-   "name": "American University of Dubai Vertiport",
-   "entity_type": "vertiport",
-   "status": "certified",
-   "last_verified": "2026-12-02",
-   "endpoint": "https://evtolemirates.com/api/vertiport/american-university-of-dubai-vertiport.json",
-   "page": "https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"
   },
   {
    "slug": "archer-aviation-abu-dhabi",
