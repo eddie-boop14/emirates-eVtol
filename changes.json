@@ -20,6 +20,15 @@
    "new_status": "certified"
   },
   {
+   "date": "2026-12-02",
+   "kind": "removed",
+   "slug": "american-university-of-dubai-vertiport",
+   "name": "American University of Dubai Vertiport",
+   "entity_type": "vertiport",
+   "old_status": "certified",
+   "new_status": null
+  },
+  {
    "date": "2026-10-19",
    "kind": "added",
    "slug": "lodd-autonomous",
