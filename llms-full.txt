@@ -12,6 +12,7 @@ Generated: 2026-12-02T00:00:00.000Z. Each entity lists status, location, last-ve
 
 
 
+
 ## Abu Dhabi Aviation
 Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
 Coordinates: 24.4332, 54.6511
@@ -114,13 +115,13 @@ Summary: RTA Dubai oversees the Emirate's eVTOL air-taxi network. Holds 6-year e
 Facts: Type: Government transport authority · Established: Emiri Decree No. 17 of 2005 · Director General: H.E. Mattar Mohammed Al Tayer · Evtol Operator Partner: Joby Aviation (6-year exclusive) · Evtol Vertiport Partner: Skyports Infrastructure (exclusive) · Status: Operational
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
-- Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
-- Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-infrastructures-design-for-vertiports-approved-in-dubai/
-- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/
+- Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
+- Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai
+- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai
 - Dubai Media Office — RTA and Joby Complete First Crewed eVTOL Aerial Taxi Flight (16 Nov 2025) (official-news), accessed 2026-05-01: https://mediaoffice.ae/en/news/2025/november/16-11/rta-and-joby-complete-first-crewed-evtol-taxi-flight
 - Joby Aviation — Joby Cements Global Lead in Air Taxi Industry with Dubai Flights (Jun 2025) (operator-ir), accessed 2026-05-01: https://www.jobyaviation.com/news/joby-cements-global-lead-in-air-taxi-industry/
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
-- Skyports Infrastructure — VDX reaches technical completion (16 Apr 2026) (operator-ir), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — VDX reaches technical completion (16 Apr 2026) (operator-ir), accessed 2026-05-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Volocopter — Volocopter as an Autonomous Air Taxi in Dubai (RTA agreement, 19 Jun 2017) (operator-ir), accessed 2026-05-01: https://www.volocopter.com/en/newsroom/volocopter-as-an-autonomous-air-taxi-in-dubai
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
 Page: https://evtolemirates.com/operators/rta-dubai.html
@@ -131,12 +132,12 @@ Coordinates: 25.2532, 55.3657
 Summary: Skyports Infrastructure: London-based vertiport developer, exclusive builder of Dubai's Joby/RTA vertiport network. VDX GCAA-certified 7 July 2026. Signed a binding Ras Al Khaimah four-vertiport agreement on 28 Sep 2026 (launch target Q3 2027).
 Facts: Type: Vertiport developer & operator · Hq: London, United Kingdom · Ceo: Duncan Walker · Lead Investor: ACS Group (via Iridium) — Series C April 2024 · Dubai Role: Exclusive vertiport builder & operator · First Vertiport: VDX (Dubai International Airport) · Status: Operational; VDX GCAA-certified 7 July 2026
 Primary sources:
-- Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-infrastructures-design-for-vertiports-approved-in-dubai/
-- Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
-- Skyports Infrastructure — Series C in excess of $110M led by ACS (April 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-raises-in-excess-of-110m-in-series-c-round-led-by-new-investment-from-acs/
-- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/
-- Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out (19 Nov 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/
-- Skyports Infrastructure — Air taxi ready: VDX reaches technical completion (16 Apr 2026) (operator-ir), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai
+- Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
+- Skyports Infrastructure — Series C in excess of $110M led by ACS (April 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-raises-in-excess-of-110m-in-series-c-round-led-by-new-investment-from-acs
+- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai
+- Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out (19 Nov 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
+- Skyports Infrastructure — Air taxi ready: VDX reaches technical completion (16 Apr 2026) (operator-ir), accessed 2026-05-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Skyports Infrastructure — UAE makes global aviation history with certification of world's first purpose-built commercial vertiport (7 Jul 2026) (primary), accessed 2026-08-22: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - Skyports Infrastructure — RAKTA and Skyports sign binding Definitive Agreement for a four-vertiport Ras Al Khaimah network (28 Sep 2026) (primary), accessed 2026-10-01: https://skyports.net/post/ras-al-khaimah-begins-aam-network-landmark-agreement-skyports
@@ -344,8 +345,8 @@ Primary sources:
 - Joby Aviation IR - Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Joby Aviation IR - Dubai Air Taxi Network Takes Flight: Joby Completes Landmark Flight and Announces Next Vertiport Locations (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - RTA Dubai - Successful First Crewed Electric Aerial Taxi Flight (16 Nov 2025) (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
-- Skyports Infrastructure - VDX reaches topping-out construction milestone (19 Nov 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/
-- Skyports Infrastructure - 2025 Wrapped year-end review (24 Dec 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/skyports-infrastructure-2025-wrapped/
+- Skyports Infrastructure - VDX reaches topping-out construction milestone (19 Nov 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
+- Skyports Infrastructure - 2025 Wrapped year-end review (24 Dec 2025) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-infrastructure-2025-wrapped
 - Joby Aviation - Q4 2025 / FY 2025 earnings call (25 Feb 2026) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/
 Page: https://evtolemirates.com/vertiports/atlantis-the-royal-vertiport.html
 
@@ -356,8 +357,8 @@ Summary: DXB Vertiport (registered VDX) received UAE GCAA certification on 7 Jul
 Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Aircraft: Joby S4 · Status: GCAA-certified 7 July 2026; commercial operations targeted 2026 · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-07-28: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
-- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
+- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (16 Nov 2025) (regulatory), accessed 2026-05-20: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
@@ -373,8 +374,8 @@ Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Build
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
-- Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 Page: https://evtolemirates.com/vertiports/dubai-mall-vertiport.html
 
@@ -384,14 +385,14 @@ Coordinates: 25.0985, 55.1625
 Summary: Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.
 Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Wasl Asset Management Group · Aircraft: Joby S4 · Status: GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
-- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
+- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
 - GCAA UAE — Air-taxi certification target Q3 2026 (Saif Mohammed Al Suwaidi, 3 Nov 2025) (regulatory), accessed 2026-05-20: https://www.thenationalnews.com/business/aviation/2025/11/03/uae-air-taxi-certification-to-be-completed-by-third-quarter-of-next-year-regulator-says/
 - Joby Aviation — Q3 2026 Letter to Shareholders (4 Nov 2026) (operator-ir), accessed 2026-11-06: https://d1io3yog0oux5.cloudfront.net/_980d8bfcc1656117460efb6ab040a346/jobyaviation/db/1110/9894/shareholder_letter/Joby_Aviation_2026-Q3-Ltr_to_Shareholders_FINAL110426.pdf
 - Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-02: https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
-- Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/
+- Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-02: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
 Page: https://evtolemirates.com/vertiports/dubai-marina-vertiport.html
@@ -416,8 +417,8 @@ Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Build
 Primary sources:
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
-- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
+- Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
 Page: https://evtolemirates.com/vertiports/palm-jumeirah-vertiport.html
 
 ## Zayed International (AUH) Vertiport
@@ -530,7 +531,7 @@ Facts: Type: Government foresight & innovation authority · Established: 2016 ·
 Primary sources:
 - Dubai Future Foundation — About (primary), accessed 2026-08-22: https://www.dubaifuture.ae/
 - Dubai Future Foundation — Reach Us (primary), accessed 2026-05-01: https://www.dubaifuture.ae/reach-us
-- Office of H.H. Sheikh Hamdan bin Mohammed — Belhoul named CEO of Dubai Future Foundation (official-news), accessed 2026-05-01: https://hamdan.ae/en-us/news/details?nid=2958
+- Office of H.H. Sheikh Hamdan bin Mohammed — Belhoul named CEO of Dubai Future Foundation (official-news), accessed 2026-05-01: https://hamdan.ae/en/latest-news/2958
 - Dubai Future Foundation — Sheikh Hamdan launches Dubai Programme to Enable Drone Transportation (primary), accessed 2026-05-01: https://www.dubaifuture.ae/dubai-future-foundation/hamdan-bin-mohammed-launches-dubai-programme-to-enable-drone-transportation/
 - Dubai Future Foundation — BVLOS Drone Delivery Program (primary), accessed 2026-05-01: https://www.dubaifuture.ae/bvlos-drone-delivery-program
 - Dubai Future Foundation — Dubai Future Labs signs with UAE tech company Eanan at Dubai Airshow (primary), accessed 2026-05-01: https://www.dubaifuture.ae/latest-news/dubai-future-labs-signs-with-uae-tech-company-eanan-at-dubai-airshow-to-boost-drone-rd/
@@ -638,7 +639,7 @@ Primary sources:
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (Nov 2025) (regulatory), accessed 2026-10-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-10-01: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-10-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-10-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - The National — Dubai's air taxis primed for lift-off after approval for first vertiport (7 Jul 2026) (press), accessed 2026-10-01: https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/
 - Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-10-01: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
@@ -651,12 +652,12 @@ Summary: Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified v
 Facts: Commercial service: NOT LAUNCHED (as of 1 Oct 2026) · Stated target: Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
-- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (primary), accessed 2026-10-01: https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/
+- Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (primary), accessed 2026-10-01: https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai
 - Joby Aviation IR — Joby Cements Global Lead with Dubai Flights (30 Jun 2025) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/132/joby-cements-global-lead-in-air-taxi-industry-with-dubai
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Gulf News — Dubai air taxi fares could eventually match Uber, Careem, says RTA CEO (20 Nov 2025) (press), accessed 2026-10-01: https://gulfnews.com/uae/dubai-air-taxi-fares-could-eventually-match-uber-careem-says-rta-ceo-1.500353007
 - Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-10-01: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
-- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-10-01: https://skyports.net/worlds-first-commercial-vertiport-technical-completion/
+- Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-10-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-10-01: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - The National — Dubai's air taxis primed for lift-off after approval for first vertiport (7 Jul 2026) (press), accessed 2026-10-01: https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/
 - Joby Aviation — Q3 2026 Letter to Shareholders (4 Nov 2026) (operator-ir), accessed 2026-11-06: https://d1io3yog0oux5.cloudfront.net/_980d8bfcc1656117460efb6ab040a346/jobyaviation/db/1110/9894/shareholder_letter/Joby_Aviation_2026-Q3-Ltr_to_Shareholders_FINAL110426.pdf
