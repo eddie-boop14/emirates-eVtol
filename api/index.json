@@ -81,7 +81,7 @@
    "name": "Archer Aviation — Abu Dhabi",
    "entity_type": "operator",
    "status": "announced",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/operator/archer-aviation-abu-dhabi.json",
    "page": "https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html"
   },
@@ -135,7 +135,7 @@
    "name": "Dubai air taxi launch tracker",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-launch-tracker.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"
   },
@@ -144,7 +144,7 @@
    "name": "Dubai air taxi price — what is confirmed",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-price.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-price.html"
   },
@@ -153,7 +153,7 @@
    "name": "Dubai air taxi routes & flight times",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-routes-and-times.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html"
   },
@@ -270,7 +270,7 @@
    "name": "How to book Dubai’s air taxi",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/how-to-book-dubai-air-taxi.json",
    "page": "https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html"
   },
@@ -369,7 +369,7 @@
    "name": "Roads and Transport Authority — Dubai",
    "entity_type": "operator",
    "status": "operational",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/operator/rta-dubai.json",
    "page": "https://evtolemirates.com/operators/rta-dubai.html"
   },

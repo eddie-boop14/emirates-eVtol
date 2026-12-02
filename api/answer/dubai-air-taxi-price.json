@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-02",
   "name": "Dubai air taxi price — what is confirmed",
   "meta_description": "No fare has been announced for Dubai's air taxi as of October 2026. The RTA says pricing is undecided — 'cheaper than helicopters', aiming at Uber/Careem parity over time. The AED 350 figure circulating online is unsourced.",
   "latitude": 25.2048,
@@ -51,6 +51,13 @@
     "url": "https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/",
     "type": "press",
     "accessed": "2026-10-01"
+   },
+   {
+    "id": "national-2026-11-20",
+    "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+    "type": "press",
+    "accessed": "2026-12-02"
    }
   ],
   "i18n": {
@@ -217,23 +224,23 @@
    {
     "id": "service_status",
     "k": "Service status",
-    "v": "Not launched; expected before end of 2026",
+    "v": "Not launched; expected in Q2 2027 (RTA target, Nov 2026)",
     "i18n": {
      "ar": {
       "k": "حالة الخدمة",
-      "v": "لم تنطلق؛ متوقعة قبل نهاية 2026"
+      "v": "لم تنطلق؛ متوقعة في الربع الثاني من 2027 (هدف هيئة الطرق والمواصلات، نوفمبر 2026)"
      },
      "fr": {
       "k": "État du service",
-      "v": "Non lancé ; attendu avant fin 2026"
+      "v": "Non lancé ; attendu au 2e trimestre 2027 (objectif RTA, nov. 2026)"
      },
      "de": {
       "k": "Dienststatus",
-      "v": "Nicht gestartet; erwartet vor Ende 2026"
+      "v": "Nicht gestartet; erwartet im 2. Quartal 2027 (RTA-Ziel, Nov. 2026)"
      },
      "zh": {
       "k": "服务状态",
-      "v": "尚未开通；预计 2026 年底前"
+      "v": "尚未开通；预计 2027 年第二季度（RTA 目标，2026 年 11 月）"
      }
     }
    }

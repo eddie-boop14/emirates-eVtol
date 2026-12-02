@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "operational",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-02",
   "name": "Roads and Transport Authority — Dubai",
   "meta_description": "RTA Dubai oversees the Emirate's eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.",
   "latitude": 25.2532,
@@ -79,6 +79,13 @@
     "url": "https://www.volocopter.com/en/newsroom/volocopter-as-an-autonomous-air-taxi-in-dubai",
     "type": "operator-ir",
     "accessed": "2026-05-01"
+   },
+   {
+    "id": "national-2026-11-20",
+    "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+    "type": "press",
+    "accessed": "2026-12-02"
    }
   ],
   "i18n": {
