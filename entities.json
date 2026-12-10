@@ -2393,7 +2393,7 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-10",
    "name": "Dubai air taxi launch tracker",
    "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
    "latitude": 25.2532,
@@ -2476,6 +2476,13 @@
      "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
      "type": "press",
      "accessed": "2026-12-02"
+    },
+    {
+     "id": "gulf-news-2026-12-10",
+     "name": "Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026)",
+     "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263",
+     "type": "press",
+     "accessed": "2026-12-10"
     }
    ],
    "i18n": {
@@ -7413,7 +7420,7 @@
    "country": "UAE",
    "city": "Abu Dhabi",
    "status": "planned",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "name": "REGENT Craft, Inc.",
    "meta_description": "REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.",
    "latitude": 24.4539,
@@ -7506,6 +7513,13 @@
      "type": "operator-ir",
      "accessed": "2026-07-28",
      "primary": true
+    },
+    {
+     "id": "admo-2026-12-07",
+     "name": "Abu Dhabi Media Office — Abu Dhabi strengthens next-generation mobility infrastructure with technology-driven partnerships for sustainable maritime transport (7 Dec 2026)",
+     "url": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/",
+     "type": "government",
+     "accessed": "2026-12-10"
     }
    ],
    "i18n": {

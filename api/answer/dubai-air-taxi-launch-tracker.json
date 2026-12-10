@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-10",
   "name": "Dubai air taxi launch tracker",
   "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
   "latitude": 25.2532,
@@ -94,6 +94,13 @@
     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
     "type": "press",
     "accessed": "2026-12-02"
+   },
+   {
+    "id": "gulf-news-2026-12-10",
+    "name": "Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026)",
+    "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263",
+    "type": "press",
+    "accessed": "2026-12-10"
    }
   ],
   "i18n": {

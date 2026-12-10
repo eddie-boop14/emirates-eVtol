@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "planned",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-10",
   "name": "REGENT Craft, Inc.",
   "meta_description": "REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.",
   "latitude": 24.4539,
@@ -104,6 +104,13 @@
     "type": "operator-ir",
     "accessed": "2026-07-28",
     "primary": true
+   },
+   {
+    "id": "admo-2026-12-07",
+    "name": "Abu Dhabi Media Office — Abu Dhabi strengthens next-generation mobility infrastructure with technology-driven partnerships for sustainable maritime transport (7 Dec 2026)",
+    "url": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/",
+    "type": "government",
+    "accessed": "2026-12-10"
    }
   ],
   "i18n": {

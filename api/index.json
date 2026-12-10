@@ -1,7 +1,7 @@
 {
  "title": "evtolemirates.com entity API",
  "license": "CC BY 4.0",
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "count": 49,
  "entities": [
   {
@@ -135,7 +135,7 @@
    "name": "Dubai air taxi launch tracker",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-10",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-launch-tracker.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"
   },
@@ -360,7 +360,7 @@
    "name": "REGENT Craft, Inc.",
    "entity_type": "operator",
    "status": "planned",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "endpoint": "https://evtolemirates.com/api/operator/regent-seaglider.json",
    "page": "https://evtolemirates.com/operators/regent-seaglider.html"
   },

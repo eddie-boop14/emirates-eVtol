@@ -2,7 +2,8 @@
 
 > Independent primary-source reference for eVTOL infrastructure in the United Arab Emirates: operators, aircraft, vertiports, routes, regulators across Dubai and Abu Dhabi. Every claim traces to a named primary source. No aggregation, no invented launch dates.
 
-Generated: 2026-12-02T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+Generated: 2026-12-10T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+
 
 
 
@@ -91,7 +92,7 @@ Primary sources:
 Page: https://evtolemirates.com/operators/lodd-autonomous.html
 
 ## REGENT Craft, Inc.
-Type: operator | Status: planned | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
+Type: operator | Status: planned | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-10
 Coordinates: 24.4539, 54.3773
 Summary: REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.
 Facts: Headquarters: North Kingstown, Rhode Island, United States · Craft: Viceroy seaglider — 12 passengers or roughly 1,600 kg of cargo, all-electric · Company-stated performance: Up to 180 mph (about 290 km/h) on routes up to 180 miles (about 290 km) per charge · Regulatory class: Maritime vessel — Type A wing-in-ground-effect craft, not an aircraft; US Coast Guard and Lloyd's Register, not the FAA or GCAA · UAE anchor partner: Strategic Development Fund, an EDGE Group company; investor since 2023, initial joint-venture agreement 26 February 2025 · UAE government engagement: Memoranda with the Abu Dhabi Investment Office and the Department of Municipalities and Transport, April 2024 · UAE service target: 2027 entry into service stated by the company and by SDF; no UAE sea trial has taken place
@@ -107,6 +108,7 @@ Primary sources:
 - REGENT — REGENT to Reveal the Future of Maritime Mobility at Dubai Airshow (operator-ir), accessed 2026-07-28: https://www.regentcraft.com/news/regent-to-reveal-the-future-of-maritime-mobility-at-dubai-airshow
 - Abu Dhabi Government Media Office — DCT Abu Dhabi signs agreement with VERSA Advanced Maritime Services to introduce Seaglider operations across emirate by 2028 (government), accessed 2026-07-28: https://www.mediaoffice.abudhabi/en/transport/department-of-culture-and-tourism-abu-dhabi-signs-agreement-with-versa-advanced-maritime-services-to-introduce-seaglider-operations-across-emirate-by-2028/
 - REGENT — ADNOC L&S Selects REGENT Seagliders for Offshore Energy Logistics in the UAE (operator-ir), accessed 2026-07-28: https://www.globenewswire.com/news-release/2025/01/28/3016721/0/en/ADNOC-L-S-Selects-REGENT-Seagliders-for-Offshore-Energy-Logistics-in-the-UAE.html
+- Abu Dhabi Media Office — Abu Dhabi strengthens next-generation mobility infrastructure with technology-driven partnerships for sustainable maritime transport (7 Dec 2026) (government), accessed 2026-12-10: https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/
 Page: https://evtolemirates.com/operators/regent-seaglider.html
 
 ## Roads and Transport Authority — Dubai
@@ -647,7 +649,7 @@ Primary sources:
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html
 
 ## Dubai air taxi launch tracker
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-10
 Coordinates: 25.2532, 55.3657
 Summary: Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.
 Facts: Commercial service: NOT LAUNCHED (as of 1 Oct 2026) · Stated target: Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
@@ -663,4 +665,5 @@ Primary sources:
 - The National — Dubai's air taxis primed for lift-off after approval for first vertiport (7 Jul 2026) (press), accessed 2026-10-01: https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/
 - Joby Aviation — Q3 2026 Letter to Shareholders (4 Nov 2026) (operator-ir), accessed 2026-11-06: https://d1io3yog0oux5.cloudfront.net/_980d8bfcc1656117460efb6ab040a346/jobyaviation/db/1110/9894/shareholder_letter/Joby_Aviation_2026-Q3-Ltr_to_Shareholders_FINAL110426.pdf
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
+- Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026) (press), accessed 2026-12-10: https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html
