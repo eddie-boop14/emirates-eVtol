@@ -5,8 +5,26 @@
 <link href="https://evtolemirates.com/feed.xml" rel="self"/>
 <link href="https://evtolemirates.com/"/>
 <id>https://evtolemirates.com/</id>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-10T00:00:00Z</updated>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>Dubai air taxi launch tracker</title>
+<link href="https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"/>
+<id>https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<category term="answer"/>
+<category term="trial_only"/>
+<summary>Not flying yet. As of 1 October 2026 Dubai&#x27;s air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.</summary>
+</entry>
+<entry>
+<title>REGENT Craft, Inc.</title>
+<link href="https://evtolemirates.com/operators/regent-seaglider.html"/>
+<id>https://evtolemirates.com/operators/regent-seaglider.html</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<category term="operator"/>
+<category term="planned"/>
+<summary>REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.</summary>
+</entry>
 <entry>
 <title>Archer Aviation — Abu Dhabi</title>
 <link href="https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html"/>
@@ -15,15 +33,6 @@
 <category term="operator"/>
 <category term="announced"/>
 <summary>Archer Aviation&#x27;s Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.</summary>
-</entry>
-<entry>
-<title>Dubai air taxi launch tracker</title>
-<link href="https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"/>
-<id>https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html</id>
-<updated>2026-12-02T00:00:00Z</updated>
-<category term="answer"/>
-<category term="trial_only"/>
-<summary>Not flying yet. As of 1 October 2026 Dubai&#x27;s air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.</summary>
 </entry>
 <entry>
 <title>Dubai air taxi price — what is confirmed</title>
@@ -222,14 +231,5 @@
 <category term="route"/>
 <category term="planned"/>
 <summary>Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement.</summary>
-</entry>
-<entry>
-<title>DXB ↔ Dubai Mall</title>
-<link href="https://evtolemirates.com/routes/dxb-to-dubai-mall.html"/>
-<id>https://evtolemirates.com/routes/dxb-to-dubai-mall.html</id>
-<updated>2026-10-01T00:00:00Z</updated>
-<category term="route"/>
-<category term="planned"/>
-<summary>Joby Aviation route between DXB and Dubai Mall vertiports, planned for 2026 commercial launch under exclusive RTA agreement. Primary sources verified.</summary>
 </entry>
 </feed>
