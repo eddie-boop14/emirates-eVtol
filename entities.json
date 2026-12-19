@@ -1323,213 +1323,12 @@
    ]
   },
   {
-   "slug": "american-university-of-dubai-vertiport",
-   "entity_type": "vertiport",
-   "country": "UAE",
-   "city": "Dubai",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
-   "published": "2026-05-01",
-   "name": "American University of Dubai Vertiport",
-   "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026).",
-   "latitude": 25.0985,
-   "longitude": 55.1625,
-   "sources": [
-    {
-     "id": "joby-ir-2024-02-11",
-     "name": "Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024)",
-     "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae",
-     "type": "operator-ir",
-     "accessed": "2026-05-01"
-    },
-    {
-     "id": "joby-ir-2025-11-17",
-     "name": "Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025)",
-     "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes",
-     "type": "operator-ir",
-     "accessed": "2026-05-01"
-    },
-    {
-     "id": "skyports-2025-11-19",
-     "name": "Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/",
-     "type": "primary",
-     "accessed": "2026-05-01"
-    },
-    {
-     "id": "skyports-2026-04-16",
-     "name": "Skyports Infrastructure — World's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
-     "type": "primary",
-     "accessed": "2026-05-01"
-    },
-    {
-     "id": "rta-2025-11",
-     "name": "RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight",
-     "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight",
-     "type": "regulatory",
-     "accessed": "2026-05-01"
-    }
-   ],
-   "i18n": {
-    "en": {
-     "name": "American University of Dubai Vertiport",
-     "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
-    },
-    "ar": {
-     "name": "American University of Dubai Vertiport",
-     "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
-    },
-    "fr": {
-     "name": "American University of Dubai Vertiport",
-     "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
-    },
-    "de": {
-     "name": "American University of Dubai Vertiport",
-     "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
-    },
-    "zh": {
-     "name": "American University of Dubai Vertiport",
-     "meta_description": "American University of Dubai Vertiport — the Dubai Marina node of Dubai's eVTOL network, sited per the RTA 'at Dubai Marina, within the American University in Dubai parking area', Wasl as property partner. Under construction (Skyports, 16 April 2026)."
-    }
-   },
-   "facts": [
-    {
-     "id": "type",
-     "k": "Type",
-     "v": "Vertiport",
-     "i18n": {
-      "ar": {
-       "k": "النوع"
-      },
-      "de": {
-       "k": "Typ"
-      },
-      "zh": {
-       "k": "类型"
-      }
-     }
-    },
-    {
-     "id": "operator",
-     "k": "Operator",
-     "v": "Joby Aviation (under RTA agreement)",
-     "i18n": {
-      "ar": {
-       "k": "المشغّل"
-      },
-      "fr": {
-       "k": "Exploitant"
-      },
-      "de": {
-       "k": "Betreiber"
-      },
-      "zh": {
-       "k": "运营方"
-      }
-     }
-    },
-    {
-     "id": "builder",
-     "k": "Builder",
-     "v": "Skyports Infrastructure",
-     "i18n": {
-      "ar": {
-       "k": "جهة الإنشاء"
-      },
-      "fr": {
-       "k": "Constructeur"
-      },
-      "de": {
-       "k": "Errichter"
-      },
-      "zh": {
-       "k": "建造方"
-      }
-     }
-    },
-    {
-     "id": "property_partner",
-     "k": "Property partner",
-     "v": "Wasl Asset Management Group",
-     "i18n": {
-      "ar": {
-       "k": "الشريك العقاري"
-      },
-      "fr": {
-       "k": "Partenaire foncier"
-      },
-      "de": {
-       "k": "Grundstückspartner"
-      },
-      "zh": {
-       "k": "地产合作方"
-      }
-     }
-    },
-    {
-     "id": "aircraft",
-     "k": "Aircraft",
-     "v": "Joby S4",
-     "i18n": {
-      "ar": {
-       "k": "الطائرة"
-      },
-      "fr": {
-       "k": "Aéronef"
-      },
-      "de": {
-       "k": "Luftfahrzeug"
-      },
-      "zh": {
-       "k": "飞行器"
-      }
-     }
-    },
-    {
-     "id": "status",
-     "k": "Status",
-     "v": "Under construction · 2026 network",
-     "i18n": {
-      "ar": {
-       "k": "الحالة"
-      },
-      "fr": {
-       "k": "Statut"
-      },
-      "zh": {
-       "k": "状态"
-      }
-     }
-    },
-    {
-     "id": "exclusivity",
-     "k": "Exclusivity",
-     "v": "Joby — 6 years from commercial launch",
-     "i18n": {
-      "ar": {
-       "k": "الحصرية"
-      },
-      "fr": {
-       "k": "Exclusivité"
-      },
-      "de": {
-       "k": "Exklusivität"
-      },
-      "zh": {
-       "k": "独家权益"
-      }
-     }
-    }
-   ]
-  },
-  {
    "slug": "archer-aviation-abu-dhabi",
    "entity_type": "operator",
    "country": "UAE",
    "city": "Abu Dhabi",
    "status": "announced",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "published": "2026-05-01",
    "name": "Archer Aviation — Abu Dhabi",
    "meta_description": "Archer Aviation's Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.",
@@ -2133,14 +1932,14 @@
     {
      "id": "skyports-2025-11-19",
      "name": "Skyports Infrastructure - VDX reaches topping-out construction milestone (19 Nov 2025)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/",
+     "url": "https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-2025-wrapped",
      "name": "Skyports Infrastructure - 2025 Wrapped year-end review (24 Dec 2025)",
-     "url": "https://skyports.net/skyports-infrastructure-2025-wrapped/",
+     "url": "https://skyports.net/post/skyports-infrastructure-2025-wrapped",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
@@ -2608,7 +2407,7 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "published": "2026-08-22",
    "name": "Dubai air taxi launch tracker",
    "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
@@ -2625,7 +2424,7 @@
     {
      "id": "skyports-2024-11-12",
      "name": "Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024)",
-     "url": "https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/",
+     "url": "https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai",
      "type": "primary",
      "accessed": "2026-10-01"
     },
@@ -2660,7 +2459,7 @@
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-10-01"
     },
@@ -2685,6 +2484,27 @@
      "type": "operator-ir",
      "accessed": "2026-11-06",
      "primary": true
+    },
+    {
+     "id": "skyports-2026-11-18",
+     "name": "Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026)",
+     "url": "https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route",
+     "type": "primary",
+     "accessed": "2026-12-02"
+    },
+    {
+     "id": "national-2026-11-20",
+     "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+     "type": "press",
+     "accessed": "2026-12-02"
+    },
+    {
+     "id": "gulf-news-2026-12-10",
+     "name": "Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026)",
+     "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263",
+     "type": "press",
+     "accessed": "2026-12-10"
     }
    ],
    "i18n": {
@@ -2717,42 +2537,42 @@
      "i18n": {
       "ar": {
        "k": "الخدمة التجارية",
-       "v": "لم تُطلق (حتى 1 أكتوبر 2026)"
+       "v": "لم تُطلق (حتى 2 ديسمبر 2026)"
       },
       "fr": {
        "k": "Service commercial",
-       "v": "NON LANCÉ (au 1er octobre 2026)"
+       "v": "NON LANCÉ (au 2 décembre 2026)"
       },
       "de": {
        "k": "Kommerzieller Dienst",
-       "v": "NICHT GESTARTET (Stand 1. Okt. 2026)"
+       "v": "NICHT GESTARTET (Stand 2. Dez. 2026)"
       },
       "zh": {
        "k": "商业服务",
-       "v": "未开通（截至 2026-10-01）"
+       "v": "未开通（截至 2026-12-02）"
       }
      }
     },
     {
      "id": "stated_target",
      "k": "Stated target",
-     "v": "First passengers before end of 2026 (Joby, Feb 2026)",
+     "v": "Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026)",
      "i18n": {
       "ar": {
        "k": "الهدف المعلن",
-       "v": "أول الركاب قبل نهاية 2026 (جوبي، فبراير 2026)"
+       "v": "الإطلاق التجاري على الأرجح في الربع الثاني من 2027 (هيئة الطرق والمواصلات، 20 نوفمبر 2026)"
       },
       "fr": {
        "k": "Objectif affiché",
-       "v": "Premiers passagers avant fin 2026 (Joby, fév. 2026)"
+       "v": "Lancement commercial très probablement au 2e trimestre 2027 (RTA, 20 nov. 2026)"
       },
       "de": {
        "k": "Erklärtes Ziel",
-       "v": "Erste Passagiere vor Ende 2026 (Joby, Feb. 2026)"
+       "v": "Kommerzieller Start höchstwahrscheinlich im 2. Quartal 2027 (RTA, 20. Nov. 2026)"
       },
       "zh": {
        "k": "官方目标",
-       "v": "2026 年底前搭载首批乘客（Joby，2026 年 2 月）"
+       "v": "商业运营很可能于 2027 年第二季度启动（RTA，2026 年 11 月 20 日）"
       }
      }
     },
@@ -2877,7 +2697,7 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "published": "2026-08-22",
    "name": "Dubai air taxi price — what is confirmed",
    "meta_description": "No fare has been announced for Dubai's air taxi as of October 2026. The RTA says pricing is undecided — 'cheaper than helicopters', aiming at Uber/Careem parity over time. The AED 350 figure circulating online is unsourced.",
@@ -2918,6 +2738,13 @@
      "url": "https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/",
      "type": "press",
      "accessed": "2026-10-01"
+    },
+    {
+     "id": "national-2026-11-20",
+     "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+     "type": "press",
+     "accessed": "2026-12-02"
     }
    ],
    "i18n": {
@@ -3084,23 +2911,23 @@
     {
      "id": "service_status",
      "k": "Service status",
-     "v": "Not launched; expected before end of 2026",
+     "v": "Not launched; expected in Q2 2027 (RTA target, Nov 2026)",
      "i18n": {
       "ar": {
        "k": "حالة الخدمة",
-       "v": "لم تنطلق؛ متوقعة قبل نهاية 2026"
+       "v": "لم تنطلق؛ متوقعة في الربع الثاني من 2027 (هدف هيئة الطرق والمواصلات، نوفمبر 2026)"
       },
       "fr": {
        "k": "État du service",
-       "v": "Non lancé ; attendu avant fin 2026"
+       "v": "Non lancé ; attendu au 2e trimestre 2027 (objectif RTA, nov. 2026)"
       },
       "de": {
        "k": "Dienststatus",
-       "v": "Nicht gestartet; erwartet vor Ende 2026"
+       "v": "Nicht gestartet; erwartet im 2. Quartal 2027 (RTA-Ziel, Nov. 2026)"
       },
       "zh": {
        "k": "服务状态",
-       "v": "尚未开通；预计 2026 年底前"
+       "v": "尚未开通；预计 2027 年第二季度（RTA 目标，2026 年 11 月）"
       }
      }
     }
@@ -3112,10 +2939,10 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "published": "2026-08-22",
    "name": "Dubai air taxi routes & flight times",
-   "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).",
+   "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).",
    "latitude": 25.2532,
    "longitude": 55.3657,
    "sources": [
@@ -3143,7 +2970,7 @@
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-10-01"
     },
@@ -3160,28 +2987,35 @@
      "url": "https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby",
      "type": "operator-ir",
      "accessed": "2026-10-01"
+    },
+    {
+     "id": "national-2026-11-20",
+     "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+     "type": "press",
+     "accessed": "2026-12-02"
     }
    ],
    "i18n": {
     "en": {
      "name": "Dubai air taxi routes & flight times",
-     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
+     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
     },
     "ar": {
      "name": "Dubai air taxi routes & flight times",
-     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
+     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
     },
     "fr": {
      "name": "Dubai air taxi routes & flight times",
-     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
+     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
     },
     "de": {
      "name": "Dubai air taxi routes & flight times",
-     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
+     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
     },
     "zh": {
      "name": "Dubai air taxi routes & flight times",
-     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (under construction), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
+     "meta_description": "Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025)."
     }
    },
    "facts": [
@@ -3255,7 +3089,7 @@
     {
      "id": "dubai_marina_site",
      "k": "Dubai Marina site",
-     "v": "AUD parking area (Wasl) — under construction",
+     "v": "AUD parking area (Wasl) — GCAA-certified (announced 18 Nov 2026)",
      "i18n": {
       "ar": {
        "k": "موقع دبي مارينا",
@@ -3376,7 +3210,7 @@
     {
      "id": "hamdan-belhoul-ceo",
      "name": "Office of H.H. Sheikh Hamdan bin Mohammed — Belhoul named CEO of Dubai Future Foundation",
-     "url": "https://hamdan.ae/en-us/news/details?nid=2958",
+     "url": "https://hamdan.ae/en/latest-news/2958",
      "type": "official-news",
      "accessed": "2026-05-01"
     },
@@ -3532,14 +3366,14 @@
     {
      "id": "skyports-2025-11-19",
      "name": "Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out milestone (19 Nov 2025)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/",
+     "url": "https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone",
      "type": "primary",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-05-01"
     },
@@ -3724,18 +3558,18 @@
    "entity_type": "vertiport",
    "country": "UAE",
    "city": "Dubai",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
+   "status": "certified",
+   "last_verified": "2026-12-02",
    "published": "2026-05-20",
    "name": "Dubai Marina Vertiport",
-   "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement. Per the RTA the site is within the American University in Dubai parking area — the same facility as the AUD Vertiport entry.",
-   "latitude": 25.081,
-   "longitude": 55.1403,
+   "meta_description": "Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.",
+   "latitude": 25.0985,
+   "longitude": 55.1625,
    "sources": [
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-05-20"
     },
@@ -3749,7 +3583,7 @@
     {
      "id": "skyports-2024-02-12",
      "name": "Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024)",
-     "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+     "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
      "type": "primary",
      "accessed": "2026-05-20"
     },
@@ -3769,33 +3603,62 @@
      "primary": true
     },
     {
+     "id": "skyports-2026-11-18",
+     "name": "Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026)",
+     "url": "https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route",
+     "type": "primary",
+     "accessed": "2026-12-02",
+     "primary": true
+    },
+    {
      "id": "joby-ir-2025-11-17",
      "name": "Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025)",
      "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes",
      "type": "operator-ir",
-     "accessed": "2026-05-20"
+     "accessed": "2026-05-01"
+    },
+    {
+     "id": "skyports-2025-11-19",
+     "name": "Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025)",
+     "url": "https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone",
+     "type": "primary",
+     "accessed": "2026-05-01"
+    },
+    {
+     "id": "rta-2025-11",
+     "name": "RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight",
+     "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight",
+     "type": "regulatory",
+     "accessed": "2026-05-01"
+    },
+    {
+     "id": "rta-2026-11-18",
+     "name": "RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026)",
+     "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification",
+     "type": "government",
+     "accessed": "2026-12-02"
     }
    ],
    "i18n": {
     "en": {
      "name": "Dubai Marina Vertiport",
-     "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement."
+     "meta_description": "Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet."
     },
     "ar": {
      "name": "Dubai Marina Vertiport",
-     "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement."
+     "meta_description": "حصلت مطار دبي مارينا العمودي (VMR) على اعتماد الهيئة العامة للطيران المدني (GCAA) للعمليات التجارية لطائرات eVTOL، وأُعلن ذلك في 18 نوفمبر 2026 — وهي ثاني محطة معتمدة في دبي. من VMR إلى VDX في أقل من 10 دقائق؛ لم يُحدَّد موعد للإطلاق بعد."
     },
     "fr": {
      "name": "Dubai Marina Vertiport",
-     "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement."
+     "meta_description": "Le vertiport de Dubai Marina (VMR) a été certifié par la GCAA des Émirats arabes unis pour l'exploitation commerciale d'eVTOL, annonce du 18 novembre 2026 — le deuxième vertiport certifié de Dubaï. VMR–VDX en moins de 10 minutes ; aucune date de lancement."
     },
     "de": {
      "name": "Dubai Marina Vertiport",
-     "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement."
+     "meta_description": "Der Dubai Marina Vertiport (VMR) wurde von der GCAA der VAE für den kommerziellen eVTOL-Betrieb zertifiziert, bekannt gegeben am 18. November 2026 – Dubais zweiter zertifizierter Vertiport. VMR–VDX in unter 10 Minuten; noch kein Starttermin."
     },
     "zh": {
      "name": "Dubai Marina Vertiport",
-     "meta_description": "Dubai Marina Vertiport is the second node of Dubai's eVTOL network. Confirmed under construction by Skyports Infrastructure as of 16 April 2026, under Joby Aviation's exclusive RTA agreement."
+     "meta_description": "迪拜滨海垂直起降港（VMR）已获阿联酋民航总局（GCAA）商业eVTOL运营认证，于2026年11月18日公布——迪拜第二个获认证的垂直起降港。VMR–VDX不到10分钟；尚无启用日期。"
     }
    },
    "facts": [
@@ -3854,6 +3717,25 @@
      }
     },
     {
+     "id": "property_partner",
+     "k": "Property partner",
+     "v": "Wasl Asset Management Group",
+     "i18n": {
+      "ar": {
+       "k": "الشريك العقاري"
+      },
+      "fr": {
+       "k": "Partenaire foncier"
+      },
+      "de": {
+       "k": "Grundstückspartner"
+      },
+      "zh": {
+       "k": "地产合作方"
+      }
+     }
+    },
+    {
      "id": "aircraft",
      "k": "Aircraft",
      "v": "Joby S4",
@@ -3875,22 +3757,22 @@
     {
      "id": "status",
      "k": "Status",
-     "v": "Under construction (per Skyports, 16 Apr 2026)",
+     "v": "GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals",
      "i18n": {
       "ar": {
        "k": "الحالة",
-       "v": "قيد الإنشاء (وفقاً لـ Skyports، 16 أبريل 2026)"
+       "v": "معتمد من GCAA (أُعلن في 18 نوفمبر 2026)؛ الخدمة التجارية رهن بالموافقات التشغيلية"
       },
       "fr": {
        "k": "Statut",
-       "v": "En construction (selon Skyports, 16 avril 2026)"
+       "v": "Certifié par la GCAA (annonce du 18 novembre 2026) ; mise en service commerciale sous réserve des autorisations opérationnelles"
       },
       "de": {
-       "v": "Unter Konstruktion (per Skyports, 16. Apr 2026)"
+       "v": "GCAA-zertifiziert (bekannt gegeben am 18. Nov. 2026); kommerzieller Betrieb vorbehaltlich der Betriebsgenehmigungen"
       },
       "zh": {
        "k": "状态",
-       "v": "在建(根据Skyports，2026年4月16日)"
+       "v": "已获GCAA认证（2026年11月18日公布）；商业运营尚待运营许可"
       }
      }
     },
@@ -4252,14 +4134,14 @@
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-05-20"
     },
     {
      "id": "skyports-2024-02-12",
      "name": "Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024)",
-     "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+     "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
      "type": "primary",
      "accessed": "2026-05-20"
     },
@@ -5554,7 +5436,7 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "published": "2026-08-22",
    "name": "How to book Dubai’s air taxi",
    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026.",
@@ -5595,6 +5477,13 @@
      "url": "https://gulfnews.com/uae/dubai-air-taxi-fares-could-eventually-match-uber-careem-says-rta-ceo-1.500353007",
      "type": "press",
      "accessed": "2026-10-01"
+    },
+    {
+     "id": "national-2026-11-20",
+     "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+     "type": "press",
+     "accessed": "2026-12-02"
     }
    ],
    "i18n": {
@@ -7422,14 +7311,14 @@
     {
      "id": "skyports-2026-04-16",
      "name": "Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "primary",
      "accessed": "2026-05-20"
     },
     {
      "id": "skyports-2024-02-12",
      "name": "Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024)",
-     "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+     "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
      "type": "primary",
      "accessed": "2026-05-20"
     }
@@ -7598,7 +7487,7 @@
    "country": "UAE",
    "city": "Abu Dhabi",
    "status": "planned",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "published": "2026-07-28",
    "name": "REGENT Craft, Inc.",
    "meta_description": "REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.",
@@ -7692,6 +7581,13 @@
      "type": "operator-ir",
      "accessed": "2026-07-28",
      "primary": true
+    },
+    {
+     "id": "admo-2026-12-07",
+     "name": "Abu Dhabi Media Office — Abu Dhabi strengthens next-generation mobility infrastructure with technology-driven partnerships for sustainable maritime transport (7 Dec 2026)",
+     "url": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/",
+     "type": "government",
+     "accessed": "2026-12-10"
     }
    ],
    "i18n": {
@@ -7852,13 +7748,20 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "operational",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "published": "2026-05-01",
    "name": "Roads and Transport Authority — Dubai",
    "meta_description": "RTA Dubai oversees the Emirate's eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.",
    "latitude": 25.2532,
    "longitude": 55.3657,
    "sources": [
+    {
+     "id": "skyports-2026-07-07",
+     "name": "Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026)",
+     "url": "https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure",
+     "type": "primary",
+     "accessed": "2026-10-01"
+    },
     {
      "id": "joby-ir-rta-2024-02",
      "name": "Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (Feb 2024)",
@@ -7869,21 +7772,21 @@
     {
      "id": "skyports-rta-joby-2024-02",
      "name": "Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024)",
-     "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+     "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-2023-design-approval",
      "name": "Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023)",
-     "url": "https://skyports.net/skyports-infrastructures-design-for-vertiports-approved-in-dubai/",
+     "url": "https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-rta-groundbreak-2024-11",
      "name": "Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024)",
-     "url": "https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/",
+     "url": "https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
@@ -7911,7 +7814,7 @@
     {
      "id": "skyports-dxv-tech-complete-2026-04",
      "name": "Skyports Infrastructure — VDX reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
@@ -7923,11 +7826,11 @@
      "accessed": "2026-05-01"
     },
     {
-     "id": "skyports-2026-07-07",
-     "name": "Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026)",
-     "url": "https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure",
-     "type": "primary",
-     "accessed": "2026-10-01"
+     "id": "national-2026-11-20",
+     "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+     "type": "press",
+     "accessed": "2026-12-02"
     }
    ],
    "i18n": {
@@ -8023,42 +7926,42 @@
     {
      "id": "skyports-2023-design-approval",
      "name": "Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023)",
-     "url": "https://skyports.net/skyports-infrastructures-design-for-vertiports-approved-in-dubai/",
+     "url": "https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-rta-joby-2024-02",
      "name": "Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024)",
-     "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+     "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-series-c-2024-04",
      "name": "Skyports Infrastructure — Series C in excess of $110M led by ACS (April 2024)",
-     "url": "https://skyports.net/skyports-raises-in-excess-of-110m-in-series-c-round-led-by-new-investment-from-acs/",
+     "url": "https://skyports.net/post/skyports-raises-in-excess-of-110m-in-series-c-round-led-by-new-investment-from-acs",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-rta-groundbreak-2024-11",
      "name": "Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024)",
-     "url": "https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/",
+     "url": "https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-dxv-topping-2025-11",
      "name": "Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out (19 Nov 2025)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone/",
+     "url": "https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
     {
      "id": "skyports-dxv-tech-complete-2026-04",
      "name": "Skyports Infrastructure — Air taxi ready: VDX reaches technical completion (16 Apr 2026)",
-     "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+     "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
      "type": "operator-ir",
      "accessed": "2026-05-01"
     },
@@ -9588,5 +9491,5 @@
    ]
   }
  ],
- "generated": "2026-11-12T10:27:02.000Z"
+ "generated": "2026-12-19T20:31:55.000Z"
 }

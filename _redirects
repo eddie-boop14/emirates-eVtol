@@ -59,7 +59,6 @@
 /ar/vertiports/abu-dhabi-cruise-terminal-vertiport       /ar/vertiports/abu-dhabi-cruise-terminal-vertiport.html  301!
 /ar/vertiports/al-bateen-vertiport                       /ar/vertiports/al-bateen-vertiport.html  301!
 /ar/vertiports/al-maktoum-international-vertiport        /ar/vertiports/al-maktoum-international-vertiport.html  301!
-/ar/vertiports/american-university-of-dubai-vertiport    /ar/vertiports/american-university-of-dubai-vertiport.html  301!
 /ar/vertiports/atlantis-the-royal-vertiport              /ar/vertiports/atlantis-the-royal-vertiport.html  301!
 /ar/vertiports/dubai-mall-vertiport                      /ar/vertiports/dubai-mall-vertiport.html  301!
 /ar/vertiports/dubai-marina-vertiport                    /ar/vertiports/dubai-marina-vertiport.html  301!
@@ -117,7 +116,6 @@
 /de/vertiports/abu-dhabi-cruise-terminal-vertiport       /de/vertiports/abu-dhabi-cruise-terminal-vertiport.html  301!
 /de/vertiports/al-bateen-vertiport                       /de/vertiports/al-bateen-vertiport.html  301!
 /de/vertiports/al-maktoum-international-vertiport        /de/vertiports/al-maktoum-international-vertiport.html  301!
-/de/vertiports/american-university-of-dubai-vertiport    /de/vertiports/american-university-of-dubai-vertiport.html  301!
 /de/vertiports/atlantis-the-royal-vertiport              /de/vertiports/atlantis-the-royal-vertiport.html  301!
 /de/vertiports/dubai-mall-vertiport                      /de/vertiports/dubai-mall-vertiport.html  301!
 /de/vertiports/dubai-marina-vertiport                    /de/vertiports/dubai-marina-vertiport.html  301!
@@ -181,7 +179,6 @@
 /fr/vertiports/abu-dhabi-cruise-terminal-vertiport       /fr/vertiports/abu-dhabi-cruise-terminal-vertiport.html  301!
 /fr/vertiports/al-bateen-vertiport                       /fr/vertiports/al-bateen-vertiport.html  301!
 /fr/vertiports/al-maktoum-international-vertiport        /fr/vertiports/al-maktoum-international-vertiport.html  301!
-/fr/vertiports/american-university-of-dubai-vertiport    /fr/vertiports/american-university-of-dubai-vertiport.html  301!
 /fr/vertiports/atlantis-the-royal-vertiport              /fr/vertiports/atlantis-the-royal-vertiport.html  301!
 /fr/vertiports/dubai-mall-vertiport                      /fr/vertiports/dubai-mall-vertiport.html  301!
 /fr/vertiports/dubai-marina-vertiport                    /fr/vertiports/dubai-marina-vertiport.html  301!
@@ -220,7 +217,6 @@
 /vertiports/abu-dhabi-cruise-terminal-vertiport          /vertiports/abu-dhabi-cruise-terminal-vertiport.html  301!
 /vertiports/al-bateen-vertiport                          /vertiports/al-bateen-vertiport.html  301!
 /vertiports/al-maktoum-international-vertiport           /vertiports/al-maktoum-international-vertiport.html  301!
-/vertiports/american-university-of-dubai-vertiport       /vertiports/american-university-of-dubai-vertiport.html  301!
 /vertiports/atlantis-the-royal-vertiport                 /vertiports/atlantis-the-royal-vertiport.html  301!
 /vertiports/dubai-mall-vertiport                         /vertiports/dubai-mall-vertiport.html  301!
 /vertiports/dubai-marina-vertiport                       /vertiports/dubai-marina-vertiport.html  301!
@@ -276,7 +272,6 @@
 /zh/vertiports/abu-dhabi-cruise-terminal-vertiport       /zh/vertiports/abu-dhabi-cruise-terminal-vertiport.html  301!
 /zh/vertiports/al-bateen-vertiport                       /zh/vertiports/al-bateen-vertiport.html  301!
 /zh/vertiports/al-maktoum-international-vertiport        /zh/vertiports/al-maktoum-international-vertiport.html  301!
-/zh/vertiports/american-university-of-dubai-vertiport    /zh/vertiports/american-university-of-dubai-vertiport.html  301!
 /zh/vertiports/atlantis-the-royal-vertiport              /zh/vertiports/atlantis-the-royal-vertiport.html  301!
 /zh/vertiports/dubai-mall-vertiport                      /zh/vertiports/dubai-mall-vertiport.html  301!
 /zh/vertiports/dubai-marina-vertiport                    /zh/vertiports/dubai-marina-vertiport.html  301!
@@ -294,3 +289,13 @@
 /fr/explainers/internal                                  /fr/explainers/did-not-make-the-cut.html  301!
 /de/explainers/internal                                  /de/explainers/did-not-make-the-cut.html  301!
 /zh/explainers/internal                                  /zh/explainers/did-not-make-the-cut.html  301!
+/vertiports/american-university-of-dubai-vertiport       /vertiports/dubai-marina-vertiport.html  301!
+/vertiports/american-university-of-dubai-vertiport.html  /vertiports/dubai-marina-vertiport.html  301!
+/ar/vertiports/american-university-of-dubai-vertiport    /ar/vertiports/dubai-marina-vertiport.html  301!
+/ar/vertiports/american-university-of-dubai-vertiport.html  /ar/vertiports/dubai-marina-vertiport.html  301!
+/fr/vertiports/american-university-of-dubai-vertiport    /fr/vertiports/dubai-marina-vertiport.html  301!
+/fr/vertiports/american-university-of-dubai-vertiport.html  /fr/vertiports/dubai-marina-vertiport.html  301!
+/de/vertiports/american-university-of-dubai-vertiport    /de/vertiports/dubai-marina-vertiport.html  301!
+/de/vertiports/american-university-of-dubai-vertiport.html  /de/vertiports/dubai-marina-vertiport.html  301!
+/zh/vertiports/american-university-of-dubai-vertiport    /zh/vertiports/dubai-marina-vertiport.html  301!
+/zh/vertiports/american-university-of-dubai-vertiport.html  /zh/vertiports/dubai-marina-vertiport.html  301!

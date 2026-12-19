@@ -11,12 +11,20 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "operational",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-02",
+  "published": "2026-05-01",
   "name": "Roads and Transport Authority — Dubai",
   "meta_description": "RTA Dubai oversees the Emirate's eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.",
   "latitude": 25.2532,
   "longitude": 55.3657,
   "sources": [
+   {
+    "id": "skyports-2026-07-07",
+    "name": "Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026)",
+    "url": "https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure",
+    "type": "primary",
+    "accessed": "2026-10-01"
+   },
    {
     "id": "joby-ir-rta-2024-02",
     "name": "Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (Feb 2024)",
@@ -27,21 +35,21 @@
    {
     "id": "skyports-rta-joby-2024-02",
     "name": "Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024)",
-    "url": "https://skyports.net/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai/",
+    "url": "https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai",
     "type": "operator-ir",
     "accessed": "2026-05-01"
    },
    {
     "id": "skyports-2023-design-approval",
     "name": "Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023)",
-    "url": "https://skyports.net/skyports-infrastructures-design-for-vertiports-approved-in-dubai/",
+    "url": "https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai",
     "type": "operator-ir",
     "accessed": "2026-05-01"
    },
    {
     "id": "skyports-rta-groundbreak-2024-11",
     "name": "Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024)",
-    "url": "https://skyports.net/skyports-and-rta-break-ground-on-first-vertiport-in-dubai/",
+    "url": "https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai",
     "type": "operator-ir",
     "accessed": "2026-05-01"
    },
@@ -69,7 +77,7 @@
    {
     "id": "skyports-dxv-tech-complete-2026-04",
     "name": "Skyports Infrastructure — VDX reaches technical completion (16 Apr 2026)",
-    "url": "https://skyports.net/worlds-first-commercial-vertiport-technical-completion/",
+    "url": "https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion",
     "type": "operator-ir",
     "accessed": "2026-05-01"
    },
@@ -81,11 +89,11 @@
     "accessed": "2026-05-01"
    },
    {
-    "id": "skyports-2026-07-07",
-    "name": "Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026)",
-    "url": "https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure",
-    "type": "primary",
-    "accessed": "2026-10-01"
+    "id": "national-2026-11-20",
+    "name": "The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026)",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
+    "type": "press",
+    "accessed": "2026-12-02"
    }
   ],
   "i18n": {

@@ -1,8 +1,8 @@
 {
  "title": "evtolemirates.com entity API",
  "license": "CC BY 4.0",
- "generated": "2026-11-12",
- "count": 50,
+ "generated": "2026-12-19",
+ "count": 49,
  "entities": [
   {
    "slug": "abu-dhabi-aviation",
@@ -77,20 +77,11 @@
    "page": "https://evtolemirates.com/vertiports/al-maktoum-international-vertiport.html"
   },
   {
-   "slug": "american-university-of-dubai-vertiport",
-   "name": "American University of Dubai Vertiport",
-   "entity_type": "vertiport",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
-   "endpoint": "https://evtolemirates.com/api/vertiport/american-university-of-dubai-vertiport.json",
-   "page": "https://evtolemirates.com/vertiports/american-university-of-dubai-vertiport.html"
-  },
-  {
    "slug": "archer-aviation-abu-dhabi",
    "name": "Archer Aviation — Abu Dhabi",
    "entity_type": "operator",
    "status": "announced",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/operator/archer-aviation-abu-dhabi.json",
    "page": "https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html"
   },
@@ -144,7 +135,7 @@
    "name": "Dubai air taxi launch tracker",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-launch-tracker.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"
   },
@@ -153,7 +144,7 @@
    "name": "Dubai air taxi price — what is confirmed",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-price.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-price.html"
   },
@@ -162,7 +153,7 @@
    "name": "Dubai air taxi routes & flight times",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-routes-and-times.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html"
   },
@@ -188,8 +179,8 @@
    "slug": "dubai-marina-vertiport",
    "name": "Dubai Marina Vertiport",
    "entity_type": "vertiport",
-   "status": "under_construction",
-   "last_verified": "2026-10-01",
+   "status": "certified",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/vertiport/dubai-marina-vertiport.json",
    "page": "https://evtolemirates.com/vertiports/dubai-marina-vertiport.html"
   },
@@ -279,7 +270,7 @@
    "name": "How to book Dubai’s air taxi",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/answer/how-to-book-dubai-air-taxi.json",
    "page": "https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html"
   },
@@ -369,7 +360,7 @@
    "name": "REGENT Craft, Inc.",
    "entity_type": "operator",
    "status": "planned",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-10",
    "endpoint": "https://evtolemirates.com/api/operator/regent-seaglider.json",
    "page": "https://evtolemirates.com/operators/regent-seaglider.html"
   },
@@ -378,7 +369,7 @@
    "name": "Roads and Transport Authority — Dubai",
    "entity_type": "operator",
    "status": "operational",
-   "last_verified": "2026-10-01",
+   "last_verified": "2026-12-02",
    "endpoint": "https://evtolemirates.com/api/operator/rta-dubai.json",
    "page": "https://evtolemirates.com/operators/rta-dubai.html"
   },
