@@ -37,8 +37,20 @@ python3 freshness.py --json           # same, for an agent
    to be English in every locale — "Publié le 1 May 2026"). For six months it
    did not exist, the footers stayed at their May–July creation dates while
    the dataset said October, and the site looked stale to every human reader
-   (and to the automated sweep that reported it, Nov 2026).
-6. **Run `./guard.sh`.** It blocks the deploy on 33 invariants. If it fails,
+   (and to the automated sweep that reported it, Nov 2026). The same footer
+   now carries a provenance line ("Researched and written by Edmaster &
+   Claudius, AI-assisted, human-verified · N cited sources"); N is counted
+   from the entity's `sources`, never typed.
+   Then run `python3 build_jsonld.py`: it writes the entity's `published` /
+   `last_verified` into the page's Article node (`datePublished` /
+   `dateModified`) in all five locales, with the source list as `citation`.
+   `./guard.sh` fails if the node and the dataset disagree.
+6. **Rebuild order matters.** `build_data.py` and `build_legal.py` rewrite
+   whole pages, so anything that runs *after* them must run again:
+   `build_og.py`, `build_stamps.py`, `build_jsonld.py`, then `build_motion.py`
+   last (it injects the one deferred script tag per page that invariant 34
+   counts).
+7. **Run `./guard.sh`.** It blocks the deploy on 36 invariants. If it fails,
    read the message; each one names the regression it prevents.
 
 ## The edit protocol — the part that is actually hard

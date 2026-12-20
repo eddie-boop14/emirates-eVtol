@@ -472,6 +472,22 @@ for f in $(find . -name '*.html' -not -path './.git/*'); do
 done
 [ "$mbad" -eq 0 ] || say "$mbad motion-layer problem(s) — run build_motion.py"
 
+# 35 ── Structured data tells the same story as the footer and the dataset.
+#       Every entity page carries an Article node whose datePublished and
+#       dateModified are the entity's published / last_verified. A page whose
+#       prose says "verified 20 December" while its JSON-LD says October is
+#       the kind of drift search engines punish silently.
+if command -v python3 >/dev/null 2>&1 && [ -f build_jsonld.py ]; then
+  python3 build_jsonld.py check || say "Article JSON-LD drift (see JSONLD FAIL lines above) — run build_jsonld.py"
+fi
+
+# 36 ── No stock imagery. Unsplash "category illustrations" (the same jet on
+#       eight cards, skyscrapers for a drone maker) were the loudest tell that
+#       nobody chose these pictures. Pages are typographic until a real,
+#       rights-cleared photograph of the actual subject exists.
+stock=$(grep -l 'images\.unsplash\.com' $(find . -name '*.html' -not -path './.git/*') 2>/dev/null | wc -l)
+[ "$stock" -eq 0 ] || say "$stock page(s) still load stock imagery from Unsplash"
+
 if [ "$fail" -ne 0 ]; then
   echo ""
   echo "Build blocked. Each check above names the regression it prevents."
