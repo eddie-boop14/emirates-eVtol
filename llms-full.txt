@@ -20,6 +20,7 @@ Generated: 2026-12-20T00:00:00.000Z. Each entity lists status, location, last-ve
 
 
 
+
 ## Abu Dhabi Aviation
 Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
 Coordinates: 24.4332, 54.6511
@@ -663,10 +664,10 @@ Primary sources:
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html
 
 ## Dubai air taxi launch tracker
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-10
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-20
 Coordinates: 25.2532, 55.3657
-Summary: Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.
-Facts: Commercial service: NOT LAUNCHED (as of 1 Oct 2026) · Stated target: Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
+Summary: Not flying yet. As of 20 December 2026 Dubai's air taxi has two certified vertiports, trial flights between them and an RTA target of commercial service ‘later in 2027’. Every milestone, dated and sourced.
+Facts: Commercial service: NOT LAUNCHED (as of 20 Dec 2026) · Stated target: ‘Later in 2027’ (RTA, 14 Dec 2026); ‘most probably Q2 2027’ (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (primary), accessed 2026-10-01: https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai
@@ -681,4 +682,5 @@ Primary sources:
 - Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-02: https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
 - Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026) (press), accessed 2026-12-10: https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263
+- Khaleej Times — Dubai air taxi flies airport-to-Dubai Marina route in trial flight (14 Dec 2026) (press), accessed 2026-12-20: https://www.khaleejtimes.com/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html

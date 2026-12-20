@@ -2407,10 +2407,10 @@
    "country": "UAE",
    "city": "Dubai",
    "status": "trial_only",
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-20",
    "published": "2026-08-22",
    "name": "Dubai air taxi launch tracker",
-   "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
+   "meta_description": "Not flying yet. As of 20 December 2026 Dubai's air taxi has two certified vertiports, trial flights between them and an RTA target of commercial service ‘later in 2027’. Every milestone, dated and sourced.",
    "latitude": 25.2532,
    "longitude": 55.3657,
    "sources": [
@@ -2505,6 +2505,13 @@
      "url": "https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263",
      "type": "press",
      "accessed": "2026-12-10"
+    },
+    {
+     "id": "kt-2026-12-14",
+     "name": "Khaleej Times — Dubai air taxi flies airport-to-Dubai Marina route in trial flight (14 Dec 2026)",
+     "url": "https://www.khaleejtimes.com/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2",
+     "type": "press",
+     "accessed": "2026-12-20"
     }
    ],
    "i18n": {
@@ -2514,65 +2521,65 @@
     },
     "ar": {
      "name": "Dubai air taxi launch tracker",
-     "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced."
+     "meta_description": "لم يطر بعد. حتى 20 ديسمبر 2026 يملك التاكسي الجوي في دبي فرتيبورتين معتمدين ورحلات اختبار بينهما وهدفاً من هيئة الطرق والمواصلات «في وقت لاحق من 2027». كل معلم، مؤرخاً وموثقاً."
     },
     "fr": {
      "name": "Dubai air taxi launch tracker",
-     "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced."
+     "meta_description": "Pas encore en vol. Au 20 décembre 2026, le taxi aérien de Dubaï a deux vertiports certifiés, des vols d’essai entre eux et un objectif RTA « plus tard en 2027 ». Chaque étape, datée et sourcée."
     },
     "de": {
      "name": "Dubai air taxi launch tracker",
-     "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced."
+     "meta_description": "Noch nicht in der Luft. Mit Stand 20. Dezember 2026 hat Dubais Flugtaxi zwei zertifizierte Vertiports, Testflüge dazwischen und ein RTA-Ziel „später in 2027“. Jeder Meilenstein, datiert und belegt."
     },
     "zh": {
      "name": "Dubai air taxi launch tracker",
-     "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced."
+     "meta_description": "尚未起飞。截至 2026 年 12 月 20 日，迪拜空中出租车已有两个获认证的垂直起降场、两场之间的试飞，以及 RTA“2027 年晚些时候”的商业运营目标。每个里程碑，注明日期与出处。"
     }
    },
    "facts": [
     {
      "id": "commercial_service",
      "k": "Commercial service",
-     "v": "NOT LAUNCHED (as of 1 Oct 2026)",
+     "v": "NOT LAUNCHED (as of 20 Dec 2026)",
      "i18n": {
       "ar": {
        "k": "الخدمة التجارية",
-       "v": "لم تُطلق (حتى 2 ديسمبر 2026)"
+       "v": "لم تُطلق (حتى 20 ديسمبر 2026)"
       },
       "fr": {
        "k": "Service commercial",
-       "v": "NON LANCÉ (au 2 décembre 2026)"
+       "v": "NON LANCÉ (au 20 décembre 2026)"
       },
       "de": {
        "k": "Kommerzieller Dienst",
-       "v": "NICHT GESTARTET (Stand 2. Dez. 2026)"
+       "v": "NICHT GESTARTET (Stand 20. Dez. 2026)"
       },
       "zh": {
        "k": "商业服务",
-       "v": "未开通（截至 2026-12-02）"
+       "v": "未开通（截至 2026-12-20）"
       }
      }
     },
     {
      "id": "stated_target",
      "k": "Stated target",
-     "v": "Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026)",
+     "v": "‘Later in 2027’ (RTA, 14 Dec 2026); ‘most probably Q2 2027’ (RTA, 20 Nov 2026)",
      "i18n": {
       "ar": {
        "k": "الهدف المعلن",
-       "v": "الإطلاق التجاري على الأرجح في الربع الثاني من 2027 (هيئة الطرق والمواصلات، 20 نوفمبر 2026)"
+       "v": "«في وقت لاحق من 2027» (هيئة الطرق والمواصلات، 14 ديسمبر 2026)؛ «على الأرجح في الربع الثاني من 2027» (20 نوفمبر 2026)"
       },
       "fr": {
        "k": "Objectif affiché",
-       "v": "Lancement commercial très probablement au 2e trimestre 2027 (RTA, 20 nov. 2026)"
+       "v": "« Plus tard en 2027 » (RTA, 14 déc. 2026) ; « très probablement au 2e trimestre 2027 » (RTA, 20 nov. 2026)"
       },
       "de": {
        "k": "Erklärtes Ziel",
-       "v": "Kommerzieller Start höchstwahrscheinlich im 2. Quartal 2027 (RTA, 20. Nov. 2026)"
+       "v": "„Später in 2027“ (RTA, 14. Dez. 2026); „höchstwahrscheinlich 2. Quartal 2027“ (RTA, 20. Nov. 2026)"
       },
       "zh": {
        "k": "官方目标",
-       "v": "商业运营很可能于 2027 年第二季度启动（RTA，2026 年 11 月 20 日）"
+       "v": "“2027 年晚些时候”（RTA，2026 年 12 月 14 日）；“很可能 2027 年第二季度”（RTA，2026 年 11 月 20 日）"
       }
      }
     },
