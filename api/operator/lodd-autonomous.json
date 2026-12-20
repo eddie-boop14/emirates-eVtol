@@ -11,10 +11,10 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "trial_only",
-  "last_verified": "2026-10-19",
+  "last_verified": "2026-12-20",
   "published": "2026-10-19",
   "name": "LODD Autonomous",
-  "meta_description": "Abu Dhabi's LODD Autonomous builds Hili, an unmanned hybrid VTOL cargo aircraft first flown in Al Ain in November 2025, now in a GCAA certification programme.",
+  "meta_description": "LODD Autonomous (Abu Dhabi) and its Hili hybrid VTOL cargo drone: GCAA design organisation approval (Dec 2026), no type certificate yet, specs, flights, orders.",
   "latitude": null,
   "longitude": null,
   "sources": [
@@ -121,189 +121,268 @@
     "type": "operator-ir",
     "accessed": "2026-10-19",
     "primary": true
+   },
+   {
+    "id": "lodd-doa-2026-12-04",
+    "name": "LODD Autonomous — LODD becomes first UAE company to receive GCAA approval to design a complete aircraft (Design Organisation Approval, 4 Dec 2026)",
+    "url": "https://verticalmag.com/press-releases/lodd-becomes-first-uae-company-to-receive-gcaa-approval-to-design-a-complete-aircraft/",
+    "type": "operator-ir",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "gulf-news-2026-12-04",
+    "name": "Gulf News — UAE's homegrown cargo drone moves closer to take-off as LODD secures key aviation approval (Dhanusha Gokulan, 4 Dec 2026)",
+    "url": "https://gulfnews.com/business/aviation/uaes-homegrown-cargo-drone-moves-closer-to-take-off-as-lodd-secures-key-aviation-approval-1.500771171",
+    "type": "press",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "lodd-skydrive-2026-12-04",
+    "name": "LODD Autonomous — SkyDrive and LODD Autonomous partner to advance passenger and cargo air mobility in Japan and the UAE (MoU, ICAO AAM 2026 Bangkok, 4 Dec 2026)",
+    "url": "https://verticalmag.com/press-releases/skydrive-and-lodd-autonomous-partner-to-advance-in-passenger-and-cargo-air-mobility-in-japan-and-the-uae/",
+    "type": "operator-ir",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "stat-times-2026-12-11",
+    "name": "STAT Times — Where autonomous cargo aircraft is heading and what it will take to commercialise it (Titus John, interview with Rashid Al Manai, 11 Dec 2026)",
+    "url": "https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470",
+    "type": "press",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "agn-2025-11-13",
+    "name": "Aerospace Global News — LODD Autonomous' Hili hybrid cargo drone makes its UAE debut (Dr Omar Memon, on site, 13 Nov 2025)",
+    "url": "https://aerospaceglobalnews.com/news/lodd-autonomous-hili-hybrid-cargo-drone-uae-debut/",
+    "type": "press",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "kt-2025-09-12",
+    "name": "Khaleej Times — Abu Dhabi's LODD plans drone-based cargo deliveries in 2026 (Waheed Abbas, 12 Sep 2025)",
+    "url": "https://www.khaleejtimes.com/business/aviation/abu-dhabi-lodd-drone-based-cargo-deliveries-2026",
+    "type": "press",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "cargo-facts-2026-02-06",
+    "name": "Cargo Facts — LODD Autonomous' Al Manai joins Cargo Facts Asia 2026 (6 Feb 2026)",
+    "url": "https://cargofacts.com/allposts/advanced-air-mobility/lodd-autonomous-al-manai-joins-cargo-facts-asia-2026/",
+    "type": "press",
+    "accessed": "2026-12-20"
+   },
+   {
+    "id": "tby-2026-03-31",
+    "name": "The Business Year — Interview: Rashid Mattar Al Manai, CEO, LODD Autonomous (31 Mar 2026)",
+    "url": "https://thebusinessyear.com/interview/rashid-mattar-al-manai-uae-2026/",
+    "type": "press",
+    "accessed": "2026-12-20"
    }
   ],
   "i18n": {
    "en": {
     "name": "LODD Autonomous",
-    "meta_description": "Abu Dhabi's LODD Autonomous builds Hili, an unmanned hybrid VTOL cargo aircraft first flown in Al Ain in November 2025, now in a GCAA certification programme."
+    "meta_description": "LODD Autonomous (Abu Dhabi) and its Hili hybrid VTOL cargo drone: GCAA design organisation approval (Dec 2026), no type certificate yet, specs, flights, orders."
    },
    "ar": {
     "name": "LODD Autonomous",
-    "meta_description": "تقوم شركة «LODD Autonomous» في أبوظبي بتصنيع «هيلي» (Hili)، وهي طائرة شحن هجينة ذاتية الطيران (VTOL) غير مأهولة، وقد أُجريت أول رحلة تجريبية لها في العين في نوفمبر 2025، وهي حاليًا قيد برنامج الاعتماد لدى الهيئة العامة للطيران المدني (GCAA)."
+    "meta_description": "LODD Autonomous (أبوظبي) وطائرة الشحن الهجينة «هيلي»: اعتماد منظمة تصميم من الهيئة العامة للطيران المدني (ديسمبر 2026)، لا شهادة نوع بعد، المواصفات، الرحلات."
    },
    "fr": {
     "name": "LODD Autonomous",
-    "meta_description": "La société LODD Autonomous, basée à Abou Dhabi, développe « Hili », un avion-cargo hybride à décollage et atterrissage verticaux (VTOL) sans pilote qui a effectué son premier vol à Al Ain en novembre 2025 et fait actuellement l'objet d'un programme de certification de la GCAA."
+    "meta_description": "LODD Autonomous (Abou Dhabi) et son drone-cargo hybride VTOL Hili : agrément d’organisme de conception GCAA (déc. 2026), pas de certificat de type, specs, vols."
    },
    "de": {
     "name": "LODD Autonomous",
-    "meta_description": "Das in Abu Dhabi ansässige Unternehmen LODD Autonomous baut „Hili“, ein unbemanntes Hybrid-VTOL-Frachtflugzeug, das im November 2025 in Al Ain seinen Erstflug absolvierte und sich derzeit im Zertifizierungsprogramm der GCAA befindet."
+    "meta_description": "LODD Autonomous (Abu Dhabi) und die Hybrid-VTOL-Frachtdrohne Hili: GCAA-Entwicklungsbetriebszulassung (Dez. 2026), noch keine Musterzulassung, Daten, Flüge."
    },
    "zh": {
     "name": "LODD Autonomous",
-    "meta_description": "阿布扎比的LODD Autonomous公司正在研制一款名为“Hili”的无人混合动力垂直起降货运飞机，该机型于2025年11月在阿勒茵首次试飞，目前正在接受阿联酋民航总局（GCAA）的认证。"
+    "meta_description": "LODD Autonomous（阿布扎比）及其 Hili 混合动力垂直起降货运无人机：GCAA 设计机构批准（2026 年 12 月）、尚无型号合格证、参数、首飞、订单说法。"
    }
   },
   "facts": [
    {
     "id": "headquarters",
     "k": "Headquarters",
-    "v": "Abu Dhabi, United Arab Emirates — founded 2023",
+    "v": "Abu Dhabi, United Arab Emirates (KEZAD, Khalifa Economic Zones) — founded 2023",
     "i18n": {
      "ar": {
       "k": "المقر",
-      "v": "أبو ظبي، الإمارات العربية المتحدة — تأسست عام 2023"
+      "v": "أبوظبي، الإمارات العربية المتحدة (كيزاد، المناطق الاقتصادية خليفة) — تأسست عام 2023"
      },
      "fr": {
       "k": "Siège",
-      "v": "Abu Dhabi, Émirats arabes unis — fondée en 2023"
+      "v": "Abou Dhabi, Émirats arabes unis (KEZAD, Khalifa Economic Zones) — fondée en 2023"
      },
      "de": {
       "k": "Hauptsitz",
-      "v": "Abu Dhabi, Vereinigte Arabische Emirate – gegründet 2023"
+      "v": "Abu Dhabi, Vereinigte Arabische Emirate (KEZAD, Khalifa Economic Zones) – gegründet 2023"
      },
      "zh": {
       "k": "总部",
-      "v": "阿联酋阿布扎比——成立于2023年"
+      "v": "阿联酋阿布扎比（KEZAD，哈利法经济区）——成立于 2023 年"
      }
     }
    },
    {
     "id": "chief_executive",
     "k": "Chief executive",
-    "v": "Rashid Al Manai (also printed Rashid Mattar Al Manai)",
+    "v": "Rashid Al Manai (also printed Rashid Matar / Mattar Al Manai)",
     "i18n": {
      "ar": {
       "k": "الرئيس التنفيذي",
-      "v": "Rashid Al Manai (يُكتب أيضًا Rashid Mattar Al Manai)"
+      "v": "راشد المناعي (يُكتب أيضاً Rashid Matar / Mattar Al Manai)"
      },
      "fr": {
       "k": "Directeur général",
-      "v": "Rashid Al Manai (également orthographié Rashid Mattar Al Manai)"
+      "v": "Rashid Al Manai (également orthographié Rashid Matar / Mattar Al Manai)"
      },
      "de": {
       "k": "Geschäftsführer",
-      "v": "Rashid Al Manai (auch Rashid Mattar Al Manai)"
+      "v": "Rashid Al Manai (auch Rashid Matar / Mattar Al Manai)"
      },
      "zh": {
       "k": "首席执行官",
-      "v": "Rashid Al Manai（也写作 Rashid Mattar Al Manai）"
+      "v": "Rashid Al Manai（也写作 Rashid Matar / Mattar Al Manai）"
      }
     }
    },
    {
     "id": "aircraft",
     "k": "Aircraft",
-    "v": "Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine",
+    "v": "Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine; MTOW 1,411 kg",
     "i18n": {
      "ar": {
       "k": "الطائرة",
-      "v": "«هيلي» — طائرة شحن هجينة غير مأهولة ذات قدرة على الإقلاع والهبوط العمودي (VTOL): ثمانية محركات رفع كهربائية بالإضافة إلى محرك دفع يعمل بالاحتراق"
+      "v": "«هيلي» — طائرة شحن هجينة غير مأهولة ذات إقلاع وهبوط عمودي: ثمانية محركات رفع كهربائية ومحرك دفع احتراقي؛ الوزن الأقصى للإقلاع 1,411 كجم"
      },
      "fr": {
       "k": "Aéronef",
-      "v": "Hili — avion-cargo hybride VTOL sans pilote : huit moteurs de sustentation électriques et un moteur à combustion interne de propulsion"
+      "v": "Hili — avion-cargo hybride VTOL sans pilote : huit moteurs de sustentation électriques et un moteur à combustion de propulsion ; MTOW 1 411 kg"
      },
      "de": {
       "k": "Luftfahrzeug",
-      "v": "Hili – unbemanntes Hybrid-VTOL-Frachtflugzeug: acht elektrische Hubmotoren sowie ein Verbrennungsmotor als Schubantrieb"
+      "v": "Hili – unbemanntes Hybrid-VTOL-Frachtflugzeug: acht elektrische Hubmotoren sowie ein Verbrennungsmotor als Schubantrieb; MTOW 1.411 kg"
      },
      "zh": {
       "k": "飞行器",
-      "v": "Hili——无人混合动力垂直起降货运飞机：配备八台电动升力电机和一台内燃推力发动机"
+      "v": "Hili——无人混合动力垂直起降货运飞机：八台电动升力电机加一台内燃推进发动机；最大起飞重量 1,411 千克"
      }
     }
    },
    {
     "id": "manufacturer_stated_performance",
     "k": "Manufacturer-stated performance",
-    "v": "Up to 250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 14,000 ft maximum cruise altitude; no speed published",
+    "v": "250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 100 kt cruise, 120 kt maximum, 14,000 ft maximum cruise altitude",
     "i18n": {
      "ar": {
-      "k": "الأداء المعلن من قبل الشركة المصنعة",
-      "v": "حمولة تصل إلى 250 كجم (منصتان أوروبيتان)، مدى يبلغ 700 كم بالإضافة إلى احتياطي يبلغ 30 دقيقة، ارتفاع طيران أقصى يبلغ 14,000 قدم؛ لم يتم الإعلان عن السرعة"
+      "k": "الأداء المعلن من الشركة المصنعة",
+      "v": "حمولة 250 كجم (منصتان أوروبيتان)، مدى 700 كم مع احتياطي 30 دقيقة، سرعة إبحار 100 عقدة، قصوى 120 عقدة، أقصى ارتفاع إبحار 14,000 قدم"
      },
      "fr": {
       "k": "Performances indiquées par le fabricant",
-      "v": "Charge utile maximale de 250 kg (deux palettes Euro), autonomie de 700 km plus une réserve de 30 minutes, altitude de croisière maximale de 14 000 pieds ; vitesse non communiquée"
+      "v": "Charge utile 250 kg (deux palettes Euro), 700 km d’autonomie plus 30 minutes de réserve, croisière 100 kt, maximum 120 kt, altitude de croisière maximale 14 000 ft"
      },
      "de": {
       "k": "Vom Hersteller angegebene Leistung",
-      "v": "Bis zu 250 kg Nutzlast (zwei Europaletten), 700 km Reichweite plus 30 Minuten Reserve, 14.000 ft maximale Reiseflughöhe; keine Angaben zur Geschwindigkeit"
+      "v": "250 kg Nutzlast (zwei Europaletten), 700 km Reichweite plus 30 Minuten Reserve, 100 kt Reisegeschwindigkeit, 120 kt Höchstgeschwindigkeit, 14.000 ft maximale Reiseflughöhe"
      },
      "zh": {
       "k": "制造商声明的性能",
-      "v": "最大载重250千克（两个欧标托盘），航程700公里外加30分钟备用航程，最大巡航高度14,000英尺；未公布最高速度"
+      "v": "载重 250 千克（两个欧标托盘），航程 700 公里外加 30 分钟备用，巡航 100 节，最高 120 节，最大巡航高度 14,000 英尺"
      }
     }
    },
    {
     "id": "uae_flight_testing",
     "k": "UAE flight testing",
-    "v": "Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain; testing continuing in Al Ain",
+    "v": "Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain — hover only; transition to wing-borne cruise still the next milestone (CEO, 11 December 2026)",
     "i18n": {
      "ar": {
-      "k": "اختبارات الطيران في الإمارات العربية المتحدة",
-      "v": "الرحلة الجوية الأولى بالطائرة الكاملة في 13 نوفمبر 2025، شركة «إمارات فالكونز للطيران»، العين؛ وتستمر الاختبارات في العين"
+      "k": "اختبارات الطيران في الإمارات",
+      "v": "أول رحلة بالحجم الكامل في 13 نوفمبر 2025، إمارات فالكونز للطيران، العين — تحليق ثابت فقط؛ الانتقال إلى الطيران على الجناح لا يزال المعلم التالي (الرئيس التنفيذي، 11 ديسمبر 2026)"
      },
      "fr": {
-      "k": "Essais en vol aux Émirats arabes unis",
-      "v": "Premier vol en conditions réelles le 13 novembre 2025, Emirates Falcons Aviation, Al Ain ; les essais se poursuivent à Al Ain"
+      "k": "Essais en vol aux Émirats",
+      "v": "Premier vol à taille réelle le 13 novembre 2025, Emirates Falcons Aviation, Al Ain — stationnaire uniquement ; la transition vers le vol sur aile reste la prochaine étape (DG, 11 décembre 2026)"
      },
      "de": {
-      "k": "Flugtests in den Vereinigten Arabischen Emiraten",
-      "v": "Erstflug in Originalgröße am 13. November 2025, Emirates Falcons Aviation, Al Ain; die Testflüge werden in Al Ain fortgesetzt"
+      "k": "Flugtests in den VAE",
+      "v": "Erstflug in Originalgröße am 13. November 2025, Emirates Falcons Aviation, Al Ain – nur Schwebeflug; der Übergang in den Flügelflug bleibt der nächste Meilenstein (CEO, 11. Dezember 2026)"
      },
      "zh": {
       "k": "阿联酋飞行测试",
-      "v": "2025年11月13日，阿联酋猎鹰航空在阿布扎比艾因进行全尺寸首飞；目前仍在艾因继续进行测试"
+      "v": "2025 年 11 月 13 日在艾因阿联酋猎鹰航空完成全尺寸首飞——仅悬停；转入机翼巡航仍是下一个里程碑（首席执行官，2026 年 12 月 11 日）"
      }
     }
    },
    {
     "id": "gcaa_status",
     "k": "GCAA status",
-    "v": "Certification programme initiated 1 July 2026; no certificate issued",
+    "v": "Design Organisation Approval announced 4 December 2026; certification programme since 1 July 2026; no type certificate; certification basis still being agreed",
     "i18n": {
      "ar": {
-      "k": "حالة GCAA",
-      "v": "بدأ برنامج الاعتماد في 1 يوليو 2026؛ ولم تصدر أي شهادة"
+      "k": "وضع الهيئة العامة للطيران المدني",
+      "v": "أُعلن اعتماد منظمة التصميم في 4 ديسمبر 2026؛ برنامج الاعتماد منذ 1 يوليو 2026؛ لا شهادة نوع؛ أساس الاعتماد لا يزال قيد الاتفاق"
      },
      "fr": {
       "k": "Statut GCAA",
-      "v": "Programme de certification lancé le 1er juillet 2026 ; aucun certificat délivré"
+      "v": "Agrément d’organisme de conception annoncé le 4 décembre 2026 ; programme de certification depuis le 1er juillet 2026 ; pas de certificat de type ; base de certification encore en discussion"
      },
      "de": {
       "k": "GCAA-Status",
-      "v": "Zertifizierungsprogramm am 1. Juli 2026 gestartet; kein Zertifikat ausgestellt"
+      "v": "Entwicklungsbetriebszulassung am 4. Dezember 2026 bekannt gegeben; Zertifizierungsprogramm seit 1. Juli 2026; keine Musterzulassung; Zulassungsbasis noch in Abstimmung"
      },
      "zh": {
-      "k": "GCAA状态",
-      "v": "认证计划于2026年7月1日启动；暂未颁发证书"
+      "k": "GCAA 状态",
+      "v": "2026 年 12 月 4 日宣布获得设计机构批准；认证计划自 2026 年 7 月 1 日起；无型号合格证；认证基础仍在商定中"
      }
     }
    },
    {
     "id": "commercial_agreements",
     "k": "Commercial agreements",
-    "v": "Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express and others); no firm order itemised in a primary source",
+    "v": "Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express, Skyports Drone Services, ST Engineering, SkyDrive); LODD states demand for ‘more than 400 aircraft’; no firm order published",
     "i18n": {
      "ar": {
       "k": "الاتفاقيات التجارية",
-      "v": "مذكرات التفاهم والاتفاقيات الاستكشافية (الاتحاد للشحن، وإمارات سكاي كارغو، ودي إتش إل إكسبريس، وغيرها)؛ لا توجد طلبات شراء مؤكدة مفصلة في مصدر أولي"
+      "v": "مذكرات تفاهم واتفاقيات استكشافية (الاتحاد للشحن، الإمارات للشحن الجوي، دي إتش إل إكسبريس، Skyports Drone Services، ST Engineering، SkyDrive)؛ تذكر LODD طلباً على «أكثر من 400 طائرة»؛ لم يُنشر أي طلب شراء مؤكد"
      },
      "fr": {
       "k": "Accords commerciaux",
-      "v": "Mémorandums et accords préliminaires (Etihad Cargo, Emirates SkyCargo, DHL Express et autres) ; aucune commande ferme détaillée dans une source primaire"
+      "v": "Protocoles et accords exploratoires (Etihad Cargo, Emirates SkyCargo, DHL Express, Skyports Drone Services, ST Engineering, SkyDrive) ; LODD évoque une demande de « plus de 400 appareils » ; aucune commande ferme publiée"
      },
      "de": {
       "k": "Handelsvereinbarungen",
-      "v": "Memoranden und Absichtserklärungen (Etihad Cargo, Emirates SkyCargo, DHL Express und andere); keine in einer Primärquelle aufgeführten Festbestellungen"
+      "v": "Absichtserklärungen und Sondierungsvereinbarungen (Etihad Cargo, Emirates SkyCargo, DHL Express, Skyports Drone Services, ST Engineering, SkyDrive); LODD spricht von Nachfrage nach „mehr als 400 Flugzeugen“; keine Festbestellung veröffentlicht"
      },
      "zh": {
       "k": "商业协议",
-      "v": "备忘录和意向协议（阿提哈德货运、阿联酋航空货运、DHL快递等）；主要来源中未列明任何确定订单"
+      "v": "备忘录和探索性协议（阿提哈德货运、阿联酋航空货运、DHL 快递、Skyports Drone Services、ST Engineering、SkyDrive）；LODD 称需求“超过 400 架”；未公布任何确定订单"
+     }
+    }
+   },
+   {
+    "id": "stated_timeline",
+    "k": "Stated timeline",
+    "v": "Experimental operations and commercial trials 2027 (LODD); first cross-border civilian cargo drone flight planned 2027; full certification targeted end 2028 (CEO, March 2026)",
+    "i18n": {
+     "ar": {
+      "k": "الجدول الزمني المعلن",
+      "v": "عمليات تجريبية واختبارات تجارية في 2027 (LODD)؛ أول رحلة مدنية عابرة للحدود لطائرة شحن مسيّرة مخططة في 2027؛ الاعتماد الكامل مستهدف بنهاية 2028 (الرئيس التنفيذي، مارس 2026)"
+     },
+     "fr": {
+      "k": "Calendrier annoncé",
+      "v": "Opérations expérimentales et essais commerciaux en 2027 (LODD) ; premier vol transfrontalier civil d’un drone-cargo prévu en 2027 ; certification complète visée fin 2028 (DG, mars 2026)"
+     },
+     "de": {
+      "k": "Genannter Zeitplan",
+      "v": "Versuchsbetrieb und kommerzielle Erprobung 2027 (LODD); erster grenzüberschreitender ziviler Frachtdrohnenflug für 2027 geplant; vollständige Zertifizierung bis Ende 2028 angestrebt (CEO, März 2026)"
+     },
+     "zh": {
+      "k": "既定时间表",
+      "v": "2027 年试验运行和商业试运行（LODD）；计划 2027 年进行首次跨境民用货运无人机飞行；目标 2028 年底完成全面取证（首席执行官，2026 年 3 月）"
      }
     }
    }

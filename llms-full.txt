@@ -21,6 +21,8 @@ Generated: 2026-12-20T00:00:00.000Z. Each entity lists status, location, last-ve
 
 
 
+
+
 ## Abu Dhabi Aviation
 Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
 Coordinates: 24.4332, 54.6511
@@ -78,9 +80,9 @@ Primary sources:
 Page: https://evtolemirates.com/operators/eve-air-mobility.html
 
 ## LODD Autonomous
-Type: operator | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-19
-Summary: Abu Dhabi's LODD Autonomous builds Hili, an unmanned hybrid VTOL cargo aircraft first flown in Al Ain in November 2025, now in a GCAA certification programme.
-Facts: Headquarters: Abu Dhabi, United Arab Emirates — founded 2023 · Chief executive: Rashid Al Manai (also printed Rashid Mattar Al Manai) · Aircraft: Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine · Manufacturer-stated performance: Up to 250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 14,000 ft maximum cruise altitude; no speed published · UAE flight testing: Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain; testing continuing in Al Ain · GCAA status: Certification programme initiated 1 July 2026; no certificate issued · Commercial agreements: Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express and others); no firm order itemised in a primary source
+Type: operator | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-20
+Summary: LODD Autonomous (Abu Dhabi) and its Hili hybrid VTOL cargo drone: GCAA design organisation approval (Dec 2026), no type certificate yet, specs, flights, orders.
+Facts: Headquarters: Abu Dhabi, United Arab Emirates (KEZAD, Khalifa Economic Zones) — founded 2023 · Chief executive: Rashid Al Manai (also printed Rashid Matar / Mattar Al Manai) · Aircraft: Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine; MTOW 1,411 kg · Manufacturer-stated performance: 250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 100 kt cruise, 120 kt maximum, 14,000 ft maximum cruise altitude · UAE flight testing: Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain — hover only; transition to wing-borne cruise still the next milestone (CEO, 11 December 2026) · GCAA status: Design Organisation Approval announced 4 December 2026; certification programme since 1 July 2026; no type certificate; certification basis still being agreed · Commercial agreements: Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express, Skyports Drone Services, ST Engineering, SkyDrive); LODD states demand for ‘more than 400 aircraft’; no firm order published · Stated timeline: Experimental operations and commercial trials 2027 (LODD); first cross-border civilian cargo drone flight planned 2027; full certification targeted end 2028 (CEO, March 2026)
 Primary sources:
 - LODD Autonomous — LODD launches certification program for Hili hybrid cargo aircraft with GCAA (1 Jul 2026; release distributed by LODD, hosted by Vertical Mag) (operator-ir), accessed 2026-10-19: https://verticalmag.com/press-releases/lodd-launches-certification-program-for-hili-hybrid-cargo-aircraft-with-gcaa/
 - WAM (via Zawya) — LODD Autonomous prepares to conduct first civilian flight of a cargo drone between two countries in 2027: CEO (7 Oct 2026) (official-news), accessed 2026-10-19: https://www.zawya.com/en/business/lodd-autonomous-prepares-to-conduct-first-civilian-flight-of-a-cargo-drone-between-two-countries-2027-ceo-1550420
@@ -95,6 +97,14 @@ Primary sources:
 - LODD Autonomous — LODD and 7X conduct first parcel delivery trial by drone in Abu Dhabi (16 Jun 2025) (operator-ir), accessed 2026-10-19: https://lodd.com/with-the-support-of-the-smart-and-autonomous-systems-council-and-abu-dhabi-investment-office-lodd-and-7x-successfully-conducted-first-parcel-delivery-trial-by-drone-in-abu-dhabi/
 - LODD Autonomous — First drone cargo flight from a civilian airport to an offshore platform in the UAE (Sep 2025) (operator-ir), accessed 2026-10-19: https://lodd.com/lodd-achieves-first-drone-cargo-flight-from-civilian-airportto-offshore-platform-in-the-uae/
 - LODD Autonomous — LODD exports UAE-built Hili autonomous aircraft to Asian markets with ST Engineering (5 Feb 2026) (operator-ir), accessed 2026-10-19: https://lodd.com/as-part-of-expanding-the-global-reach-of-uae-developed-aviation-technologieslodd-exports-uae-built-hili-autonomous-aircraft-to-asian-markets/
+- LODD Autonomous — LODD becomes first UAE company to receive GCAA approval to design a complete aircraft (Design Organisation Approval, 4 Dec 2026) (operator-ir), accessed 2026-12-20: https://verticalmag.com/press-releases/lodd-becomes-first-uae-company-to-receive-gcaa-approval-to-design-a-complete-aircraft/
+- Gulf News — UAE's homegrown cargo drone moves closer to take-off as LODD secures key aviation approval (Dhanusha Gokulan, 4 Dec 2026) (press), accessed 2026-12-20: https://gulfnews.com/business/aviation/uaes-homegrown-cargo-drone-moves-closer-to-take-off-as-lodd-secures-key-aviation-approval-1.500771171
+- LODD Autonomous — SkyDrive and LODD Autonomous partner to advance passenger and cargo air mobility in Japan and the UAE (MoU, ICAO AAM 2026 Bangkok, 4 Dec 2026) (operator-ir), accessed 2026-12-20: https://verticalmag.com/press-releases/skydrive-and-lodd-autonomous-partner-to-advance-in-passenger-and-cargo-air-mobility-in-japan-and-the-uae/
+- STAT Times — Where autonomous cargo aircraft is heading and what it will take to commercialise it (Titus John, interview with Rashid Al Manai, 11 Dec 2026) (press), accessed 2026-12-20: https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470
+- Aerospace Global News — LODD Autonomous' Hili hybrid cargo drone makes its UAE debut (Dr Omar Memon, on site, 13 Nov 2025) (press), accessed 2026-12-20: https://aerospaceglobalnews.com/news/lodd-autonomous-hili-hybrid-cargo-drone-uae-debut/
+- Khaleej Times — Abu Dhabi's LODD plans drone-based cargo deliveries in 2026 (Waheed Abbas, 12 Sep 2025) (press), accessed 2026-12-20: https://www.khaleejtimes.com/business/aviation/abu-dhabi-lodd-drone-based-cargo-deliveries-2026
+- Cargo Facts — LODD Autonomous' Al Manai joins Cargo Facts Asia 2026 (6 Feb 2026) (press), accessed 2026-12-20: https://cargofacts.com/allposts/advanced-air-mobility/lodd-autonomous-al-manai-joins-cargo-facts-asia-2026/
+- The Business Year — Interview: Rashid Mattar Al Manai, CEO, LODD Autonomous (31 Mar 2026) (press), accessed 2026-12-20: https://thebusinessyear.com/interview/rashid-mattar-al-manai-uae-2026/
 Page: https://evtolemirates.com/operators/lodd-autonomous.html
 
 ## REGENT Craft, Inc.

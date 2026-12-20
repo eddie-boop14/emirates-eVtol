@@ -26,6 +26,15 @@
 <summary>No official fare for Dubai&#x27;s air taxi as of 20 Dec 2026. RTA: undecided, cheaper than helicopters. The &#x27;AED 350&#x27; traces to one unattributed May 2024 report.</summary>
 </entry>
 <entry>
+<title>LODD Autonomous</title>
+<link href="https://evtolemirates.com/operators/lodd-autonomous.html"/>
+<id>https://evtolemirates.com/operators/lodd-autonomous.html</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<category term="operator"/>
+<category term="trial_only"/>
+<summary>LODD Autonomous (Abu Dhabi) and its Hili hybrid VTOL cargo drone: GCAA design organisation approval (Dec 2026), no type certificate yet, specs, flights, orders.</summary>
+</entry>
+<entry>
 <title>REGENT Craft, Inc.</title>
 <link href="https://evtolemirates.com/operators/regent-seaglider.html"/>
 <id>https://evtolemirates.com/operators/regent-seaglider.html</id>
@@ -78,15 +87,6 @@
 <category term="operator"/>
 <category term="operational"/>
 <summary>RTA Dubai oversees the Emirate&#x27;s eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.</summary>
-</entry>
-<entry>
-<title>LODD Autonomous</title>
-<link href="https://evtolemirates.com/operators/lodd-autonomous.html"/>
-<id>https://evtolemirates.com/operators/lodd-autonomous.html</id>
-<updated>2026-10-19T00:00:00Z</updated>
-<category term="operator"/>
-<category term="trial_only"/>
-<summary>Abu Dhabi&#x27;s LODD Autonomous builds Hili, an unmanned hybrid VTOL cargo aircraft first flown in Al Ain in November 2025, now in a GCAA certification programme.</summary>
 </entry>
 <entry>
 <title>Abu Dhabi Aviation</title>
