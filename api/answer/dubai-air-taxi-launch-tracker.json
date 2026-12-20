@@ -12,6 +12,7 @@
   "city": "Dubai",
   "status": "trial_only",
   "last_verified": "2026-12-10",
+  "published": "2026-08-22",
   "name": "Dubai air taxi launch tracker",
   "meta_description": "Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.",
   "latitude": 25.2532,
@@ -87,6 +88,13 @@
     "type": "operator-ir",
     "accessed": "2026-11-06",
     "primary": true
+   },
+   {
+    "id": "skyports-2026-11-18",
+    "name": "Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026)",
+    "url": "https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route",
+    "type": "primary",
+    "accessed": "2026-12-02"
    },
    {
     "id": "national-2026-11-20",
