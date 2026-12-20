@@ -68,7 +68,8 @@ of it, and a build gate keeps the two from drifting:
   `build_meta.py` (search-snippet hygiene: localized descriptions, title
   length), `indexnow.py` (pings IndexNow after each production deploy, via
   `.github/workflows/indexnow.yml`), `build_legal.py` (publisher imprint in
-  every footer + `legal.html`).
+  every footer + `legal.html`), `build_motion.py` (scroll-flight motion layer,
+  `js/evtol-motion.js`, one deferred tag per page).
 
 ## Citing
 
