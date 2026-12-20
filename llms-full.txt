@@ -2,7 +2,9 @@
 
 > Independent primary-source reference for eVTOL infrastructure in the United Arab Emirates: operators, aircraft, vertiports, routes, regulators across Dubai and Abu Dhabi. Every claim traces to a named primary source. No aggregation, no invented launch dates.
 
-Generated: 2026-12-10T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+Generated: 2026-12-20T00:00:00.000Z. Each entity lists status, location, last-verified date and primary sources.
+
+
 
 
 
@@ -613,10 +615,10 @@ Primary sources:
 Page: https://evtolemirates.com/explainers/joby-vs-archer-uae-exclusivity-explained.html
 
 ## Dubai air taxi price — what is confirmed
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-20
 Coordinates: 25.2048, 55.2708
-Summary: No fare has been announced for Dubai's air taxi as of October 2026. The RTA says pricing is undecided — 'cheaper than helicopters', aiming at Uber/Careem parity over time. The AED 350 figure circulating online is unsourced.
-Facts: Launch fare: Not announced (as of 1 Oct 2026) · RTA on record: 'We have not decided the price yet' — 20 Nov 2025 · Price anchor: 'Cheaper than helicopters today in Dubai' (RTA) · Long-term aim: 'Equivalent to almost an Uber or Careem trip' (RTA) · The AED 350 claim: Unsourced — appears only on aggregator sites · Booking channel: Uber app (Uber Air powered by Joby), announced 25 Feb 2026 · Service status: Not launched; expected in Q2 2027 (RTA target, Nov 2026)
+Summary: No official fare for Dubai's air taxi as of 20 Dec 2026. RTA: undecided, cheaper than helicopters. The 'AED 350' traces to one unattributed May 2024 report.
+Facts: Launch fare: Not announced (as of 20 Dec 2026) · RTA on record: 'We have not decided the price yet' — 20 Nov 2025 · Price anchor: 'Cheaper than helicopters today in Dubai' (RTA) · Long-term aim: 'Equivalent to almost an Uber or Careem trip' (RTA) · The AED 350 claim: Press estimate, 10 May 2024 (Khaleej Times, unattributed) — never confirmed · Booking channel: Uber app (Uber Air powered by Joby), announced 25 Feb 2026 · Service status: Not launched; trial flights since 14 Dec 2026; RTA target Q2 2027, restated ‘later in 2027’
 Primary sources:
 - Gulf News — Dubai air taxi fares could eventually match Uber, Careem, says RTA CEO (20 Nov 2025) (press), accessed 2026-10-01: https://gulfnews.com/uae/dubai-air-taxi-fares-could-eventually-match-uber-careem-says-rta-ceo-1.500353007
 - Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-10-01: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
@@ -624,6 +626,11 @@ Primary sources:
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-10-01: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - The National — Dubai's air taxis primed for lift-off after approval for first vertiport (7 Jul 2026) (press), accessed 2026-10-01: https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
+- Khaleej Times — Dubai: Dh350 air taxi rides to cut travel time from 45 minutes to 10 (10 May 2024) (press), accessed 2026-12-20: https://www.khaleejtimes.com/uae/transport/dubai-dh350-air-taxi-rides-to-cut-travel-time-from-45-minutes-to-10
+- Khaleej Times — Soon, travel from Dubai to Abu Dhabi in 10 minutes with Dh800 air taxi ride (23 May 2024) (press), accessed 2026-12-20: https://www.khaleejtimes.com/uae/transport/soon-travel-from-dubai-to-abu-dhabi-in-10-minutes-with-dh800-air-taxi-ride
+- Khaleej Times — Air taxis in Dubai: Soon, book trips through app, then catch an Uber and fly through the skies (16 Sep 2024) (press), accessed 2026-12-20: https://www.khaleejtimes.com/uae/transport/air-taxis-in-dubai-soon-book-trip-through-app-then-catch-an-uber-and-fly-through-the-skies
+- Engadget — Uber previews its Dubai air taxi service (25 Feb 2026) (press), accessed 2026-12-20: https://www.engadget.com/transportation/uber-previews-its-dubai-air-taxi-service-130000603.html
+- Khaleej Times — Dubai air taxi flies airport-to-Dubai Marina route in trial flight (14 Dec 2026) (press), accessed 2026-12-20: https://www.khaleejtimes.com/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-price.html
 
 ## How to book Dubai’s air taxi

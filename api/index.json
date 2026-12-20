@@ -1,7 +1,7 @@
 {
  "title": "evtolemirates.com entity API",
  "license": "CC BY 4.0",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "count": 49,
  "entities": [
   {
@@ -144,7 +144,7 @@
    "name": "Dubai air taxi price — what is confirmed",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-20",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-price.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-price.html"
   },
