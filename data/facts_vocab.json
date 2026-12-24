@@ -270,7 +270,7 @@
  },
  "GCAA status": {
   "ar": {
-   "label": "حالة GCAA"
+   "label": "وضع الهيئة العامة للطيران المدني"
   },
   "fr": {
    "label": "Statut GCAA"
@@ -279,7 +279,7 @@
    "label": "GCAA-Status"
   },
   "zh": {
-   "label": "GCAA状态"
+   "label": "GCAA 状态"
   }
  },
  "Headquarters": {
@@ -396,7 +396,7 @@
  },
  "Manufacturer-stated performance": {
   "ar": {
-   "label": "الأداء المعلن من قبل الشركة المصنعة"
+   "label": "الأداء المعلن من الشركة المصنعة"
   },
   "fr": {
    "label": "Performances indiquées par le fabricant"
@@ -590,6 +590,20 @@
    "label": "官方目标"
   }
  },
+ "Stated timeline": {
+  "ar": {
+   "label": "الجدول الزمني المعلن"
+  },
+  "fr": {
+   "label": "Calendrier annoncé"
+  },
+  "de": {
+   "label": "Genannter Zeitplan"
+  },
+  "zh": {
+   "label": "既定时间表"
+  }
+ },
  "Status": {
   "ar": {
    "label": "الحالة"
@@ -642,13 +656,13 @@
  },
  "UAE flight testing": {
   "ar": {
-   "label": "اختبارات الطيران في الإمارات العربية المتحدة"
+   "label": "اختبارات الطيران في الإمارات"
   },
   "fr": {
-   "label": "Essais en vol aux Émirats arabes unis"
+   "label": "Essais en vol aux Émirats"
   },
   "de": {
-   "label": "Flugtests in den Vereinigten Arabischen Emiraten"
+   "label": "Flugtests in den VAE"
   },
   "zh": {
    "label": "阿联酋飞行测试"

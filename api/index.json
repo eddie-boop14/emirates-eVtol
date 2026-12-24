@@ -135,7 +135,7 @@
    "name": "Dubai air taxi launch tracker",
    "entity_type": "answer",
    "status": "trial_only",
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-20",
    "endpoint": "https://evtolemirates.com/api/answer/dubai-air-taxi-launch-tracker.json",
    "page": "https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html"
   },
@@ -315,7 +315,7 @@
    "name": "LODD Autonomous",
    "entity_type": "operator",
    "status": "trial_only",
-   "last_verified": "2026-10-19",
+   "last_verified": "2026-12-20",
    "endpoint": "https://evtolemirates.com/api/operator/lodd-autonomous.json",
    "page": "https://evtolemirates.com/operators/lodd-autonomous.html"
   },

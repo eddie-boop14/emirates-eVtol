@@ -28,6 +28,12 @@
     Content-Security-Policy = "default-src 'none'; img-src 'self' data: https://images.unsplash.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; manifest-src 'self'"
 
 # Machine-readable surfaces are for other people's code: CORS-open, cached briefly.
+# Shared scripts are fingerprint-free; cache a day, revalidate after.
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
 [[headers]]
   for = "/api/*"
   [headers.values]

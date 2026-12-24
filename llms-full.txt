@@ -20,6 +20,9 @@ Generated: 2026-12-20T00:00:00.000Z. Each entity lists status, location, last-ve
 
 
 
+
+
+
 ## Abu Dhabi Aviation
 Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
 Coordinates: 24.4332, 54.6511
@@ -77,9 +80,9 @@ Primary sources:
 Page: https://evtolemirates.com/operators/eve-air-mobility.html
 
 ## LODD Autonomous
-Type: operator | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-19
-Summary: Abu Dhabi's LODD Autonomous builds Hili, an unmanned hybrid VTOL cargo aircraft first flown in Al Ain in November 2025, now in a GCAA certification programme.
-Facts: Headquarters: Abu Dhabi, United Arab Emirates — founded 2023 · Chief executive: Rashid Al Manai (also printed Rashid Mattar Al Manai) · Aircraft: Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine · Manufacturer-stated performance: Up to 250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 14,000 ft maximum cruise altitude; no speed published · UAE flight testing: Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain; testing continuing in Al Ain · GCAA status: Certification programme initiated 1 July 2026; no certificate issued · Commercial agreements: Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express and others); no firm order itemised in a primary source
+Type: operator | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-20
+Summary: LODD Autonomous (Abu Dhabi) and its Hili hybrid VTOL cargo drone: GCAA design organisation approval (Dec 2026), no type certificate yet, specs, flights, orders.
+Facts: Headquarters: Abu Dhabi, United Arab Emirates (KEZAD, Khalifa Economic Zones) — founded 2023 · Chief executive: Rashid Al Manai (also printed Rashid Matar / Mattar Al Manai) · Aircraft: Hili — unmanned hybrid VTOL cargo aircraft: eight electric lifting motors plus a combustion pusher engine; MTOW 1,411 kg · Manufacturer-stated performance: 250 kg payload (two Euro pallets), 700 km range plus 30-minute reserve, 100 kt cruise, 120 kt maximum, 14,000 ft maximum cruise altitude · UAE flight testing: Full-scale first flight 13 November 2025, Emirates Falcons Aviation, Al Ain — hover only; transition to wing-borne cruise still the next milestone (CEO, 11 December 2026) · GCAA status: Design Organisation Approval announced 4 December 2026; certification programme since 1 July 2026; no type certificate; certification basis still being agreed · Commercial agreements: Memoranda and exploratory agreements (Etihad Cargo, Emirates SkyCargo, DHL Express, Skyports Drone Services, ST Engineering, SkyDrive); LODD states demand for ‘more than 400 aircraft’; no firm order published · Stated timeline: Experimental operations and commercial trials 2027 (LODD); first cross-border civilian cargo drone flight planned 2027; full certification targeted end 2028 (CEO, March 2026)
 Primary sources:
 - LODD Autonomous — LODD launches certification program for Hili hybrid cargo aircraft with GCAA (1 Jul 2026; release distributed by LODD, hosted by Vertical Mag) (operator-ir), accessed 2026-10-19: https://verticalmag.com/press-releases/lodd-launches-certification-program-for-hili-hybrid-cargo-aircraft-with-gcaa/
 - WAM (via Zawya) — LODD Autonomous prepares to conduct first civilian flight of a cargo drone between two countries in 2027: CEO (7 Oct 2026) (official-news), accessed 2026-10-19: https://www.zawya.com/en/business/lodd-autonomous-prepares-to-conduct-first-civilian-flight-of-a-cargo-drone-between-two-countries-2027-ceo-1550420
@@ -94,6 +97,14 @@ Primary sources:
 - LODD Autonomous — LODD and 7X conduct first parcel delivery trial by drone in Abu Dhabi (16 Jun 2025) (operator-ir), accessed 2026-10-19: https://lodd.com/with-the-support-of-the-smart-and-autonomous-systems-council-and-abu-dhabi-investment-office-lodd-and-7x-successfully-conducted-first-parcel-delivery-trial-by-drone-in-abu-dhabi/
 - LODD Autonomous — First drone cargo flight from a civilian airport to an offshore platform in the UAE (Sep 2025) (operator-ir), accessed 2026-10-19: https://lodd.com/lodd-achieves-first-drone-cargo-flight-from-civilian-airportto-offshore-platform-in-the-uae/
 - LODD Autonomous — LODD exports UAE-built Hili autonomous aircraft to Asian markets with ST Engineering (5 Feb 2026) (operator-ir), accessed 2026-10-19: https://lodd.com/as-part-of-expanding-the-global-reach-of-uae-developed-aviation-technologieslodd-exports-uae-built-hili-autonomous-aircraft-to-asian-markets/
+- LODD Autonomous — LODD becomes first UAE company to receive GCAA approval to design a complete aircraft (Design Organisation Approval, 4 Dec 2026) (operator-ir), accessed 2026-12-20: https://verticalmag.com/press-releases/lodd-becomes-first-uae-company-to-receive-gcaa-approval-to-design-a-complete-aircraft/
+- Gulf News — UAE's homegrown cargo drone moves closer to take-off as LODD secures key aviation approval (Dhanusha Gokulan, 4 Dec 2026) (press), accessed 2026-12-20: https://gulfnews.com/business/aviation/uaes-homegrown-cargo-drone-moves-closer-to-take-off-as-lodd-secures-key-aviation-approval-1.500771171
+- LODD Autonomous — SkyDrive and LODD Autonomous partner to advance passenger and cargo air mobility in Japan and the UAE (MoU, ICAO AAM 2026 Bangkok, 4 Dec 2026) (operator-ir), accessed 2026-12-20: https://verticalmag.com/press-releases/skydrive-and-lodd-autonomous-partner-to-advance-in-passenger-and-cargo-air-mobility-in-japan-and-the-uae/
+- STAT Times — Where autonomous cargo aircraft is heading and what it will take to commercialise it (Titus John, interview with Rashid Al Manai, 11 Dec 2026) (press), accessed 2026-12-20: https://www.stattimes.com/technology/where-autonomous-cargo-aircraft-is-heading-and-what-it-will-take-to-commercialise-it-12898470
+- Aerospace Global News — LODD Autonomous' Hili hybrid cargo drone makes its UAE debut (Dr Omar Memon, on site, 13 Nov 2025) (press), accessed 2026-12-20: https://aerospaceglobalnews.com/news/lodd-autonomous-hili-hybrid-cargo-drone-uae-debut/
+- Khaleej Times — Abu Dhabi's LODD plans drone-based cargo deliveries in 2026 (Waheed Abbas, 12 Sep 2025) (press), accessed 2026-12-20: https://www.khaleejtimes.com/business/aviation/abu-dhabi-lodd-drone-based-cargo-deliveries-2026
+- Cargo Facts — LODD Autonomous' Al Manai joins Cargo Facts Asia 2026 (6 Feb 2026) (press), accessed 2026-12-20: https://cargofacts.com/allposts/advanced-air-mobility/lodd-autonomous-al-manai-joins-cargo-facts-asia-2026/
+- The Business Year — Interview: Rashid Mattar Al Manai, CEO, LODD Autonomous (31 Mar 2026) (press), accessed 2026-12-20: https://thebusinessyear.com/interview/rashid-mattar-al-manai-uae-2026/
 Page: https://evtolemirates.com/operators/lodd-autonomous.html
 
 ## REGENT Craft, Inc.
@@ -663,10 +674,10 @@ Primary sources:
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html
 
 ## Dubai air taxi launch tracker
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-10
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-20
 Coordinates: 25.2532, 55.3657
-Summary: Not flying yet. As of 1 October 2026 Dubai's air taxi has a certified vertiport (VDX, 7 Jul 2026) and a target of first passengers before the end of 2026. Every milestone on the road to launch, dated and sourced.
-Facts: Commercial service: NOT LAUNCHED (as of 1 Oct 2026) · Stated target: Commercial launch most probably Q2 2027 (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
+Summary: Not flying yet. As of 20 December 2026 Dubai's air taxi has two certified vertiports, trial flights between them and an RTA target of commercial service ‘later in 2027’. Every milestone, dated and sourced.
+Facts: Commercial service: NOT LAUNCHED (as of 20 Dec 2026) · Stated target: ‘Later in 2027’ (RTA, 14 Dec 2026); ‘most probably Q2 2027’ (RTA, 20 Nov 2026) · Vertiport: VDX at DXB — GCAA-certified 7 Jul 2026 · Flight testing: Piloted campaign complete incl. 17-min point-to-point · Booking: Uber app at launch — announced 25 Feb 2026 · Fares: Not announced · Still pending: Joby operational certification with the GCAA; first passenger flight
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Skyports Infrastructure — Skyports and RTA break ground on first vertiport in Dubai (12 Nov 2024) (primary), accessed 2026-10-01: https://skyports.net/post/skyports-and-rta-break-ground-on-first-vertiport-in-dubai
@@ -681,4 +692,5 @@ Primary sources:
 - Skyports Infrastructure — Dubai Marina Vertiport “VMR” flight-ready and certified by the GCAA, enabling the world’s first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-02: https://skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
 - Gulf News — Dubai air taxis: Joby begins near-daily test flights ahead of commercial rollout (Joby UAE GM Anthony Khoury, 10 Dec 2026) (press), accessed 2026-12-10: https://gulfnews.com/business/aviation/dubai-air-taxis-joby-begins-near-daily-test-flights-ahead-of-commercial-rollout-1.500777263
+- Khaleej Times — Dubai air taxi flies airport-to-Dubai Marina route in trial flight (14 Dec 2026) (press), accessed 2026-12-20: https://www.khaleejtimes.com/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-launch-tracker.html
