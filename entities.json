@@ -153,7 +153,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "helicopter",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "abu-dhabi-cruise-terminal-vertiport",
@@ -330,7 +334,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "abu-dhabi-dmt",
@@ -477,7 +485,11 @@
      "k": "Scope",
      "v": "Abu Dhabi City, Al Ain, Al Dhafra"
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "airspace",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "abu-dhabi-network-route-1",
@@ -638,7 +650,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "abu-dhabi-network-route-2",
@@ -791,7 +807,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "adio-abu-dhabi",
@@ -944,7 +964,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "airspace",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "al-bateen-vertiport",
@@ -1124,7 +1148,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "al-maktoum-international-vertiport",
@@ -1320,7 +1348,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "archer-aviation-abu-dhabi",
@@ -1528,7 +1560,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltprop-12",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "archer-midnight-abu-dhabi",
@@ -1707,7 +1743,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltprop-12",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "archer-midnight-uae-launch-edition",
@@ -1893,7 +1933,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltprop-12",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "atlantis-the-royal-vertiport",
@@ -2101,7 +2145,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "beta-technologies",
@@ -2279,7 +2327,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "lift-cruise-4",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "did-not-make-the-cut",
@@ -3376,7 +3428,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "airspace",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "dubai-mall-vertiport",
@@ -3593,7 +3649,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "dubai-marina-vertiport",
@@ -3837,7 +3897,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "dxb-to-atlantis-the-royal",
@@ -3989,7 +4053,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "dxb-to-dubai-mall",
@@ -4151,7 +4219,11 @@
      "k": "Flight Time",
      "v": "Not published"
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "dxb-vertiport",
@@ -4361,7 +4433,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "ehang-eh216-s-mecca",
@@ -4556,7 +4632,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "multirotor-16",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "ehang-eh216-s-uae",
@@ -4713,7 +4793,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "multirotor-16",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "eve-air-mobility",
@@ -4941,7 +5025,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "lift-cruise-8",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "gaca-saudi-arabia",
@@ -5104,7 +5192,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "airspace",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "gcaa-uae",
@@ -5257,7 +5349,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "airspace",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "gulf-evtol-comparison-uae-vs-qatar",
@@ -5895,7 +5991,11 @@
      "k": "Uae Status",
      "v": "No deployment announced"
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltprop-6",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "joby-s4-uae",
@@ -6106,7 +6206,11 @@
      "k": "Uae Status",
      "v": "Trial / pre-commercial · 2026 target"
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltprop-6",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "joby-vs-archer-uae-exclusivity-explained",
@@ -6487,7 +6591,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "ducted",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "lodd-autonomous",
@@ -6870,7 +6978,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "lift-cruise-8",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "margham-flight-test-facility",
@@ -7038,7 +7150,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "margham-to-al-maktoum",
@@ -7198,7 +7314,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "margham-to-dwc",
@@ -7400,7 +7520,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "route",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "palm-jumeirah-vertiport",
@@ -7600,7 +7724,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "regent-seaglider",
@@ -7861,7 +7989,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "wig",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "rta-dubai",
@@ -8029,7 +8161,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "skyports-infrastructure",
@@ -8199,7 +8335,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "tcab-tech",
@@ -8421,7 +8561,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltrotor",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "the-helicopter-company",
@@ -8575,7 +8719,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "helicopter",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "vertical-aerospace",
@@ -8803,7 +8951,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "tiltrotor",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "volocopter-neom-historical",
@@ -9006,7 +9158,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "multirotor-18",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "volocopter-volocity-uae",
@@ -9183,7 +9339,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "multirotor-18",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "vports",
@@ -9427,7 +9587,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   },
   {
    "slug": "zayed-international-vertiport",
@@ -9609,7 +9773,11 @@
       }
      }
     }
-   ]
+   ],
+   "illustration": {
+    "plate": "vertiport",
+    "basis": "configuration stated in this entry’s facts"
+   }
   }
  ],
  "generated": "2026-12-20T07:21:35.000Z"
