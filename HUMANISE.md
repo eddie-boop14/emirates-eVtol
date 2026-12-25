@@ -50,7 +50,10 @@ editing, and to show the editing that actually happens.
    ring, ducted fans, a FATO, a corridor), captioned "not to scale, not a
    photograph" in five locales, rotors turning when motion is allowed. The
    plate id lives under `illustration.plate` in `entities.json`; a picked
-   photograph replaces it. Guard 38. Why not an AI rendering: a generated
+   photograph replaces it. Guard 38. The motion layer flies that same plate
+   down the gutter (top view, nose into the direction of travel, rotors
+   turning): the script clones the hero drawing, so the craft on a page is
+   always the one the page describes and nothing is drawn twice. Why not an AI rendering: a generated
    "Joby over Dubai" is an invented object on a site whose value is that
    nothing is invented, and it still carries the real aircraft's trade dress.
    A stated schematic is honest, consistent across both sites, animatable,
