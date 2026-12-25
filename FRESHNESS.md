@@ -45,7 +45,8 @@ python3 freshness.py --json           # same, for an agent
    `last_verified` into the page's Article node (`datePublished` /
    `dateModified`) in all five locales, with the source list as `citation`.
    `./guard.sh` fails if the node and the dataset disagree.
-6. **Rebuild order matters.** `build_data.py` and `build_legal.py` rewrite
+6. **Rebuild order matters.** `build_llms.py` regenerates `llms.txt` and `llms-full.txt` from the dataset (never edit either by hand; Dec 2026 audit found hand-cut descriptions).
+    `build_data.py` and `build_legal.py` rewrite
    whole pages, so anything that runs *after* them must run again:
    `build_og.py`, `build_stamps.py`, `build_photos.py`, `build_illustrations.py`, `build_jsonld.py`, then
    `build_motion.py` last (it injects the one deferred script tag per page that invariant 34
