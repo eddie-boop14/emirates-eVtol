@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "announced",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-01",
   "name": "Atlantis The Royal Vertiport",
   "meta_description": "Atlantis The Royal Vertiport, Palm Jumeirah node of Dubai's eVTOL network announced 17 November 2025. Joby Aviation, RTA, Skyports - status and sources.",
@@ -211,6 +211,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "vertiport",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

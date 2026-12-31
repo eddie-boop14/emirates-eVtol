@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "announced",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-01",
   "name": "Abu Dhabi Network — Route 1 (Abu Dhabi ↔ Dubai)",
   "meta_description": "Archer Aviation and Falcon Aviation plan Abu Dhabi to Dubai eVTOL route: Marina Mall heliport (Corniche) to Falcon Heliport at Atlantis the Palm, ~30 minutes.",
@@ -164,6 +164,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "route",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

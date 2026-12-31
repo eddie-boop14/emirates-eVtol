@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "operational",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-20",
   "name": "Abu Dhabi Aviation",
   "meta_description": "Abu Dhabi Aviation (ADA) is the named eVTOL operating partner under Archer Aviation's UAE Launch Edition definitive agreement. Group CEO Mahmood Al Hameli. First Launch Edition payments flowing Nov 2025.",
@@ -38,6 +38,20 @@
     "url": "https://www.thenationalnews.com/business/aviation/2025/11/11/abu-dhabi-to-build-10-vertiports-for-air-taxis/",
     "type": "government",
     "accessed": "2026-05-20"
+   },
+   {
+    "id": "archer-ir-2026-05-07",
+    "name": "Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "archer-ir-2026-12-10",
+    "name": "Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -158,6 +172,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "helicopter",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

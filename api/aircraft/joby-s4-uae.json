@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "Joby S4 (UAE Operations)",
   "meta_description": "Joby S4 in UAE service: all-electric eVTOL flown in Dubai since June 2025, first UAE point-to-point flight on 9 November 2025. Specs, milestones, sources.",
@@ -95,6 +95,20 @@
     "type": "operator-ir",
     "accessed": "2026-11-06",
     "primary": true
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-ir-2026-12-14",
+    "name": "Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -212,8 +226,26 @@
    {
     "id": "uae_status",
     "k": "Uae Status",
-    "v": "Trial / pre-commercial · 2026 target"
+    "v": "Trial / pre-commercial · vertiport-to-vertiport test flights since 14 Dec 2026 · RTA target: later in 2027",
+    "i18n": {
+     "ar": {
+      "v": "تجريبي / ما قبل التجاري · رحلات اختبار بين المحطتين منذ 14 ديسمبر 2026 · هدف RTA: في وقت لاحق من 2027"
+     },
+     "fr": {
+      "v": "Essais / pré-commercial · vols d’essai entre vertiports depuis le 14 déc. 2026 · objectif RTA : plus tard en 2027"
+     },
+     "de": {
+      "v": "Erprobung / vorkommerziell · Testflüge zwischen Vertiports seit 14. Dez. 2026 · RTA-Ziel: später im Jahr 2027"
+     },
+     "zh": {
+      "v": "试飞 / 商业前阶段 · 自2026年12月14日起在两座垂直起降港间试飞 · RTA 目标：2027 年晚些时候"
+     }
+    }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "tiltprop-6",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

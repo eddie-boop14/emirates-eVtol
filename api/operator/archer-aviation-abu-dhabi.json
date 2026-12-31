@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "announced",
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "Archer Aviation — Abu Dhabi",
   "meta_description": "Archer Aviation's Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.",
@@ -87,6 +87,13 @@
     "url": "https://www.khaleejtimes.com/business/uae-flying-taxis-regulator-visits-joby-and-archer-facilities-before-service-launch",
     "type": "press",
     "accessed": "2026-10-19"
+   },
+   {
+    "id": "archer-ir-2026-12-10",
+    "name": "Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -211,6 +218,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "tiltprop-12",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

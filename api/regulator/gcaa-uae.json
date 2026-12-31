@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "operational",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "General Civil Aviation Authority — UAE",
   "meta_description": "GCAA UAE is the federal civil aviation regulator overseeing eVTOL type certification, vertiport regulations and Air Operator Certificates in the UAE.",
@@ -74,6 +74,27 @@
     "type": "operator-ir",
     "accessed": "2026-10-19",
     "primary": true
+   },
+   {
+    "id": "rta-2026-11-18",
+    "name": "RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "archer-ir-2026-12-10",
+    "name": "Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -156,6 +177,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "airspace",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

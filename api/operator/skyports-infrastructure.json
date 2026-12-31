@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "operational",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "Skyports Infrastructure",
   "meta_description": "Skyports Infrastructure: London-based vertiport developer, exclusive builder of Dubai's Joby/RTA vertiport network. VDX GCAA-certified 7 July 2026. Signed a binding Ras Al Khaimah four-vertiport agreement on 28 Sep 2026 (launch target Q3 2027).",
@@ -80,6 +80,27 @@
     "url": "https://skyports.net/post/ras-al-khaimah-begins-aam-network-landmark-agreement-skyports",
     "type": "primary",
     "accessed": "2026-10-01"
+   },
+   {
+    "id": "skyports-2026-11-18",
+    "name": "Skyports Infrastructure — Dubai Marina Vertiport (VMR) flight-ready: world's first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026)",
+    "url": "https://www.skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route",
+    "type": "primary",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "skyports-2026-12-14",
+    "name": "Skyports Infrastructure — Joby air taxi network comes to life with first flights between VDX and VMR (14 Dec 2026)",
+    "url": "https://skyports.net/post/joby-air-taxi-network-first-flights-vdx-vmr",
+    "type": "primary",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "skyports-dubai-page",
+    "name": "Skyports Infrastructure — Dubai network page: Dubai Mall node, \"Construction of the vertiport commenced summer 2026\" (undated page, read 31 Dec 2026)",
+    "url": "https://skyports.net/skyports/uea/dubai",
+    "type": "primary",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -154,25 +175,29 @@
    {
     "id": "status",
     "k": "Status",
-    "v": "Operational; VDX GCAA-certified 7 July 2026",
+    "v": "Operational; VDX GCAA-certified 7 July 2026, VMR 18 Nov 2026",
     "i18n": {
      "ar": {
       "k": "الحالة",
-      "v": "قيد التشغيل؛ حصل مطار VDX العمودي على شهادة هيئة الطيران المدني الإماراتية في 7 يوليو 2026"
+      "v": "تشغيلي؛ VDX معتمدة من GCAA في 7 يوليو 2026، وVMR في 18 نوفمبر 2026"
      },
      "fr": {
       "k": "Statut",
-      "v": "Opérationnel ; VDX certifié par la GCAA le 7 juillet 2026"
+      "v": "Opérationnel ; VDX certifié GCAA le 7 juillet 2026, VMR le 18 nov. 2026"
      },
      "de": {
-      "v": "In Betrieb; VDX am 7. Juli 2026 von der GCAA zertifiziert"
+      "v": "In Betrieb; VDX GCAA-zertifiziert am 7. Juli 2026, VMR am 18. Nov. 2026"
      },
      "zh": {
       "k": "状态",
-      "v": "已投入运营；VDX于2026年7月7日获得阿联酋民航总局（GCAA）认证"
+      "v": "运营中；VDX 于2026年7月7日获 GCAA 认证，VMR 于2026年11月18日获认证"
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "vertiport",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-01",
   "name": "Margham → Al Maktoum International (DWC)",
   "meta_description": "Joby flew the UAE's first piloted point-to-point eVTOL route on 9 November 2025: 17 minutes from Margham flight test facility to DWC. Sources verified.",
@@ -163,6 +163,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "route",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "announced",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-07-28",
   "name": "Eve Air Mobility",
   "meta_description": "Eve Air Mobility's UAE record: a 2022 Falcon Aviation letter of intent for up to 35 eVTOLs and a 2023 Kookiejar Urban ATM deal. No UAE operations to date.",
@@ -73,6 +73,13 @@
     "type": "official-news",
     "accessed": "2026-07-28",
     "primary": true
+   },
+   {
+    "id": "eve-ir-2026-12-22",
+    "name": "Eve Air Mobility (via PR Newswire) — Eve Air Mobility Completes Full eVTOL Transition to Wing-Borne Flight (22 Dec 2026)",
+    "url": "https://www.prnewswire.com/news-releases/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight-302973633.html",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -215,22 +222,26 @@
    {
     "id": "certification_status",
     "k": "Certification status",
-    "v": "Type certificate application filed with Brazil's ANAC in February 2022; EASA type certificate validation application submitted in July 2026; six conforming prototypes targeted for flight test in 2027. No UAE regulator is named in Eve's certification releases.",
+    "v": "Type certificate application filed with Brazil’s ANAC in February 2022; EASA type certificate validation application submitted in July 2026; full eVTOL transition to wing-borne flight completed 22 December 2026; Eve targets certification by the end of 2028. No UAE regulator is named in Eve’s certification releases.",
     "i18n": {
      "ar": {
-      "v": "تم تقديم طلب شهادة النوع إلى ANAC البرازيلية في فبراير 2022؛ تم تقديم طلب تصديق شهادة نوع EASA في يوليو 2026؛ ستة نماذج أولية مطابقة موجهة لاختبار الطيران في 2027. لا تذكر أي هيئة تنظيمية إماراتية في بيانات تصديق Eve."
+      "v": "طلب شهادة النوع مقدَّم إلى ANAC البرازيلية في فبراير 2022؛ طلب التحقق من EASA مقدَّم في يوليو 2026؛ اكتمال الانتقال الكامل لـ eVTOL إلى الطيران بالأجنحة في 22 ديسمبر 2026؛ تستهدف Eve الاعتماد بحلول نهاية 2028. لا يُذكر أي منظّم إماراتي في بيانات اعتماد Eve."
      },
      "fr": {
-      "v": "Demande de certificat de type déposée auprès de l'ANAC du Brésil en février 2022 ; demande de validation de certificat de type EASA soumise en juillet 2026 ; six prototypes conformes ciblés pour essai en vol en 2027. Aucun régulateur des Émirats arabes unis n'est nommé dans les communiqués de certification d'Eve."
+      "v": "Demande de certificat de type déposée auprès de l’ANAC (Brésil) en février 2022 ; demande de validation EASA soumise en juillet 2026 ; transition eVTOL complète vers le vol porté par l’aile achevée le 22 décembre 2026 ; Eve vise la certification pour fin 2028. Aucun régulateur émirien n’est nommé dans les communiqués de certification d’Eve."
      },
      "de": {
-      "v": "Antrag auf Musterzulassung im Februar 2022 bei der brasilianischen ANAC eingereicht; Antrag auf Validierung der Musterzulassung durch die EASA im Juli 2026 eingereicht; sechs konforme Prototypen sind für die Flugerprobung im Jahr 2027 vorgesehen. In Eves Mitteilungen zur Zulassung wird keine Aufsichtsbehörde der VAE genannt."
+      "v": "Antrag auf Musterzulassung bei Brasiliens ANAC im Februar 2022; Antrag auf EASA-Validierung im Juli 2026; vollständige eVTOL-Transition in den Flächenflug am 22. Dezember 2026 abgeschlossen; Eve strebt die Zertifizierung bis Ende 2028 an. In Eves Zertifizierungsmitteilungen wird keine VAE-Behörde genannt."
      },
      "zh": {
-      "v": "型号合格证申请于 2022 年 2 月向巴西 ANAC 提交；EASA 型号合格证验证申请于 2026 年 7 月提交；六个符合标准的原型机以 2027 年飞行测试为目标。Eve 的认证声明中未提及任何 UAE 监管机构。"
+      "v": "2022年2月向巴西 ANAC 提交型号合格证申请；2026年7月提交 EASA 型号合格证认可申请；2026年12月22日完成 eVTOL 向翼载飞行的完整转换；Eve 目标于 2028 年底取得认证。Eve 的认证新闻稿中未提及任何阿联酋监管机构。"
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "lift-cruise-8",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }
