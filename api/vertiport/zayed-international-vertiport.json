@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "under_construction",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-20",
   "name": "Zayed International (AUH) Vertiport",
   "meta_description": "AUH Vertiport at Zayed International Airport is under construction as the first node of Abu Dhabi's 10-vertiport advanced air mobility network. Partnership between Abu Dhabi Airports, Skyports Infrastructure, and ADIO.",
@@ -185,6 +185,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "vertiport",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

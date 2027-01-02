@@ -2,12 +2,12 @@
 
 > Independent primary-source reference for eVTOL infrastructure in the United Arab Emirates: operators, aircraft, vertiports, routes and regulators across Dubai and Abu Dhabi. Every claim traces to a named primary source. No aggregation, no invented launch dates.
 
-Generated: 2026-12-28T00:00:00.000Z from entities.json. Scope: 49 entities across Dubai and Abu Dhabi — 12 operators, 9 aircraft, 10 vertiports, 6 routes, 5 regulators, 7 explainers.
+Generated: 2027-01-02T00:00:00.000Z from entities.json. Scope: 49 entities across Dubai and Abu Dhabi — 12 operators, 9 aircraft, 10 vertiports, 6 routes, 5 regulators, 7 explainers.
 Each entity below lists type, status, location, last-verified date, fact atoms and every primary source. Index and machine-access surface: https://evtolemirates.com/llms.txt
 Methodology & verification standard: https://evtolemirates.com/data.html · Corrections: hello@evtolemirates.com
 
 ## Abu Dhabi Aviation
-Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
+Type: operator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.4332, 54.6511
 Summary: Abu Dhabi Aviation (ADA) is the named eVTOL operating partner under Archer Aviation's UAE Launch Edition definitive agreement. Group CEO Mahmood Al Hameli. First Launch Edition payments flowing Nov 2025.
 Facts: Type: Aviation operator (eVTOL + helicopter) · Role: eVTOL operating partner · Jurisdiction: UAE · Headquarters: Abu Dhabi, UAE · Status: Operational; Archer Launch Edition active
@@ -15,10 +15,12 @@ Primary sources:
 - Archer Aviation IR — UAE Launch Edition Flight Test Campaign (14 Nov 2025) (operator-ir), accessed 2026-05-20: https://investors.archer.com/news/news-details/2025/Archers-Midnight-Showcases-In-Country-eVTOL-Flight-Test-Campaign-in-UAE-as-Part-of-Its-Commercial-Launch-Edition-Program/default.aspx
 - Archer Aviation IR — Design Approval Abu Dhabi Hybrid Heliport (23 Apr 2025) (operator-ir), accessed 2026-05-20: https://investors.archer.com/news/news-details/2025/Archer-Secures-Design-Approval-For-UAEs-First-Hybrid-Heliport-Paving-The-Way-For-Commercial-Air-Taxi-Service-In-Abu-Dhabi/default.aspx
 - Abu Dhabi 10-Vertiport Network Announcement — ADIO / ITC / Abu Dhabi Airports / GCAA (10 Nov 2025) (government), accessed 2026-05-20: https://www.thenationalnews.com/business/aviation/2025/11/11/abu-dhabi-to-build-10-vertiports-for-air-taxis/
+- Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
 Page: https://evtolemirates.com/operators/abu-dhabi-aviation.html
 
 ## Archer Aviation — Abu Dhabi
-Type: operator | Status: announced | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-02
+Type: operator | Status: announced | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.4539, 54.3773
 Summary: Archer Aviation's Abu Dhabi launch programme: Midnight eVTOL, ADIO and Abu Dhabi Aviation partnership, vertiport network. GCAA moved Midnight into a Restricted Type Certificate programme on 7 May 2026.
 Facts: Type: Operator (eVTOL OEM + launch programme) · Operator: Archer Aviation Inc. · Launch Customer: Abu Dhabi Aviation (ADA) · Aircraft: Archer Midnight · Anchor Partner: Abu Dhabi Investment Office (ADIO) · Regulator: GCAA (UAE) · Status: Announced · in-country flight test 2025
@@ -33,6 +35,7 @@ Primary sources:
 - Archer Aviation IR — Midnight Showcases In-Country eVTOL Flight Test Campaign in UAE (Nov 2025) (operator-ir), accessed 2026-05-01: https://investors.archer.com/news/news-details/2025/Archers-Midnight-Showcases-In-Country-eVTOL-Flight-Test-Campaign-in-UAE-as-Part-of-Its-Commercial-Launch-Edition-Program/default.aspx
 - Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026) (operator-ir), accessed 2026-08-22: https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx
 - Khaleej Times — UAE flying taxis: Regulator visits Joby and Archer facilities before service launch (15 Oct 2026) (press), accessed 2026-10-19: https://www.khaleejtimes.com/business/uae-flying-taxis-regulator-visits-joby-and-archer-facilities-before-service-launch
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
 Page: https://evtolemirates.com/operators/archer-aviation-abu-dhabi.html
 
 ## BETA Technologies, Inc.
@@ -49,9 +52,9 @@ Primary sources:
 Page: https://evtolemirates.com/operators/beta-technologies.html
 
 ## Eve Air Mobility
-Type: operator | Status: announced | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: operator | Status: announced | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Summary: Eve Air Mobility's UAE record: a 2022 Falcon Aviation letter of intent for up to 35 eVTOLs and a 2023 Kookiejar Urban ATM deal. No UAE operations to date.
-Facts: Parent and listing: Eve Holding, Inc. (NYSE: EVEX), an Embraer company; Bahrain and other releases are carried on Embraer's official media centre. · Aircraft: The Eve 100, a lift-plus-cruise eVTOL with eight dedicated lift rotors and fixed wings for cruise. · Capacity and range: Four passengers plus a pilot at entry into service, with a stated range of 60 miles (100 km), per Eve's own aircraft page. · UAE commitment (2022): Letter of intent with Falcon Aviation Services for up to 35 eVTOL aircraft, announced 7 June 2022, aimed at tourist flights from Atlantis, The Palm. · UAE commitment (2023): Letter of intent with Kookiejar, announced 13 November 2023, for Eve's Vector Urban ATM software to support a proposed eight-pad vertiport hub with local partner Air Chateau at Al Maktoum Airport, Dubai South. · Order book: Approximately 2,700 aircraft under letters of intent and 100 aircraft under binding agreements with pre-delivery payments collected, as reported in FY2025 results on 16 March 2026. · Certification status: Type certificate application filed with Brazil's ANAC in February 2022; EASA type certificate validation application submitted in July 2026; six conforming prototypes targeted for flight test in 2027. No UAE regulator is named in Eve's certification releases.
+Facts: Parent and listing: Eve Holding, Inc. (NYSE: EVEX), an Embraer company; Bahrain and other releases are carried on Embraer's official media centre. · Aircraft: The Eve 100, a lift-plus-cruise eVTOL with eight dedicated lift rotors and fixed wings for cruise. · Capacity and range: Four passengers plus a pilot at entry into service, with a stated range of 60 miles (100 km), per Eve's own aircraft page. · UAE commitment (2022): Letter of intent with Falcon Aviation Services for up to 35 eVTOL aircraft, announced 7 June 2022, aimed at tourist flights from Atlantis, The Palm. · UAE commitment (2023): Letter of intent with Kookiejar, announced 13 November 2023, for Eve's Vector Urban ATM software to support a proposed eight-pad vertiport hub with local partner Air Chateau at Al Maktoum Airport, Dubai South. · Order book: Approximately 2,700 aircraft under letters of intent and 100 aircraft under binding agreements with pre-delivery payments collected, as reported in FY2025 results on 16 March 2026. · Certification status: Type certificate application filed with Brazil’s ANAC in February 2022; EASA type certificate validation application submitted in July 2026; full eVTOL transition to wing-borne flight completed 22 December 2026; Eve targets certification by the end of 2028. No UAE regulator is named in Eve’s certification releases.
 Primary sources:
 - Eve Air Mobility — Eve and Falcon Aviation Services announce partnership to introduce eVTOL flights in Dubai (official-news), accessed 2026-07-28: https://www.eveairmobility.com/eve-and-falcon-aviation-services-announce-partnership-to-introduce-evtol-flights-in-dubai/
 - Falcon Aviation Services — Eve and Falcon Aviation Services announce partnership to introduce eVTOL flights in Dubai (official-news), accessed 2026-07-28: https://www.falconaviation.ae/2022/06/07/eve-and-falcon-aviation-services-announce-partnership-to-introduce-evtol-flights-in-dubai
@@ -60,6 +63,7 @@ Primary sources:
 - Eve Holding, Inc. — Eve Holding, Inc. Reports Fourth Quarter and FY2025 Results (operator-ir), accessed 2026-07-28: https://ir.eveairmobility.com/news-events/press-releases/detail/106/eve-holding-inc-reports-fourth-quarter-and-fy2025-results
 - Eve Holding, Inc. — Eve Advances Global Certification Path for Eve 100 (operator-ir), accessed 2026-07-28: https://ir.eveairmobility.com/news-events/press-releases/detail/115/eve-advances-global-certification-path-for-eve-100
 - Eve Air Mobility — eVTOL (aircraft specifications) (official-news), accessed 2026-07-28: https://www.eveairmobility.com/evtol/
+- Eve Air Mobility (via PR Newswire) — Eve Air Mobility Completes Full eVTOL Transition to Wing-Borne Flight (22 Dec 2026) (operator-ir), accessed 2026-12-31: https://www.prnewswire.com/news-releases/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight-302973633.html
 Page: https://evtolemirates.com/operators/eve-air-mobility.html
 
 ## LODD Autonomous
@@ -91,10 +95,10 @@ Primary sources:
 Page: https://evtolemirates.com/operators/lodd-autonomous.html
 
 ## REGENT Craft, Inc.
-Type: operator | Status: planned | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-10
+Type: operator | Status: planned | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.4539, 54.3773
 Summary: REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.
-Facts: Headquarters: North Kingstown, Rhode Island, United States · Craft: Viceroy seaglider — 12 passengers or roughly 1,600 kg of cargo, all-electric · Company-stated performance: Up to 180 mph (about 290 km/h) on routes up to 180 miles (about 290 km) per charge · Regulatory class: Maritime vessel — Type A wing-in-ground-effect craft, not an aircraft; US Coast Guard and Lloyd's Register, not the FAA or GCAA · UAE anchor partner: Strategic Development Fund, an EDGE Group company; investor since 2023, initial joint-venture agreement 26 February 2025 · UAE government engagement: Memoranda with the Abu Dhabi Investment Office and the Department of Municipalities and Transport, April 2024 · UAE service target: 2027 entry into service stated by the company and by SDF; no UAE sea trial has taken place
+Facts: Headquarters: North Kingstown, Rhode Island, United States · Craft: Viceroy seaglider — 12 passengers or roughly 1,600 kg of cargo, all-electric · Company-stated performance: Up to 180 mph (about 290 km/h) on routes up to 180 miles (about 290 km) per charge · Regulatory class: Maritime vessel — Type A wing-in-ground-effect craft, not an aircraft; US Coast Guard and Lloyd's Register, not the FAA or GCAA · UAE anchor partner: Strategic Development Fund, an EDGE Group company; investor since 2023, initial joint-venture agreement 26 February 2025 · UAE government engagement: Memoranda with the Abu Dhabi Investment Office and the Department of Municipalities and Transport, April 2024; MoU with the Integrated Transport Centre, Ras Al Khaimah Transport Authority, Abu Dhabi Maritime and Versa AMS on an Abu Dhabi–Ras Al Khaimah service study, 19 November 2026 · UAE service target: 2027 entry into service stated by the company and by SDF; Versa Maritime named UAE launch partner (21 Dec 2026); no UAE sea trial has taken place
 Primary sources:
 - REGENT — REGENT Signs Initial Agreement with Strategic Development Fund to Set Up a Joint Venture for Seaglider Manufacturing and Services in the UAE (operator-ir), accessed 2026-07-28: https://www.regentcraft.com/news/regent-signs-initial-agreement-with-strategic-development-fund-to-set-up-a-joint-venture-for-seaglider-manufacturing-and-services-in-the-uae
 - Strategic Development Fund — Strategic Development Fund Signs Initial Agreement with REGENT to Set Up a Joint Venture for Seaglider Manufacturing and Services in the UAE (government), accessed 2026-07-28: https://sdf.ae/news/strategic-development-fund-signs-initial-agreement-with-regent-to-set-up-a-joint-venture-for-seaglider-manufacturing-and-services-in-the-uae/
@@ -108,10 +112,12 @@ Primary sources:
 - Abu Dhabi Government Media Office — DCT Abu Dhabi signs agreement with VERSA Advanced Maritime Services to introduce Seaglider operations across emirate by 2028 (government), accessed 2026-07-28: https://www.mediaoffice.abudhabi/en/transport/department-of-culture-and-tourism-abu-dhabi-signs-agreement-with-versa-advanced-maritime-services-to-introduce-seaglider-operations-across-emirate-by-2028/
 - REGENT — ADNOC L&S Selects REGENT Seagliders for Offshore Energy Logistics in the UAE (operator-ir), accessed 2026-07-28: https://www.globenewswire.com/news-release/2025/01/28/3016721/0/en/ADNOC-L-S-Selects-REGENT-Seagliders-for-Offshore-Energy-Logistics-in-the-UAE.html
 - Abu Dhabi Media Office — Abu Dhabi strengthens next-generation mobility infrastructure with technology-driven partnerships for sustainable maritime transport (7 Dec 2026) (government), accessed 2026-12-10: https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/
+- REGENT Craft — Integrated Transport Centre, Ras Al Khaimah Transport Authority, Abu Dhabi Maritime, Versa AMS and REGENT sign MoU on an Abu Dhabi–Ras Al Khaimah seaglider service (19 Nov 2026) (operator-ir), accessed 2026-12-31: https://www.regentcraft.com/news/integrated-transport-centre-ras-al-khaimah-transport-authority-abu-dhabi-maritime-versa-ams-regent-mou
+- REGENT Craft — 2026 major milestones as seaglider programs advance toward delivery (21 Dec 2026) (operator-ir), accessed 2026-12-31: https://www.regentcraft.com/news/regent-2026-major-milestones-as-seaglider-programs-advance-toward-delivery
 Page: https://evtolemirates.com/operators/regent-seaglider.html
 
 ## Roads and Transport Authority — Dubai
-Type: operator | Status: operational | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: operator | Status: operational | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2532, 55.3657
 Summary: RTA Dubai oversees the Emirate's eVTOL air-taxi network. Holds 6-year exclusive agreement with Joby (Feb 2024) and Skyports vertiport contract.
 Facts: Type: Government transport authority · Established: Emiri Decree No. 17 of 2005 · Director General: H.E. Mattar Mohammed Al Tayer · Evtol Operator Partner: Joby Aviation (6-year exclusive) · Evtol Vertiport Partner: Skyports Infrastructure (exclusive) · Status: Operational
@@ -127,13 +133,15 @@ Primary sources:
 - Skyports Infrastructure — VDX reaches technical completion (16 Apr 2026) (operator-ir), accessed 2026-05-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Volocopter — Volocopter as an Autonomous Air Taxi in Dubai (RTA agreement, 19 Jun 2017) (operator-ir), accessed 2026-05-01: https://www.volocopter.com/en/newsroom/volocopter-as-an-autonomous-air-taxi-in-dubai
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
 Page: https://evtolemirates.com/operators/rta-dubai.html
 
 ## Skyports Infrastructure
-Type: operator | Status: operational | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: operator | Status: operational | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2532, 55.3657
 Summary: Skyports Infrastructure: London-based vertiport developer, exclusive builder of Dubai's Joby/RTA vertiport network. VDX GCAA-certified 7 July 2026. Signed a binding Ras Al Khaimah four-vertiport agreement on 28 Sep 2026 (launch target Q3 2027).
-Facts: Type: Vertiport developer & operator · Hq: London, United Kingdom · Ceo: Duncan Walker · Lead Investor: ACS Group (via Iridium) — Series C April 2024 · Dubai Role: Exclusive vertiport builder & operator · First Vertiport: VDX (Dubai International Airport) · Status: Operational; VDX GCAA-certified 7 July 2026
+Facts: Type: Vertiport developer & operator · Hq: London, United Kingdom · Ceo: Duncan Walker · Lead Investor: ACS Group (via Iridium) — Series C April 2024 · Dubai Role: Exclusive vertiport builder & operator · First Vertiport: VDX (Dubai International Airport) · Status: Operational; VDX GCAA-certified 7 July 2026, VMR 18 Nov 2026
 Primary sources:
 - Skyports Infrastructure — Design for vertiports approved in Dubai (Feb 2023) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-infrastructures-design-for-vertiports-approved-in-dubai
 - Skyports Infrastructure — Skyports, RTA and Joby to launch air taxi service in Dubai (Feb 2024) (operator-ir), accessed 2026-05-01: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
@@ -144,6 +152,9 @@ Primary sources:
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Skyports Infrastructure — UAE makes global aviation history with certification of world's first purpose-built commercial vertiport (7 Jul 2026) (primary), accessed 2026-08-22: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - Skyports Infrastructure — RAKTA and Skyports sign binding Definitive Agreement for a four-vertiport Ras Al Khaimah network (28 Sep 2026) (primary), accessed 2026-10-01: https://skyports.net/post/ras-al-khaimah-begins-aam-network-landmark-agreement-skyports
+- Skyports Infrastructure — Dubai Marina Vertiport (VMR) flight-ready: world's first permanent vertiport-to-vertiport electric air taxi route (18 Nov 2026) (primary), accessed 2026-12-31: https://www.skyports.net/post/dubai-marina-vertiport-vmr-flight-ready-worlds-first-permanent-vertiport-to-vertiport-electric-air-taxi-route
+- Skyports Infrastructure — Joby air taxi network comes to life with first flights between VDX and VMR (14 Dec 2026) (primary), accessed 2026-12-31: https://skyports.net/post/joby-air-taxi-network-first-flights-vdx-vmr
+- Skyports Infrastructure — Dubai network page: Dubai Mall node, "Construction of the vertiport commenced summer 2026" (undated page, read 31 Dec 2026) (primary), accessed 2026-12-31: https://skyports.net/skyports/uea/dubai
 Page: https://evtolemirates.com/operators/skyports-infrastructure.html
 
 ## TCab Tech (Shanghai Time Technology Co.)
@@ -202,7 +213,7 @@ Primary sources:
 Page: https://evtolemirates.com/operators/vports.html
 
 ## Archer Midnight (Abu Dhabi)
-Type: aircraft | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
+Type: aircraft | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Summary: Archer Aviation Midnight in Abu Dhabi: first UAE flight 2 July 2025 at Al Bateen, full eVTOL envelope completed November 2025 with Abu Dhabi Aviation.
 Facts: Type: All-electric eVTOL air taxi (12-tilt-6 configuration) · Manufacturer: Archer Aviation · Configuration: Pilot + 4 passengers · 12 propellers · Cruise Speed: Up to 150 mph (≈241 km/h) · Range: Up to 100 miles (≈161 km), optimised for back-to-back 20-mile trips · Uae Operator: Abu Dhabi Aviation (Launch Edition customer) · Uae Status: Trial / pre-commercial — Launch Edition programme
 Primary sources:
@@ -210,16 +221,20 @@ Primary sources:
 - Archer Aviation IR — 'Archer Unveils Midnight Launch Edition Commercialization Program with Abu Dhabi Aviation (ADA) As First Customer' (operator-ir), accessed 2026-05-01: https://www.investors.archer.com/news/news-details/2025/Archer-Unveils-Midnight-Launch-Edition-Commercialization-Program-with-Abu-Dhabi-Aviation-ADA-As-First-Customer-Planning-to-Deploy-Midnight-This-Year/default.aspx
 - Archer Aviation IR — 'Archer Begins Test Flights in Abu Dhabi' (2 Jul 2025) (operator-ir), accessed 2026-05-01: https://investors.archer.com/news/news-details/2025/Archer-Begins-Test-Flights-in-Abu-Dhabi/default.aspx
 - Archer Aviation IR — 'Archer's Midnight Showcases In-Country eVTOL Flight Test Campaign in UAE as Part of Its Commercial Launch Edition Program' (13 Nov 2025) (operator-ir), accessed 2026-05-01: https://investors.archer.com/news/news-details/2025/Archers-Midnight-Showcases-In-Country-eVTOL-Flight-Test-Campaign-in-UAE-as-Part-of-Its-Commercial-Launch-Edition-Program/default.aspx
+- Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
 Page: https://evtolemirates.com/aircraft/archer-midnight-abu-dhabi.html
 
 ## Archer Midnight — UAE Launch Edition Flight Test Campaign
-Type: aircraft | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
+Type: aircraft | Status: trial_only | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.4283, 54.4581
 Summary: Archer Aviation's Midnight eVTOL completed in-country UAE flight test campaign culminating 14 November 2025. Full-envelope desert testing as part of the Launch Edition program with Abu Dhabi Aviation.
 Facts: Type: Aircraft (eVTOL, fixed-wing tilt-rotor) · Manufacturer: Archer Aviation (NYSE:ACHR) · Operator: Abu Dhabi Aviation (ADA) · Regulator: GCAA UAE · First flight: 2 July 2025 (Al Bateen, Abu Dhabi) · Passengers: 1 pilot + 4 passengers · Status: Full-envelope flight test complete; commercial operations gated on GCAA certification
 Primary sources:
 - Archer Aviation IR — Midnight Showcases In-Country eVTOL Flight Test Campaign in UAE (14 Nov 2025) (operator-ir), accessed 2026-05-20: https://investors.archer.com/news/news-details/2025/Archers-Midnight-Showcases-In-Country-eVTOL-Flight-Test-Campaign-in-UAE-as-Part-of-Its-Commercial-Launch-Edition-Program/default.aspx
 - Archer Flies Midnight eVTOL Aircraft Prototype in Abu Dhabi (AIN, 2 Jul 2025) (primary), accessed 2026-05-20: https://www.ainonline.com/aviation-news/futureflight/2025-07-02/archer-flies-midnight-evtol-prototype-abu-dhabi
+- Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
 Page: https://evtolemirates.com/aircraft/archer-midnight-uae-launch-edition.html
 
 ## EHang EH216-S (UAE)
@@ -243,9 +258,9 @@ Primary sources:
 Page: https://evtolemirates.com/aircraft/ehang-eh216-s-mecca.html
 
 ## Joby S4 (UAE Operations)
-Type: aircraft | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: aircraft | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Summary: Joby S4 in UAE service: all-electric eVTOL flown in Dubai since June 2025, first UAE point-to-point flight on 9 November 2025. Specs, milestones, sources.
-Facts: Type: All-electric tilt-propeller eVTOL air taxi · Manufacturer: Joby Aviation · Configuration: Pilot + 4 passengers · 6 tilting propellers · Cruise Speed: Up to 200 mph (≈320 km/h) · Range: 150 miles (≈241 km) · Uae Operator: Joby Aviation (under RTA agreement) · Uae Status: Trial / pre-commercial · 2026 target
+Facts: Type: All-electric tilt-propeller eVTOL air taxi · Manufacturer: Joby Aviation · Configuration: Pilot + 4 passengers · 6 tilting propellers · Cruise Speed: Up to 200 mph (≈320 km/h) · Range: 150 miles (≈241 km) · Uae Operator: Joby Aviation (under RTA agreement) · Uae Status: Trial / pre-commercial · vertiport-to-vertiport test flights since 14 Dec 2026 · RTA target: later in 2027
 Primary sources:
 - Joby Aviation IR — 'Joby to Launch Air Taxi Service in UAE' (11 Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Joby Aviation IR — 'Joby Applies to Become First Certified Electric Air Taxi Operator in UAE' (9 Sep 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/106/joby-applies-to-become-first-certified-electric-air-taxi
@@ -258,6 +273,8 @@ Primary sources:
 - Government of Dubai Media Office / RTA — 'RTA and Joby Complete First Crewed eVTOL Aerial Taxi Flight Between Margham and Al Maktoum International Airport' (16 Nov 2025) (official-news), accessed 2026-05-01: https://mediaoffice.ae/en/news/2025/november/16-11/rta-and-joby-complete-first-crewed-evtol-taxi-flight
 - Khaleej Times — UAE flying taxis: Regulator visits Joby and Archer facilities before service launch (15 Oct 2026) (press), accessed 2026-10-19: https://www.khaleejtimes.com/business/uae-flying-taxis-regulator-visits-joby-and-archer-facilities-before-service-launch
 - Joby Aviation — Q3 2026 Letter to Shareholders (4 Nov 2026) (operator-ir), accessed 2026-11-06: https://d1io3yog0oux5.cloudfront.net/_980d8bfcc1656117460efb6ab040a346/jobyaviation/db/1110/9894/shareholder_letter/Joby_Aviation_2026-Q3-Ltr_to_Shareholders_FINAL110426.pdf
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/aircraft/joby-s4-uae.html
 
 ## Joby S4 Hybrid-Electric Demonstrator
@@ -354,22 +371,27 @@ Primary sources:
 Page: https://evtolemirates.com/vertiports/atlantis-the-royal-vertiport.html
 
 ## Dubai Mall Vertiport
-Type: vertiport | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: vertiport | Status: under_construction | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.1972, 55.2796
-Summary: Dubai Mall Vertiport, announced 17 November 2025 by Joby and the RTA, with Emaar Properties as the property partner. Construction set to begin in 2026.
-Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Emaar Properties · Aircraft: Joby S4 · Status: Planned · construction to begin in 2026 · Exclusivity: Joby — 6 years from commercial launch
+Summary: Dubai Mall Vertiport (Downtown Dubai), announced 17 November 2025 by Joby and the RTA with Emaar Properties as property partner. Skyports: construction commenced summer 2026; RTA calls it “under development” (18 Nov 2026). No opening date.
+Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Emaar Properties · Aircraft: Joby S4 · Status: Under construction · Skyports: construction commenced summer 2026; RTA (18 Nov 2026): “under development” · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Skyports Infrastructure — World's first commercial vertiport VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
 - Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-01: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- Skyports Infrastructure — Dubai network page: Dubai Mall node, "Construction of the vertiport commenced summer 2026" (undated page, read 31 Dec 2026) (primary), accessed 2026-12-31: https://skyports.net/skyports/uea/dubai
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-12-31: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/vertiports/dubai-mall-vertiport.html
 
 ## Dubai Marina Vertiport
-Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.0985, 55.1625
-Summary: Dubai Marina Vertiport (VMR) was certified by the UAE GCAA for commercial eVTOL operations, announced 18 November 2026 — Dubai's second certified vertiport. VMR–VDX in under 10 minutes; no launch date yet.
+Summary: Dubai Marina Vertiport (VMR): GCAA-certified, announced 18 November 2026; first piloted test flights to VDX on 14 December 2026 (about 10 minutes). RTA targets commercial passenger operations later in 2027.
 Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Wasl Asset Management Group · Aircraft: Joby S4 · Status: GCAA-certified (announced 18 Nov 2026); commercial service subject to operational approvals · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
@@ -382,13 +404,16 @@ Primary sources:
 - Skyports Infrastructure — VDX reaches topping-out milestone (19 Nov 2025) (primary), accessed 2026-05-01: https://skyports.net/post/worlds-first-commercial-vertiport-dxv-reaches-topping-out-construction-milestone
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (regulatory), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-02: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
+- Skyports Infrastructure — Joby air taxi network comes to life with first flights between VDX and VMR (14 Dec 2026) (primary), accessed 2026-12-31: https://skyports.net/post/joby-air-taxi-network-first-flights-vdx-vmr
 Page: https://evtolemirates.com/vertiports/dubai-marina-vertiport.html
 
 ## DXB Vertiport
-Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: vertiport | Status: certified | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2532, 55.3657
 Summary: DXB Vertiport (registered VDX) received UAE GCAA certification on 7 July 2026 — the world's first purpose-built commercial vertiport, developed by Skyports Infrastructure at Dubai International Airport. Certified for eVTOL operations; Joby Aviation passenger service pending launch.
-Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Aircraft: Joby S4 · Status: GCAA-certified 7 July 2026; commercial operations targeted 2026 · Exclusivity: Joby — 6 years from commercial launch
+Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Aircraft: Joby S4 · Status: GCAA-certified 7 July 2026; test flights to VMR since 14 Dec 2026; commercial operations targeted later in 2027 (RTA) · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-07-28: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
@@ -398,30 +423,39 @@ Primary sources:
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (16 Nov 2025) (regulatory), accessed 2026-05-20: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - GCAA UAE — Air-taxi certification target Q3 2026 (Saif Mohammed Al Suwaidi, 3 Nov 2025) (regulatory), accessed 2026-05-20: https://www.thenationalnews.com/business/aviation/2025/11/03/uae-air-taxi-certification-to-be-completed-by-third-quarter-of-next-year-regulator-says/
 - Bayanat Engineering — first strategic entry into Advanced Air Mobility through Skyports Infrastructure: meteorological sensing at Dubai's first vertiport (13 May 2026) (primary), accessed 2026-10-19: https://www.bayanatengineering.com/_files/ugd/6405e4_7031b32258fc4a93bb9c80c9cc858f4c.pdf
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
 Page: https://evtolemirates.com/vertiports/dxb-vertiport.html
 
 ## Margham Flight Test Facility
-Type: vertiport | Status: operational | City: Dubai | Country: UAE | Last verified: 2026-12-28
+Type: vertiport | Status: operational | City: Dubai | Country: UAE | Last verified: 2027-01-02
 Summary: Joby Aviation's UAE eVTOL flight test site at Margham, Dubai. Site of the first piloted point-to-point eVTOL flight in the UAE on 9 November 2025.
-Facts: Type: Flight test facility (helipad) · Operator: Joby Aviation · Host Authorities: GCAA · DCAA · DANS · RTA Dubai · Aircraft: Joby S4 (development articles) · Status: Operational — test only · Commercial Role: Not part of announced commercial vertiport network
+Facts: Type: Flight test facility (helipad) · Operator: Joby Aviation · Host Authorities: GCAA · DCAA · DANS · RTA Dubai · Aircraft: Joby S4 (development articles) · Status: Operational — test only · no primary source has named the site since 15 Dec 2025 · Commercial Role: Not part of announced commercial vertiport network
 Primary sources:
 - Joby Aviation IR — 'Joby Cements Global Lead in Air Taxi Industry with Dubai Flights and Beginning of Commercial Market Readiness Work' (30 Jun 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/132/joby-cements-global-lead-in-air-taxi-industry-with-dubai
 - Joby Aviation IR — 'Dubai Air Taxi Network Takes Flight: Joby Completes Landmark Flight and Announces Next Vertiport Locations' (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation IR — 'Joby Caps Year of Flight, Demonstrating Global Commercial Readiness and Operational Momentum Towards FAA Certification' (15 Dec 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/164/joby-caps-year-of-flight-demonstrating-global-commercial
 - Government of Dubai Media Office / RTA — 'RTA and Joby Complete First Crewed eVTOL Aerial Taxi Flight Between Margham and Al Maktoum International Airport' (16 Nov 2025) (official-news), accessed 2026-05-01: https://mediaoffice.ae/en/news/2025/november/16-11/rta-and-joby-complete-first-crewed-evtol-taxi-flight
 - IEEE Spectrum — Elan Head, 'First Air Taxi Service to Launch in Dubai in 2026' (28 Dec 2025) (primary), accessed 2026-05-01: https://spectrum.ieee.org/joby-air-taxi
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/vertiports/margham-flight-test-facility.html
 
 ## Palm Jumeirah Vertiport at Atlantis the Royal
-Type: vertiport | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: vertiport | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.1304, 55.1166
-Summary: Palm Jumeirah Vertiport at Atlantis the Royal, named by Joby and the RTA on 17 November 2025. Construction set to begin in months following Skyports' 16 April 2026 update.
-Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Atlantis the Royal · Aircraft: Joby S4 · Status: Contracted · construction to begin shortly after April 2026 · Exclusivity: Joby — 6 years from commercial launch
+Summary: Palm Jumeirah Vertiport at Atlantis the Royal, named by Joby and the RTA on 17 November 2025. RTA: “currently under development” (18 Nov 2026); no construction start or opening date published as of December 2026.
+Facts: Type: Vertiport · Operator: Joby Aviation (under RTA agreement) · Builder: Skyports Infrastructure · Property partner: Atlantis the Royal · Aircraft: Joby S4 · Status: Contracted · RTA: “currently under development” (18 Nov 2026); no construction start published · Exclusivity: Joby — 6 years from commercial launch
 Primary sources:
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-05-20: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - Skyports Infrastructure — Air taxi ready: world's first commercial vertiport reaches technical completion (16 Apr 2026) (primary), accessed 2026-05-20: https://skyports.net/post/air-taxi-ready-worlds-first-commercial-vertiport-by-dubai-international-airport-reaches-technical-completion
 - Skyports, RTA and Joby to launch air taxi service in Dubai (12 Feb 2024) (primary), accessed 2026-05-20: https://skyports.net/post/skyports-rta-and-joby-to-launch-air-taxi-service-in-dubai
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/vertiports/palm-jumeirah-vertiport.html
 
 ## Zayed International (AUH) Vertiport
@@ -459,26 +493,32 @@ Primary sources:
 Page: https://evtolemirates.com/routes/abu-dhabi-network-route-2.html
 
 ## DXB ↔ Atlantis The Royal
-Type: route | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: route | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2076, 55.3055
-Summary: Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement.
-Facts: Type: Planned commercial route · Operator: Joby Aviation (under RTA exclusive agreement) · Aircraft: Joby S4 · Expected Duration: ~10 minutes (RTA) · Endpoints: DXB Vertiport ↔ Atlantis the Royal Vertiport (Palm Jumeirah) · Status: Planned · launch targeted 2026
+Summary: Joby Aviation route between DXB and the Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight under the RTA exclusive agreement. Not yet flown; RTA targets network commercial operations later in 2027.
+Facts: Type: Planned commercial route · Operator: Joby Aviation (under RTA exclusive agreement) · Aircraft: Joby S4 · Expected Duration: ~10 minutes (RTA) · Endpoints: DXB Vertiport ↔ Atlantis the Royal Vertiport (Palm Jumeirah) · Status: Planned · no launch date; RTA targets network commercial operations later in 2027
 Primary sources:
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-08-22: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - RTA Dubai — Statement by H.E. Mattar Al Tayer, Director General, on 10-minute DXB–Palm Jumeirah expected flight time and 60% DXB vertiport completion (carried via Joby IR and ERTICO, 17 Nov / Dec 2025) (primary), accessed 2026-05-01: https://ertico.com/rta-and-joby-aviation-complete-first-crewed-electric-aerial-taxi-flight
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/routes/dxb-to-atlantis-the-royal.html
 
 ## DXB ↔ Dubai Mall
-Type: route | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-10-01
+Type: route | Status: planned | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2336, 55.2926
-Summary: Joby Aviation route between DXB and Dubai Mall vertiports, planned for 2026 commercial launch under exclusive RTA agreement. Primary sources verified.
-Facts: Type: Planned commercial route · Operator: Joby Aviation (under RTA exclusive agreement) · Aircraft: Joby S4 · Endpoints: DXB Vertiport ↔ Dubai Mall Vertiport (Zabeel parking area) · Status: Planned · launch targeted 2026 · Flight Time: Not published
+Summary: Joby Aviation route between DXB and the Dubai Mall (Downtown Dubai) vertiport under the exclusive RTA agreement. Not yet flown; the RTA targets network commercial operations later in 2027. Primary sources verified.
+Facts: Type: Planned commercial route · Operator: Joby Aviation (under RTA exclusive agreement) · Aircraft: Joby S4 · Endpoints: DXB Vertiport ↔ Dubai Mall Vertiport (Zabeel parking area) · Status: Planned · no launch date; RTA targets network commercial operations later in 2027 · Flight Time: Not published
 Primary sources:
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-05-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
 - Joby Aviation — Joby Cements Global Lead in Air Taxi Industry with Dubai Flights (30 Jun 2025) (operator-ir), accessed 2026-05-01: https://www.jobyaviation.com/news/joby-cements-global-lead-in-air-taxi-industry-with-dubai-flights-and-beginning-of-commercial-market-readiness-work
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-08-22: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (Nov 2025); Dubai Mall vertiport at Zabeel parking area, Emaar Properties partnership (primary), accessed 2026-05-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/routes/dxb-to-dubai-mall.html
 
 ## Margham → Al Maktoum International (DWC)
@@ -555,7 +595,7 @@ Primary sources:
 Page: https://evtolemirates.com/regulators/gaca-saudi-arabia.html
 
 ## General Civil Aviation Authority — UAE
-Type: regulator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-10-01
+Type: regulator | Status: operational | City: Abu Dhabi | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.4539, 54.3773
 Summary: GCAA UAE is the federal civil aviation regulator overseeing eVTOL type certification, vertiport regulations and Air Operator Certificates in the UAE.
 Facts: Type: Federal civil aviation regulator · Hq: Abu Dhabi, UAE · Director General: H.E. Saif Mohammed Al Suwaidi · Evtol Programmes: Joby S4, Archer Midnight, EHang EH216-S · First World Vertiport Regulation: 2023 · Hybrid Heliport Framework: July 2025 · Status: Operational
@@ -568,6 +608,9 @@ Primary sources:
 - General Civil Aviation Authority — official website (regulatory), accessed 2026-05-01: https://www.gcaa.gov.ae
 - Khaleej Times — UAE flying taxis: Regulator visits Joby and Archer facilities before service launch (15 Oct 2026) (press), accessed 2026-10-19: https://www.khaleejtimes.com/business/uae-flying-taxis-regulator-visits-joby-and-archer-facilities-before-service-launch
 - LODD Autonomous — LODD launches certification program for Hili hybrid cargo aircraft with GCAA (1 Jul 2026; release distributed by LODD, hosted by Vertical Mag) (operator-ir), accessed 2026-10-19: https://verticalmag.com/press-releases/lodd-launches-certification-program-for-hili-hybrid-cargo-aircraft-with-gcaa/
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
 Page: https://evtolemirates.com/regulators/gcaa-uae.html
 
 ## Did Not Make The Cut: 13 Entities We Cut
@@ -620,10 +663,10 @@ Primary sources:
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-price.html
 
 ## Dubai air taxi routes & flight times
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2532, 55.3657
-Summary: Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026, world's first), Dubai Marina (GCAA-certified, announced 18 Nov 2026), Dubai Mall and Palm Jumeirah. First point-to-point flight took 17 minutes (Margham to DWC, 9 Nov 2025).
-Facts: Launch vertiports: VDX (DXB) · Dubai Marina · Dubai Mall · Palm Jumeirah · VDX status: GCAA-certified 7 Jul 2026 — world’s first · VDX capacity: Up to 170,000 passengers/year · Dubai Marina site: AUD parking area (Wasl) — GCAA-certified (announced 18 Nov 2026) · Measured flight time: Margham → DWC: 17 minutes (9 Nov 2025) · Aircraft speed: Joby S4 — up to 200 mph, 100 miles range · Commercial routes flying: None yet (as of 1 Oct 2026)
+Summary: Four launch vertiports: VDX at DXB (GCAA-certified 7 Jul 2026) and VMR at Dubai Marina (certified Nov 2026), linked by ~10-minute piloted test flights since 14 Dec 2026; Dubai Mall under construction, Palm Jumeirah under development. Measured times, not promises.
+Facts: Launch vertiports: VDX (DXB) · Dubai Marina · Dubai Mall · Palm Jumeirah · VDX status: GCAA-certified 7 Jul 2026 — world’s first · VDX capacity: Up to 170,000 passengers/year · Dubai Marina site: AUD parking area (Wasl) — GCAA-certified (announced 18 Nov 2026) · Measured flight time: Margham → DWC: 17 min (9 Nov 2025) · VDX → VMR: ~10 min (test flights from 14 Dec 2026) · Aircraft speed: Joby S4 — up to 200 mph, 100 miles range · Commercial routes flying: None yet (as of 31 Dec 2026) · RTA target: later in 2027
 Primary sources:
 - RTA Dubai — Successful First Crewed Electric Aerial Taxi Flight (Nov 2025) (regulatory), accessed 2026-10-01: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight
 - Joby Aviation IR — Dubai Air Taxi Network Takes Flight (17 Nov 2025) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/162/dubai-air-taxi-network-takes-flight-joby-completes
@@ -632,13 +675,17 @@ Primary sources:
 - The National — Dubai's air taxis primed for lift-off after approval for first vertiport (7 Jul 2026) (press), accessed 2026-10-01: https://www.thenationalnews.com/news/uae/2026/07/07/dubais-air-taxis-primed-for-lift-off-after-approval-for-first-vertiport/
 - Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-10-01: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
+- Skyports Infrastructure — Dubai network page: Dubai Mall node, "Construction of the vertiport commenced summer 2026" (undated page, read 31 Dec 2026) (primary), accessed 2026-12-31: https://skyports.net/skyports/uea/dubai
 Page: https://evtolemirates.com/explainers/dubai-air-taxi-routes-and-times.html
 
 ## Gulf eVTOL — UAE vs Qatar compared
-Type: answer | Status: trial_only | City: — | Country: — | Last verified: 2026-10-01
+Type: answer | Status: trial_only | City: — | Country: — | Last verified: 2026-12-31
 Coordinates: 25.0746, 53.4108
-Summary: Compares the UAE eVTOL programme (Joby S4 piloted, Dubai 2026 launch) and the Qatar eVTOL programme (EHang EH216-S pilotless, Doha trial Nov 2025).
-Facts: Type: Answer page (cross-country comparison) · Uae Lead Operator: Joby Aviation (Dubai exclusive 6 yrs from launch) · Uae Secondary Operator: Archer Aviation (Abu Dhabi) · Uae Aircraft: Joby S4 (piloted, 1+4) · Archer Midnight (piloted, 1+4) · Uae First Pp Flight: Joby S4 — Margham → DWC, 9 Nov 2025, 17 minutes · Uae Commercial Target: 2026 (Dubai) · Qatar Lead Operator: EHang (with MoT and QCAA) · Qatar Aircraft: EHang EH216-S (pilotless, 2 seats) · Qatar First Pp Flight: EH216-S — Old Doha Port ↔ Katara, 15 Nov 2025, 8 minutes · Qatar Commercial Target: Not published
+Summary: Compares the UAE eVTOL programme (Joby S4 piloted; Dubai test flights between two certified vertiports since Dec 2026, RTA launch target later in 2027) and Qatar’s (EHang EH216-S pilotless, Doha trial Nov 2025).
+Facts: Type: Answer page (cross-country comparison) · Uae Lead Operator: Joby Aviation (Dubai exclusive 6 yrs from launch) · Uae Secondary Operator: Archer Aviation (Abu Dhabi) · Uae Aircraft: Joby S4 (piloted, 1+4) · Archer Midnight (piloted, 1+4) · Uae First Pp Flight: Joby S4 — Margham → DWC, 9 Nov 2025, 17 minutes · Uae Commercial Target: Later in 2027 (RTA, 14 Dec 2026); the 2026 target was not met · Qatar Lead Operator: EHang (with MoT and QCAA) · Qatar Aircraft: EHang EH216-S (pilotless, 2 seats) · Qatar First Pp Flight: EH216-S — Old Doha Port ↔ Katara, 15 Nov 2025, 8 minutes · Qatar Commercial Target: Not published
 Primary sources:
 - Flying Magazine — Joby Aviation Signs Exclusive 6-Year Deal for Electric Air Taxi Service in Dubai (official-news), accessed 2026-05-01: https://www.flyingmag.com/joby-aviation-signs-exclusive-6-year-deal-for-electric-air-taxi-service-in-dubai/
 - Archer Aviation IR — Archer and Falcon Aviation to Jointly Develop Vertiport Network in Dubai and Abu Dhabi (11 Mar 2024) (operator-ir), accessed 2026-05-01: https://investors.archer.com/news/news-details/2024/Archer-and-Falcon-Aviation-to-Jointly-Develop-Vertiport-Network-in-Dubai-and-Abu-Dhabi-for-the-Launch-of-Flying-Car-Operations-in-UAE-as-Soon-as-2025/
@@ -649,13 +696,15 @@ Primary sources:
 - Flying Magazine — Air Taxi Manufacturers Archer, Joby Set Sights on Abu Dhabi (DriftX, April 2024) (official-news), accessed 2026-05-01: https://www.flyingmag.com/air-taxi-manufacturers-archer-joby-set-sights-on-abu-dhabi/
 - Qatar Ministry of Transport — Minister Witnesses Trial of First eVTOL Flight in Qatar (government), accessed 2026-11-12: https://www.mot.gov.qa/en/news/minister-witnesses-trial-first-flight-unmanned-evtol-qatar
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-10-01: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
 Page: https://evtolemirates.com/explainers/gulf-evtol-comparison-uae-vs-qatar.html
 
 ## How to book Dubai’s air taxi
-Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-02
+Type: answer | Status: trial_only | City: Dubai | Country: UAE | Last verified: 2026-12-31
 Coordinates: 25.2048, 55.2708
-Summary: Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026.
-Facts: Bookable today: No (as of 1 Oct 2026) · Booking channel: Uber app — ‘Uber Air powered by Joby’ trip option · How it works: One tap books every leg of the journey (Joby-Uber, 25 Feb 2026) · Official waitlist: None announced · Launch window: ‘First passengers later this year’ — Joby, Feb 2026 · Aircraft: Joby S4 — pilot + 4 passengers, up to 200 mph · First route base: VDX vertiport at DXB, GCAA-certified 7 Jul 2026
+Summary: Booking will run through the Uber app: ‘Uber Air powered by Joby’ appears as a trip option and one tap books every leg. Not bookable yet as of December 2026 — no official waitlist exists. RTA target: commercial operations later in 2027.
+Facts: Bookable today: No (as of 31 Dec 2026) · Booking channel: Uber app — ‘Uber Air powered by Joby’ trip option · How it works: One tap books every leg of the journey (Joby-Uber, 25 Feb 2026) · Official waitlist: None announced · Launch window: RTA: commercial passenger operations “targeted to begin later in 2027” (14 Dec 2026); Joby’s “first passengers later this year” (Feb 2026) was not met · Aircraft: Joby S4 — pilot + 4 passengers, up to 200 mph · First route base: VDX vertiport at DXB, GCAA-certified 7 Jul 2026
 Primary sources:
 - Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026) (operator-ir), accessed 2026-10-01: https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby
 - Joby Aviation IR — Joby to Launch Air Taxi Service in UAE (11 Feb 2024) (operator-ir), accessed 2026-10-01: https://ir.jobyaviation.com/news-events/press-releases/detail/87/joby-to-launch-air-taxi-service-in-uae
@@ -663,10 +712,12 @@ Primary sources:
 - Skyports Infrastructure — UAE Makes Global Aviation History with GCAA's Certification of the World's First Purpose-Built Commercial Vertiport (7 Jul 2026) (primary), accessed 2026-10-01: https://skyports.net/post/uae-makes-global-aviation-history-with-certification-worlds-first-purpose-built-commercial-vertiport-skyports-infrastructure
 - Gulf News — Dubai air taxi fares could eventually match Uber, Careem, says RTA CEO (20 Nov 2025) (press), accessed 2026-10-01: https://gulfnews.com/uae/dubai-air-taxi-fares-could-eventually-match-uber-careem-says-rta-ceo-1.500353007
 - The National — Dubai targets first half of 2027 for commercial air taxi launch (RTA director Khaled Al Awadhi, 20 Nov 2026) (press), accessed 2026-12-02: https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
+- Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026) (operator-ir), accessed 2026-12-31: https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports
 Page: https://evtolemirates.com/explainers/how-to-book-dubai-air-taxi.html
 
 ## Joby vs Archer UAE exclusivity — explained
-Type: answer | Status: trial_only | City: — | Country: UAE | Last verified: 2026-10-01
+Type: answer | Status: trial_only | City: — | Country: UAE | Last verified: 2026-12-31
 Coordinates: 24.9342, 54.8418
 Summary: Joby holds a 6-year exclusive air-taxi agreement with RTA Dubai (Feb 2024). Archer operates from Abu Dhabi via ADIO, with Abu Dhabi Aviation as launch operator. How both coexist.
 Facts: Type: Answer page (regulatory / contractual explainer) · Joby Agreement: RTA Dubai — 6-year exclusive air-taxi rights from commercial launch · Joby Signed: 11 February 2024 (World Governments Summit, Dubai) · Archer Agreement: Abu Dhabi Investment Office (ADIO) framework + Falcon Aviation vertiport partnership · Archer Signed: ADIO: October 2023 · Falcon: 11 March 2024 · Joby Aircraft: Joby S4 (piloted, 4 passengers) · Archer Aircraft: Archer Midnight (piloted, 4 passengers) · Joby Partner Dubai: Skyports Infrastructure (vertiports) · Archer Partner Uae: Falcon Aviation (vertiports), Abu Dhabi Aviation, Etihad Aviation Training, JetEx, Air Chateau
@@ -676,4 +727,7 @@ Primary sources:
 - FlightGlobal — Archer stakes claim to Dubai eVTOL market despite Joby's exclusive deal (Mar 2024) (official-news), accessed 2026-05-01: https://www.flightglobal.com/aerospace/archer-stakes-claim-to-dubai-evtol-market-despite-jobys-exclusive-deal/157417.article
 - Aviation Week — Archer, Joby Advance UAE Commercial Launches In 2026 (Oct 2025) (official-news), accessed 2026-05-01: https://aviationweek.com/air-transport/aircraft-propulsion/archer-joby-advance-uae-commercial-launches-2026
 - Flying Magazine — Air Taxi Manufacturers Archer, Joby Set Sights on Abu Dhabi (DriftX, April 2024) (official-news), accessed 2026-05-01: https://www.flyingmag.com/air-taxi-manufacturers-archer-joby-set-sights-on-abu-dhabi/
+- RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification
+- Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026) (operator-ir), accessed 2026-12-31: https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx
+- RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026) (government), accessed 2026-12-31: https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports
 Page: https://evtolemirates.com/explainers/joby-vs-archer-uae-exclusivity-explained.html

@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "planned",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-31",
   "published": "2026-07-28",
   "name": "REGENT Craft, Inc.",
   "meta_description": "REGENT Craft plans Abu Dhabi seaglider manufacturing with the Strategic Development Fund. Seagliders are maritime wing-in-ground craft, not eVTOL aircraft.",
@@ -112,6 +112,20 @@
     "url": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/",
     "type": "government",
     "accessed": "2026-12-10"
+   },
+   {
+    "id": "regent-2026-11-19",
+    "name": "REGENT Craft — Integrated Transport Centre, Ras Al Khaimah Transport Authority, Abu Dhabi Maritime, Versa AMS and REGENT sign MoU on an Abu Dhabi–Ras Al Khaimah seaglider service (19 Nov 2026)",
+    "url": "https://www.regentcraft.com/news/integrated-transport-centre-ras-al-khaimah-transport-authority-abu-dhabi-maritime-versa-ams-regent-mou",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "regent-2026-12-21",
+    "name": "REGENT Craft — 2026 major milestones as seaglider programs advance toward delivery (21 Dec 2026)",
+    "url": "https://www.regentcraft.com/news/regent-2026-major-milestones-as-seaglider-programs-advance-toward-delivery",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -229,41 +243,45 @@
    {
     "id": "uae_government_engagement",
     "k": "UAE government engagement",
-    "v": "Memoranda with the Abu Dhabi Investment Office and the Department of Municipalities and Transport, April 2024",
+    "v": "Memoranda with the Abu Dhabi Investment Office and the Department of Municipalities and Transport, April 2024; MoU with the Integrated Transport Centre, Ras Al Khaimah Transport Authority, Abu Dhabi Maritime and Versa AMS on an Abu Dhabi–Ras Al Khaimah service study, 19 November 2026",
     "i18n": {
      "ar": {
-      "v": "مذكرات تفاهم مع مكتب استثمار أبو ظبي وإدارة البلديات والمواصلات، أبريل 2024"
+      "v": "مذكرات مع مكتب أبوظبي للاستثمار ودائرة البلديات والنقل، أبريل 2024؛ مذكرة تفاهم مع مركز النقل المتكامل وهيئة رأس الخيمة للمواصلات وأبوظبي البحرية وVersa AMS لدراسة خدمة بين أبوظبي ورأس الخيمة، 19 نوفمبر 2026"
      },
      "fr": {
-      "v": "Protocoles d'accord avec l'Abu Dhabi Investment Office et le Department of Municipalities and Transport, avril 2024"
+      "v": "Protocoles avec l’Abu Dhabi Investment Office et le Department of Municipalities and Transport, avril 2024 ; protocole d’accord avec le Centre de transport intégré, la Ras Al Khaimah Transport Authority, Abu Dhabi Maritime et Versa AMS pour l’étude d’un service Abou Dhabi – Ras Al Khaimah, 19 novembre 2026"
      },
      "de": {
-      "v": "Absichtserklärungen mit dem Abu Dhabi Investment Office und dem Department of Municipalities and Transport, April 2024"
+      "v": "Absichtserklärungen mit dem Abu Dhabi Investment Office und dem Department of Municipalities and Transport, April 2024; MoU mit dem Integrated Transport Centre, der Ras Al Khaimah Transport Authority, Abu Dhabi Maritime und Versa AMS zur Prüfung eines Dienstes Abu Dhabi – Ras Al Khaimah, 19. November 2026"
      },
      "zh": {
-      "v": "与阿布扎比投资办公室和市政与交通部的谅解备忘录，2024 年 4 月"
+      "v": "2024年4月与阿布扎比投资办公室和市政与交通部签署备忘录；2026年11月19日与综合运输中心、哈伊马角交通管理局、阿布扎比海事局和 Versa AMS 签署关于阿布扎比—哈伊马角航线研究的谅解备忘录"
      }
     }
    },
    {
     "id": "uae_service_target",
     "k": "UAE service target",
-    "v": "2027 entry into service stated by the company and by SDF; no UAE sea trial has taken place",
+    "v": "2027 entry into service stated by the company and by SDF; Versa Maritime named UAE launch partner (21 Dec 2026); no UAE sea trial has taken place",
     "i18n": {
      "ar": {
-      "v": "سنة 2027 كتاريخ دخول الخدمة ذكرتها الشركة و SDF؛ لم تجر أي تجربة بحرية في الإمارات"
+      "v": "دخول الخدمة في 2027 وفق الشركة وSDF؛ تسمية Versa Maritime شريك الإطلاق في الإمارات (21 ديسمبر 2026)؛ لم تجرِ أي تجربة بحرية في الإمارات"
      },
      "fr": {
-      "v": "Mise en service en 2027 affirmée par l'entreprise et par le SDF ; aucun essai en mer aux Émirats arabes unies n'a eu lieu"
+      "v": "Entrée en service 2027 annoncée par la société et par SDF ; Versa Maritime désigné partenaire de lancement aux EAU (21 déc. 2026) ; aucun essai en mer aux EAU n’a eu lieu"
      },
      "de": {
-      "v": "Indienststellung 2027 laut Unternehmen und laut SDF; in den VAE hat keine Seeerprobung stattgefunden"
+      "v": "Indienststellung 2027 laut Unternehmen und SDF; Versa Maritime als VAE-Startpartner benannt (21. Dez. 2026); noch keine Seeerprobung in den VAE"
      },
      "zh": {
-      "v": "公司和 SDF 声称 2027 年进入阿联酋服务；尚未进行过阿联酋海上试验"
+      "v": "公司与 SDF 均称 2027 年投入服务；Versa Maritime 被列为阿联酋启动合作伙伴（2026年12月21日）；尚未在阿联酋进行海试"
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "wig",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

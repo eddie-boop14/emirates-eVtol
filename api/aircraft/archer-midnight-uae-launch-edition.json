@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-20",
   "name": "Archer Midnight — UAE Launch Edition Flight Test Campaign",
   "meta_description": "Archer Aviation's Midnight eVTOL completed in-country UAE flight test campaign culminating 14 November 2025. Full-envelope desert testing as part of the Launch Edition program with Abu Dhabi Aviation.",
@@ -31,6 +31,20 @@
     "url": "https://www.ainonline.com/aviation-news/futureflight/2025-07-02/archer-flies-midnight-evtol-prototype-abu-dhabi",
     "type": "primary",
     "accessed": "2026-05-20"
+   },
+   {
+    "id": "archer-ir-2026-05-07",
+    "name": "Archer Aviation IR — UAE Regulator and Archer Move to Streamlined Approach for Certifying Midnight in the UAE (7 May 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/UAE-Regulator-And-Archer-Move-To-Streamlined-Approach-for-Certifying-Midnight-in-the-UAE/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "archer-ir-2026-12-10",
+    "name": "Archer Aviation IR — Archer Receives First-of-its-kind Design Organization Approval from the GCAA (DOA dated 1 Dec 2026; released 10 Dec 2026)",
+    "url": "https://investors.archer.com/news/news-details/2026/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator/default.aspx",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -189,6 +203,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "tiltprop-12",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

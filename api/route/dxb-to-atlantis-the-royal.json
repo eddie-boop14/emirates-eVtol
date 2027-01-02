@@ -11,10 +11,10 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "planned",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "DXB ↔ Atlantis The Royal",
-  "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement.",
+  "meta_description": "Joby Aviation route between DXB and the Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight under the RTA exclusive agreement. Not yet flown; RTA targets network commercial operations later in 2027.",
   "latitude": 25.2076,
   "longitude": 55.3055,
   "sources": [
@@ -38,28 +38,49 @@
     "url": "https://ertico.com/rta-and-joby-aviation-complete-first-crewed-electric-aerial-taxi-flight",
     "type": "primary",
     "accessed": "2026-05-01"
+   },
+   {
+    "id": "rta-2026-11-18",
+    "name": "RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-ir-2026-12-14",
+    "name": "Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
    "en": {
     "name": "DXB ↔ Atlantis The Royal",
-    "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement."
+    "meta_description": "Joby Aviation route between DXB and the Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight under the RTA exclusive agreement. Not yet flown; RTA targets network commercial operations later in 2027."
    },
    "ar": {
     "name": "DXB ↔ Atlantis The Royal",
-    "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement."
+    "meta_description": "مسار Joby Aviation بين DXB ومحطة Atlantis The Royal في نخلة جميرا: رحلة نحو 10 دقائق بموجب اتفاق الحصرية مع RTA. لم يُطَر بعد؛ تستهدف RTA التشغيل التجاري للشبكة في وقت لاحق من 2027."
    },
    "fr": {
     "name": "DXB ↔ Atlantis The Royal",
-    "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement."
+    "meta_description": "Liaison Joby Aviation entre DXB et le vertiport Atlantis The Royal, Palm Jumeirah : vol d’environ 10 minutes au titre de l’accord exclusif RTA. Pas encore volée ; la RTA vise l’exploitation commerciale du réseau plus tard en 2027."
    },
    "de": {
     "name": "DXB ↔ Atlantis The Royal",
-    "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement."
+    "meta_description": "Joby-Aviation-Verbindung zwischen DXB und dem Vertiport Atlantis The Royal, Palm Jumeirah: rund 10 Minuten Flug im Rahmen der exklusiven RTA-Vereinbarung. Noch nicht beflogen; die RTA strebt den kommerziellen Netzbetrieb später im Jahr 2027 an."
    },
    "zh": {
     "name": "DXB ↔ Atlantis The Royal",
-    "meta_description": "Joby Aviation route between DXB and Atlantis The Royal vertiport, Palm Jumeirah: ~10-minute flight planned for 2026 launch under RTA exclusive agreement."
+    "meta_description": "Joby Aviation 连接 DXB 与 Palm Jumeirah 的 Atlantis The Royal 垂直起降港的航线：RTA 独家协议下约 10 分钟的飞行。尚未飞行；RTA 目标于 2027 年晚些时候开始网络商业运营。"
    }
   },
   "facts": [
@@ -142,19 +163,29 @@
    {
     "id": "status",
     "k": "Status",
-    "v": "Planned · launch targeted 2026",
+    "v": "Planned · no launch date; RTA targets network commercial operations later in 2027",
     "i18n": {
      "ar": {
-      "k": "الحالة"
+      "k": "الحالة",
+      "v": "مخطط · لا موعد إطلاق؛ تستهدف RTA التشغيل التجاري للشبكة في وقت لاحق من 2027"
      },
      "fr": {
-      "k": "Statut"
+      "k": "Statut",
+      "v": "Planifié · pas de date de lancement ; la RTA vise l’exploitation commerciale du réseau plus tard en 2027"
+     },
+     "de": {
+      "v": "Geplant · kein Starttermin; RTA strebt den kommerziellen Netzbetrieb später im Jahr 2027 an"
      },
      "zh": {
-      "k": "状态"
+      "k": "状态",
+      "v": "规划中 · 无启动日期；RTA 目标于 2027 年晚些时候开始网络商业运营"
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "route",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

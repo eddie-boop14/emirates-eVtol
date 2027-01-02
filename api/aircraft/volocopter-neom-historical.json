@@ -11,7 +11,7 @@
   "country": "Saudi Arabia",
   "city": "NEOM",
   "status": "orphaned",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-20",
   "name": "Volocopter NEOM Flight & $175M Investment",
   "meta_description": "NEOM invested $175M in Volocopter (Nov 2022) with 15-aircraft order and GACA-authorized flight 21 June 2023. Volocopter filed insolvency 26 Dec 2024; acquired by Wanfeng/Diamond Aircraft March 2025 for €10M.",
@@ -206,6 +206,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "multirotor-18",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

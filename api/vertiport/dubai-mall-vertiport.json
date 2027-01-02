@@ -10,11 +10,11 @@
   "entity_type": "vertiport",
   "country": "UAE",
   "city": "Dubai",
-  "status": "planned",
-  "last_verified": "2026-10-01",
+  "status": "under_construction",
+  "last_verified": "2026-12-31",
   "published": "2026-05-01",
   "name": "Dubai Mall Vertiport",
-  "meta_description": "Dubai Mall Vertiport, announced 17 November 2025 by Joby and the RTA, with Emaar Properties as the property partner. Construction set to begin in 2026.",
+  "meta_description": "Dubai Mall Vertiport (Downtown Dubai), announced 17 November 2025 by Joby and the RTA with Emaar Properties as property partner. Skyports: construction commenced summer 2026; RTA calls it “under development” (18 Nov 2026). No opening date.",
   "latitude": 25.1972,
   "longitude": 55.2796,
   "sources": [
@@ -52,28 +52,63 @@
     "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/successful-first-crewed-electric-aerial-taxi-flight",
     "type": "regulatory",
     "accessed": "2026-05-01"
+   },
+   {
+    "id": "rta-2026-11-18",
+    "name": "RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "skyports-dubai-page",
+    "name": "Skyports Infrastructure — Dubai network page: Dubai Mall node, \"Construction of the vertiport commenced summer 2026\" (undated page, read 31 Dec 2026)",
+    "url": "https://skyports.net/skyports/uea/dubai",
+    "type": "primary",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-uber-2026-02-25",
+    "name": "Joby Aviation — Get Ready for Takeoff with Uber and Joby (25 Feb 2026)",
+    "url": "https://www.jobyaviation.com/news/get-ready-for-takeoff-with-uber-and-joby",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-ir-2026-12-14",
+    "name": "Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
    "en": {
     "name": "Dubai Mall Vertiport",
-    "meta_description": "Dubai Mall Vertiport, announced 17 November 2025 by Joby and the RTA, with Emaar Properties as the property partner. Construction set to begin in 2026."
+    "meta_description": "Dubai Mall Vertiport (Downtown Dubai), announced 17 November 2025 by Joby and the RTA with Emaar Properties as property partner. Skyports: construction commenced summer 2026; RTA calls it “under development” (18 Nov 2026). No opening date."
    },
    "ar": {
     "name": "محطة دبي مول للطائرات العمودية",
-    "meta_description": "محطة دبي مول للطائرات العمودية، أُعلن عنها في 17 نوفمبر 2025 من قِبل Joby وهيئة الطرق والمواصلات (RTA)، مع Emaar Properties شريكاً عقارياً. من المقرر بدء الإنشاء في 2026."
+    "meta_description": "محطة دبي مول (Downtown Dubai)، أُعلنت في 17 نوفمبر 2025 من Joby وRTA مع إعمار العقارية شريكاً عقارياً. Skyports: بدأ البناء في صيف 2026؛ وتصفها RTA بأنها «قيد التطوير» (18 نوفمبر 2026). لا موعد للافتتاح."
    },
    "fr": {
     "name": "Vertiport Dubai Mall",
-    "meta_description": "Vertiport Dubai Mall, annoncé le 17 novembre 2025 par Joby et la RTA, avec Emaar Properties comme partenaire foncier. Début des travaux prévu en 2026."
+    "meta_description": "Vertiport du Dubai Mall (Downtown Dubai), annoncé le 17 novembre 2025 par Joby et la RTA, avec Emaar Properties comme partenaire immobilier. Skyports : chantier lancé à l’été 2026 ; la RTA le dit « en développement » (18 nov. 2026). Pas de date d’ouverture."
    },
    "de": {
     "name": "Dubai Mall Vertiport",
-    "meta_description": "Dubai Mall Vertiport, am 17. November 2025 von Joby und der RTA angekündigt, mit Emaar Properties als Grundstückspartner. Bauarbeiten ab 2026 geplant."
+    "meta_description": "Dubai Mall Vertiport (Downtown Dubai), angekündigt am 17. November 2025 von Joby und der RTA mit Emaar Properties als Immobilienpartner. Skyports: Baubeginn Sommer 2026; die RTA nennt ihn „in Entwicklung“ (18. Nov. 2026). Kein Eröffnungstermin."
    },
    "zh": {
     "name": "迪拜购物中心垂直起降港",
-    "meta_description": "迪拜购物中心垂直起降港，2025 年 11 月 17 日由 Joby 与 RTA 共同宣布，Emaar Properties 为地产合作方。施工计划于 2026 年启动。"
+    "meta_description": "迪拜购物中心垂直起降港（Downtown Dubai），2025年11月17日由 Joby 与 RTA 宣布，Emaar Properties 为物业合作伙伴。Skyports：2026 年夏季开工；RTA 称其“开发中”（2026年11月18日）。尚无开放日期。"
    }
   },
   "facts": [
@@ -178,22 +213,22 @@
    {
     "id": "status",
     "k": "Status",
-    "v": "Planned · construction to begin in 2026",
+    "v": "Under construction · Skyports: construction commenced summer 2026; RTA (18 Nov 2026): “under development”",
     "i18n": {
      "ar": {
       "k": "الحالة",
-      "v": "مخطط لها · بدء الإنشاء في 2026"
+      "v": "قيد الإنشاء · Skyports: بدأ البناء في صيف 2026؛ RTA (18 نوفمبر 2026): «قيد التطوير»"
      },
      "fr": {
       "k": "Statut",
-      "v": "Planifié · travaux à débuter en 2026"
+      "v": "En construction · Skyports : chantier lancé à l’été 2026 ; RTA (18 nov. 2026) : « en développement »"
      },
      "de": {
-      "v": "Geplant · Bauarbeiten beginnen 2026"
+      "v": "Im Bau · Skyports: Baubeginn Sommer 2026; RTA (18. Nov. 2026): „in Entwicklung“"
      },
      "zh": {
       "k": "状态",
-      "v": "规划中 · 施工 2026 年启动"
+      "v": "建设中 · Skyports：2026 年夏季开工；RTA（2026年11月18日）：“开发中”"
      }
     }
    },
@@ -220,6 +255,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "vertiport",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

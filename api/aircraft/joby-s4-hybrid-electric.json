@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": null,
   "status": "trial_only",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-05-01",
   "name": "Joby S4 Hybrid-Electric Demonstrator",
   "meta_description": "Joby S4-T hybrid-electric demonstrator: first flight 7 November 2025, Marina California. Defense-focused; no UAE deployment announced. Sources verified.",
@@ -186,6 +186,10 @@
     "k": "Uae Status",
     "v": "No deployment announced"
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "tiltprop-6",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

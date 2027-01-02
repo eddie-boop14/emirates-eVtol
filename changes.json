@@ -2,6 +2,15 @@
  "site": "evtolemirates.com",
  "events": [
   {
+   "date": "2026-12-31",
+   "kind": "status",
+   "slug": "dubai-mall-vertiport",
+   "name": "Dubai Mall Vertiport",
+   "entity_type": "vertiport",
+   "old_status": "planned",
+   "new_status": "under_construction"
+  },
+  {
    "date": "2026-12-02",
    "kind": "status",
    "slug": "american-university-of-dubai-vertiport",

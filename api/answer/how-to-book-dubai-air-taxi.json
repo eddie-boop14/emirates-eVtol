@@ -11,10 +11,10 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "trial_only",
-  "last_verified": "2026-12-02",
+  "last_verified": "2026-12-31",
   "published": "2026-08-22",
   "name": "How to book Dubai’s air taxi",
-  "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026.",
+  "meta_description": "Booking will run through the Uber app: ‘Uber Air powered by Joby’ appears as a trip option and one tap books every leg. Not bookable yet as of December 2026 — no official waitlist exists. RTA target: commercial operations later in 2027.",
   "latitude": 25.2048,
   "longitude": 55.2708,
   "sources": [
@@ -59,51 +59,65 @@
     "url": "https://www.thenationalnews.com/news/uae/2026/11/20/dubai-targets-first-half-of-2027-for-commercial-air-taxi-launch/",
     "type": "press",
     "accessed": "2026-12-02"
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-ir-2026-12-14",
+    "name": "Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
    "en": {
     "name": "How to book Dubai’s air taxi",
-    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026."
+    "meta_description": "Booking will run through the Uber app: ‘Uber Air powered by Joby’ appears as a trip option and one tap books every leg. Not bookable yet as of December 2026 — no official waitlist exists. RTA target: commercial operations later in 2027."
    },
    "ar": {
     "name": "How to book Dubai’s air taxi",
-    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026."
+    "meta_description": "سيتم الحجز عبر تطبيق Uber: يظهر «Uber Air powered by Joby» كخيار رحلة وبنقرة واحدة تُحجز كل مرحلة. غير قابل للحجز بعد حتى ديسمبر 2026 — لا توجد قائمة انتظار رسمية. هدف RTA: التشغيل التجاري في وقت لاحق من 2027."
    },
    "fr": {
     "name": "How to book Dubai’s air taxi",
-    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026."
+    "meta_description": "La réservation passera par l’app Uber : « Uber Air powered by Joby » apparaît comme option de trajet et un seul geste réserve chaque étape. Pas encore réservable en décembre 2026 — aucune liste d’attente officielle. Objectif RTA : exploitation commerciale plus tard en 2027."
    },
    "de": {
     "name": "How to book Dubai’s air taxi",
-    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026."
+    "meta_description": "Die Buchung läuft über die Uber-App: „Uber Air powered by Joby“ erscheint als Fahrtoption, ein Tipp bucht jede Etappe. Im Dezember 2026 noch nicht buchbar — keine offizielle Warteliste. RTA-Ziel: kommerzieller Betrieb später im Jahr 2027."
    },
    "zh": {
     "name": "How to book Dubai’s air taxi",
-    "meta_description": "Booking will run through the Uber app: 'Uber Air powered by Joby' appears as a trip option and one tap books every leg. Not bookable yet as of October 2026 — no official waitlist exists. Launch expected before end of 2026."
+    "meta_description": "预订将通过 Uber 应用进行：“Uber Air powered by Joby”作为行程选项出现，一键预订全程各段。截至2026年12月尚不可预订——没有官方候补名单。RTA 目标：2027 年晚些时候开始商业运营。"
    }
   },
   "facts": [
    {
     "id": "bookable_today",
     "k": "Bookable today",
-    "v": "No (as of 1 Oct 2026)",
+    "v": "No (as of 31 Dec 2026)",
     "i18n": {
      "ar": {
       "k": "الحجز متاح اليوم؟",
-      "v": "لا (حتى 1 أكتوبر 2026)"
+      "v": "لا (حتى 31 ديسمبر 2026)"
      },
      "fr": {
       "k": "Réservable aujourd’hui",
-      "v": "Non (au 1er octobre 2026)"
+      "v": "Non (au 31 déc. 2026)"
      },
      "de": {
       "k": "Heute buchbar",
-      "v": "Nein (Stand 1. Okt. 2026)"
+      "v": "Nein (Stand 31. Dez. 2026)"
      },
      "zh": {
       "k": "今天能预订吗",
-      "v": "不能（截至 2026-10-01）"
+      "v": "否（截至2026年12月31日）"
      }
     }
    },
@@ -179,23 +193,23 @@
    {
     "id": "launch_window",
     "k": "Launch window",
-    "v": "‘First passengers later this year’ — Joby, Feb 2026",
+    "v": "RTA: commercial passenger operations “targeted to begin later in 2027” (14 Dec 2026); Joby’s “first passengers later this year” (Feb 2026) was not met",
     "i18n": {
      "ar": {
       "k": "نافذة الإطلاق",
-      "v": "\"أول الركاب في وقت لاحق هذا العام\" — جوبي، فبراير 2026"
+      "v": "RTA: التشغيل التجاري للركاب «مستهدف في وقت لاحق من 2027» (14 ديسمبر 2026)؛ ولم يتحقق «أول الركاب في وقت لاحق هذا العام» من Joby (فبراير 2026)"
      },
      "fr": {
       "k": "Fenêtre de lancement",
-      "v": "« Premiers passagers plus tard cette année » — Joby, fév. 2026"
+      "v": "RTA : exploitation commerciale de passagers « visée plus tard en 2027 » (14 déc. 2026) ; le « premiers passagers plus tard cette année » de Joby (fév. 2026) n’a pas été tenu"
      },
      "de": {
       "k": "Startfenster",
-      "v": "„Erste Passagiere später in diesem Jahr“ — Joby, Feb. 2026"
+      "v": "RTA: kommerzieller Passagierbetrieb „später im Jahr 2027“ angestrebt (14. Dez. 2026); Jobys „erste Passagiere noch dieses Jahr“ (Feb. 2026) wurde nicht erreicht"
      },
      "zh": {
       "k": "开通窗口",
-      "v": "“今年晚些时候搭载首批乘客” — Joby，2026 年 2 月"
+      "v": "RTA：商业载客运营“目标于 2027 年晚些时候开始”（2026年12月14日）；Joby“今年晚些时候迎来首批乘客”（2026年2月）未实现"
      }
     }
    },

@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": null,
   "status": "announced",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-07-28",
   "name": "TCab Tech (Shanghai Time Technology Co.)",
   "meta_description": "TCab Tech's UAE activity is an MoU with Abu Dhabi's Autocraft for up to 350 E20 eVTOLs. No UAE flights, no facility and no GCAA approval are on record.",
@@ -225,6 +225,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "tiltrotor",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

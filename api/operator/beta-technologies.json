@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Abu Dhabi",
   "status": "under_construction",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-28",
   "published": "2026-07-28",
   "name": "BETA Technologies, Inc.",
   "meta_description": "BETA Technologies supplies eVTOL charging hardware to Abu Dhabi Airports. Its first Charge Cube is commissioned at Al Bateen Executive Airport, Abu Dhabi.",
@@ -181,6 +181,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "lift-cruise-4",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }

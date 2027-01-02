@@ -11,7 +11,7 @@
   "country": "UAE",
   "city": "Dubai",
   "status": "certified",
-  "last_verified": "2026-10-01",
+  "last_verified": "2026-12-31",
   "published": "2026-05-20",
   "name": "DXB Vertiport",
   "meta_description": "DXB Vertiport (registered VDX) received UAE GCAA certification on 7 July 2026 — the world's first purpose-built commercial vertiport, developed by Skyports Infrastructure at Dubai International Airport. Certified for eVTOL operations; Joby Aviation passenger service pending launch.",
@@ -74,6 +74,27 @@
     "type": "primary",
     "accessed": "2026-10-19",
     "primary": true
+   },
+   {
+    "id": "rta-2026-12-14",
+    "name": "RTA Dubai — Conducting the First Operational Test Flight between Airport and Dubai Marina Vertiports (14 Dec 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports",
+    "type": "government",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "joby-ir-2026-12-14",
+    "name": "Joby Aviation IR — Joby Brings Dubai's Air Taxi Network to Life with First Flights Between Dubai International Airport and Marina Vertiports (14 Dec 2026)",
+    "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/198/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+    "type": "operator-ir",
+    "accessed": "2026-12-31"
+   },
+   {
+    "id": "rta-2026-11-18",
+    "name": "RTA Dubai — Completion of the Dubai Marina Vertiport with a GCAA Certification (18 Nov 2026)",
+    "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/completion-of-the-dubai-marina-vertiport-with-a-gcaa-certification",
+    "type": "government",
+    "accessed": "2026-12-31"
    }
   ],
   "i18n": {
@@ -175,22 +196,22 @@
    {
     "id": "status",
     "k": "Status",
-    "v": "GCAA-certified 7 July 2026; commercial operations targeted 2026",
+    "v": "GCAA-certified 7 July 2026; test flights to VMR since 14 Dec 2026; commercial operations targeted later in 2027 (RTA)",
     "i18n": {
      "ar": {
       "k": "الحالة",
-      "v": "معتمد من الهيئة العامة للطيران المدني في 7 يوليو 2026؛ التشغيل التجاري مستهدف في 2026"
+      "v": "معتمد من GCAA في 7 يوليو 2026؛ رحلات اختبار إلى VMR منذ 14 ديسمبر 2026؛ التشغيل التجاري مستهدف في وقت لاحق من 2027 (RTA)"
      },
      "fr": {
       "k": "Statut",
-      "v": "Certifié GCAA le 7 juillet 2026 ; opérations commerciales visées en 2026"
+      "v": "Certifié GCAA le 7 juillet 2026 ; vols d’essai vers VMR depuis le 14 déc. 2026 ; exploitation commerciale visée plus tard en 2027 (RTA)"
      },
      "de": {
-      "v": "GCAA-zertifiziert am 7. Juli 2026; kommerzieller Betrieb für 2026 angepeilt"
+      "v": "GCAA-zertifiziert am 7. Juli 2026; Testflüge nach VMR seit 14. Dez. 2026; kommerzieller Betrieb später im Jahr 2027 angestrebt (RTA)"
      },
      "zh": {
       "k": "状态",
-      "v": "2026 年 7 月 7 日获 GCAA 认证；商业运营目标 2026 年"
+      "v": "2026年7月7日获 GCAA 认证；自2026年12月14日起试飞至 VMR；商业运营目标为 2027 年晚些时候（RTA）"
      }
     }
    },
@@ -213,6 +234,10 @@
      }
     }
    }
-  ]
+  ],
+  "illustration": {
+   "plate": "vertiport",
+   "basis": "configuration stated in this entry’s facts"
+  }
  }
 }
