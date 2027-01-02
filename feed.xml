@@ -5,8 +5,17 @@
 <link href="https://evtolemirates.com/feed.xml" rel="self"/>
 <link href="https://evtolemirates.com/"/>
 <id>https://evtolemirates.com/</id>
-<updated>2026-12-31T00:00:00Z</updated>
+<updated>2027-01-02T00:00:00Z</updated>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>Margham Flight Test Facility</title>
+<link href="https://evtolemirates.com/vertiports/margham-flight-test-facility.html"/>
+<id>https://evtolemirates.com/vertiports/margham-flight-test-facility.html</id>
+<updated>2027-01-02T00:00:00Z</updated>
+<category term="vertiport"/>
+<category term="operational"/>
+<summary>Joby Aviation&#x27;s UAE eVTOL flight test site at Margham, Dubai. Site of the first piloted point-to-point eVTOL flight in the UAE on 9 November 2025.</summary>
+</entry>
 <entry>
 <title>Abu Dhabi Aviation</title>
 <link href="https://evtolemirates.com/operators/abu-dhabi-aviation.html"/>
@@ -222,14 +231,5 @@
 <category term="route"/>
 <category term="announced"/>
 <summary>Abu Dhabi Network Route 2 is the second corridor in the emirate 10+ vertiport plan. Endpoints not yet published; AUH and AZI confirmed as first anchors.</summary>
-</entry>
-<entry>
-<title>Abu Dhabi Investment Office (ADIO)</title>
-<link href="https://evtolemirates.com/regulators/adio-abu-dhabi.html"/>
-<id>https://evtolemirates.com/regulators/adio-abu-dhabi.html</id>
-<updated>2026-12-28T00:00:00Z</updated>
-<category term="regulator"/>
-<category term="operational"/>
-<summary>The Abu Dhabi Investment Office (ADIO) is the strategic government counterparty for Archer Aviation&#x27;s UAE Launch Edition. Director General Badr Al-Olama. Framework agreement signed 25 April 2024 at DRIFTx.</summary>
 </entry>
 </feed>
